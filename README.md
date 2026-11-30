@@ -1,8 +1,61 @@
-# Singh Gun House
+# Singh Gun House website
 
-Homepage and brand assets for Singh Gun House, SCO 38-39, Sector 17-A, Chandigarh. Licensed arms and ammunition dealers since 1975.
+Official website for **Singh Gun House**, SCO 38-39, Sector 17-A, Chandigarh. Licensed arms and ammunition dealer since 1975.
 
-- `index.html`: homepage (single file, no build step)
-- `assets/`: logo files (brass plate, navy, reverse) and preview
+Built by The Hawk Tech with **Next.js (App Router) + React + TypeScript**, exported as a static site.
 
-Built by The Hawk Tech.
+## Run locally
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # static output in /out
+```
+
+## Project structure
+
+```
+app/
+  layout.tsx        Fonts (self-hosted), SEO metadata, Store schema
+  page.tsx          Homepage, sections in the approved order
+  globals.css       Design system: navy, brass, paper
+  fonts/            Libre Caslon, Libre Franklin, EB Garamond, Noto Serif Gurmukhi (OFL)
+components/
+  Header.tsx        Utility bar, sticky header, mobile menu
+  Footer.tsx        Compliance note, footer, mobile Call / WhatsApp / Directions bar
+  EnquiryForm.tsx   Enquiry form that opens WhatsApp with a pre-filled message
+  Logo.tsx          Nameplate logo (SVG)
+  Storefront.tsx    Line drawing of the SCO 38-39 storefront (SVG)
+  ui.tsx            Shared bits: Photo slot, SectionHead, TextLink
+  sections/         One component per homepage section
+lib/
+  site.ts           ALL content: contact details, categories, products, services, FAQs
+public/assets/      Logo files
+```
+
+To change text, products, brands or contact details, edit `lib/site.ts` only.
+To add a real photo, pass `src` to the `Photo` component (images go in `public/`).
+
+## Homepage sections
+
+1. Hero  2. Trust strip  3. Shop by Category  4. Featured in the Gunroom  5. Brands
+6. Our Heritage  7. Services  8. Licence Help  9. How buying works  10. Letter from the family
+11. Reviews  12. Visit the Store (enquiry form + map)  13. FAQ  14. Footer
+
+## Compliance rules for content
+
+- No online sales, no prices, no cart. Enquiry only (WhatsApp, call, visit).
+- Every page repeats: in-person sales only, to valid licence holders, per the Arms Act 1959 and Arms Rules 2016.
+- Licence help is guidance only; licences are issued solely by the licensing authority.
+- Only real Google reviews. No "best" or "#1" claims. No aggressive imagery or wording.
+
+## Content still needed from the client
+
+Store photoshoot, archive photos, confirmed stock for featured products, brand logos,
+approval of the family letter, WhatsApp number, confirmation of 1975.
+
+## Deploy
+
+- **GitHub Pages:** Settings → Pages → Source: *GitHub Actions*. The workflow in `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
+- **Hostinger / any static host:** run `npm run build` and upload the `out/` folder.
+- **Vercel:** import the repo, no settings needed.
