@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { categories } from "@/lib/site";
 import { Arrow, Photo, SectionHead } from "../ui";
 
@@ -12,8 +13,7 @@ export default function Categories() {
         />
         <div className="cats">
           {categories.map((c) => (
-            // Category pages arrive in phase 2; links point to the Gunroom section for now.
-            <a className="cat" href="#gunroom" key={c.slug}>
+            <Link className="cat" href={`/the-gunroom/${c.slug}/`} key={c.slug}>
               <Photo caption="Store photograph" />
               <div className="cat-body">
                 <span className="n">{c.n}</span>
@@ -21,7 +21,7 @@ export default function Categories() {
                 <Arrow />
                 <p>{c.text}</p>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
       </div>

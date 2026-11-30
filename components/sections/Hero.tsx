@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Storefront from "../Storefront";
 import { site } from "@/lib/site";
 
@@ -14,9 +15,9 @@ export default function Hero() {
             A family-run store trusted across the tricity for genuine products, honest advice and doing everything by the book.
           </p>
           <div className="actions">
-            <a className="btn btn-navy" href="#visit">
+            <Link className="btn btn-navy" href="/visit/">
               Plan Your Visit
-            </a>
+            </Link>
             <a className="btn btn-ghost" href={`tel:${site.phone.tel}`}>
               Call {site.phone.display}
             </a>

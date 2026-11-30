@@ -26,7 +26,7 @@ export default function Heritage() {
             ))}
           </div>
           <p className="more">
-            <TextLink href="#heritage">Read our story</TextLink>
+            <TextLink href="/our-story/">Read our story</TextLink>
           </p>
         </div>
       </div>

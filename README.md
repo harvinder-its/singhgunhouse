@@ -18,6 +18,7 @@ npm run build      # static output in /out
 app/
   layout.tsx        Fonts (self-hosted), SEO metadata, Store schema
   page.tsx          Homepage, sections in the approved order
+  */page.tsx        Inner pages (see Pages below)
   globals.css       Design system: navy, brass, paper
   fonts/            Libre Caslon, Libre Franklin, EB Garamond, Noto Serif Gurmukhi (OFL)
 components/
@@ -27,6 +28,10 @@ components/
   Logo.tsx          Nameplate logo (SVG)
   Storefront.tsx    Line drawing of the SCO 38-39 storefront (SVG)
   ui.tsx            Shared bits: Photo slot, SectionHead, TextLink
+  page.tsx          Inner page parts: PageHero, Crumbs, CtaBand, LicenceNotice
+  ProductCard.tsx   Product card used on home, Gunroom, category and product pages
+  GuideFinder.tsx   "Which guide do I need?" three-question helper
+  Legal.tsx         Layout for legal pages
   sections/         One component per homepage section
 lib/
   site.ts           ALL content: contact details, categories, products, services, FAQs
@@ -35,6 +40,27 @@ public/assets/      Logo files
 
 To change text, products, brands or contact details, edit `lib/site.ts` only.
 To add a real photo, pass `src` to the `Photo` component (images go in `public/`).
+
+## Pages
+
+| Route | Page |
+|---|---|
+| `/` | Home (14 sections) |
+| `/our-story/` | Our Story |
+| `/the-gunroom/` | The Gunroom |
+| `/the-gunroom/[category]/` | Category template (6 categories) |
+| `/the-gunroom/product/[slug]/` | Product template (one per product) |
+| `/services/` | Services + book a service |
+| `/licence-help/` | Licence Help Centre + "Which guide do I need?" |
+| `/licence-help/[guide]/` | Licence guide template (5 guides) |
+| `/visit/` | Visit Us |
+| `/compliance/`, `/privacy-policy/`, `/terms-of-use/` | Legal pages |
+
+Categories, products and guides are generated from `lib/site.ts`: add an entry there and the page is created at build time.
+Journal (phase 2) is not built yet.
+
+Licence guides and legal pages are plain-language drafts. Have them reviewed before launch, and re-check the
+licence guides whenever the Arms Rules change (update `guidesUpdated` in `lib/site.ts`).
 
 ## Homepage sections
 

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 
 /** Photo slot. Shows a labelled placeholder until a real image is supplied. */
@@ -34,9 +35,20 @@ export function SectionHead({ label, title, intro }: { label: string; title: Rea
 }
 
 export function TextLink({ href, children, external }: { href: string; children: ReactNode; external?: boolean }) {
+  const inner = (
+    <>
+      {children} <span aria-hidden="true">&rarr;</span>
+    </>
+  );
+  if (href.startsWith("/"))
+    return (
+      <Link className="textlink" href={href}>
+        {inner}
+      </Link>
+    );
   return (
     <a className="textlink" href={href} {...(external ? { target: "_blank", rel: "noopener" } : {})}>
-      {children} <span aria-hidden="true">&rarr;</span>
+      {inner}
     </a>
   );
 }

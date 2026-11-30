@@ -1,5 +1,3 @@
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import Hero from "@/components/sections/Hero";
 import TrustStrip from "@/components/sections/TrustStrip";
 import Categories from "@/components/sections/Categories";
@@ -18,8 +16,6 @@ import Faq from "@/components/sections/Faq";
 export default function Home() {
   return (
     <>
-      <Header />
-      <main id="top">
         <Hero />
         <TrustStrip />
         <Categories />
@@ -33,8 +29,6 @@ export default function Home() {
         <Reviews />
         <Visit />
         <Faq />
-      </main>
-      <Footer />
     </>
   );
 }

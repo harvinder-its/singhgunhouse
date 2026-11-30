@@ -4,7 +4,17 @@ import { useState, type FormEvent } from "react";
 import { enquiryTopics, site, whatsappLink } from "@/lib/site";
 
 /** No backend: the enquiry opens WhatsApp with a pre-filled message. */
-export default function EnquiryForm() {
+export default function EnquiryForm({
+  title = "Send an enquiry",
+  intro = "We reply on WhatsApp during store hours.",
+  defaultTopic = enquiryTopics[0],
+  dark = true,
+}: {
+  title?: string;
+  intro?: string;
+  defaultTopic?: string;
+  dark?: boolean;
+}) {
   const [sent, setSent] = useState(false);
 
   function onSubmit(e: FormEvent<HTMLFormElement>) {
@@ -24,9 +34,9 @@ export default function EnquiryForm() {
   }
 
   return (
-    <form className="form" onSubmit={onSubmit}>
-      <h3>Send an enquiry</h3>
-      <p>We reply on WhatsApp during store hours.</p>
+    <form className={`form${dark ? "" : " form-light"}`} onSubmit={onSubmit}>
+      <h3>{title}</h3>
+      <p>{intro}</p>
       <div className="two-f">
         <label className="field">
           <span>Name</span>
@@ -39,7 +49,7 @@ export default function EnquiryForm() {
       </div>
       <label className="field">
         <span>I am asking about</span>
-        <select name="topic" defaultValue={enquiryTopics[0]}>
+        <select name="topic" defaultValue={defaultTopic}>
           {enquiryTopics.map((t) => (
             <option key={t}>{t}</option>
           ))}

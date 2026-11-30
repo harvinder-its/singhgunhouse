@@ -20,7 +20,7 @@ export default function Services() {
           ))}
         </div>
         <p className="more">
-          <TextLink href="#services">All services</TextLink>
+          <TextLink href="/services/">All services</TextLink>
         </p>
       </div>
     </section>

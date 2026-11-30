@@ -1,5 +1,6 @@
-import { products, whatsappLink } from "@/lib/site";
-import { Photo, SectionHead } from "../ui";
+import { products } from "@/lib/site";
+import ProductCard from "../ProductCard";
+import { SectionHead } from "../ui";
 
 export default function Featured() {
   return (
@@ -12,29 +13,7 @@ export default function Featured() {
         />
         <div className="products">
           {products.map((p) => (
-            <article className="product" key={p.name}>
-              <Photo caption="Product photograph" />
-              <div className="product-body">
-                <span className="kind">{p.kind}</span>
-                <h3>{p.name}</h3>
-                <dl className="specs">
-                  {p.specs.map(([k, v]) => (
-                    <div key={k}>
-                      <dt>{k}</dt>
-                      <dd>{v}</dd>
-                    </div>
-                  ))}
-                </dl>
-                <a
-                  className="btn btn-ghost"
-                  href={whatsappLink(`Hello, I would like to know more about the ${p.name}.`)}
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Ask on WhatsApp
-                </a>
-              </div>
-            </article>
+            <ProductCard p={p} key={p.slug} />
           ))}
         </div>
         <p className="fine">

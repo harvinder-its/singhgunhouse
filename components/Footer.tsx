@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Logo from "./Logo";
 import { complianceLine, nav, site, whatsappLink } from "@/lib/site";
 
@@ -32,14 +33,11 @@ export default function Footer() {
             </div>
             <div>
               <h4>Explore</h4>
-              {nav.slice(0, 4).map((n) => (
+              {nav.map((n) => (
                 <p key={n.href}>
-                  <a href={n.href}>{n.label}</a>
+                  <Link href={n.href}>{n.label}</Link>
                 </p>
               ))}
-              <p>
-                <a href="#faq">FAQ</a>
-              </p>
             </div>
             <div>
               <h4>Contact</h4>
@@ -65,9 +63,9 @@ export default function Footer() {
             <span>
               &copy; {new Date().getFullYear()} {site.name}. All rights reserved.
             </span>
-            {/* Legal pages arrive with phase 1 inner pages */}
             <span>
-              <a href="#">Compliance</a> &nbsp;·&nbsp; <a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Use</a>
+              <Link href="/compliance/">Compliance</Link> &nbsp;·&nbsp; <Link href="/privacy-policy/">Privacy Policy</Link>{" "}
+              &nbsp;·&nbsp; <Link href="/terms-of-use/">Terms of Use</Link>
             </span>
           </div>
         </div>

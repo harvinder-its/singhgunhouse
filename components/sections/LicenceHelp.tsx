@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { guides } from "@/lib/site";
 import { Arrow } from "../ui";
 
@@ -18,15 +19,15 @@ export default function LicenceHelp() {
           </p>
         </div>
         <div className="guides">
-          {guides.map((g, i) => (
-            <a className="guide" href="#licence" key={g.title}>
+          {guides.slice(0, 4).map((g, i) => (
+            <Link className="guide" href={`/licence-help/${g.slug}/`} key={g.slug}>
               <span className="n">{String(i + 1).padStart(2, "0")}</span>
               <div>
                 <h3>{g.title}</h3>
                 <p>{g.text}</p>
               </div>
               <Arrow />
-            </a>
+            </Link>
           ))}
         </div>
       </div>

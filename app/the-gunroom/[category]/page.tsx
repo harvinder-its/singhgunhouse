@@ -1,0 +1,83 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { categories, categoryBySlug, products } from "@/lib/site";
+import { LicenceNotice, PageHero } from "@/components/page";
+import ProductCard from "@/components/ProductCard";
+import EnquiryForm from "@/components/EnquiryForm";
+import { SectionHead, TextLink } from "@/components/ui";
+
+type Params = { params: Promise<{ category: string }> };
+
+export function generateStaticParams() {
+  return categories.map((c) => ({ category: c.slug }));
+}
+export const dynamicParams = false;
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const c = categoryBySlug((await params).category);
+  return c ? { title: `${c.name}`, description: c.intro } : {};
+}
+
+export default async function CategoryPage({ params }: Params) {
+  const c = categoryBySlug((await params).category);
+  if (!c) notFound();
+  const items = products.filter((p) => p.category === c.slug);
+
+  return (
+    <>
+      <PageHero
+        crumbs={[{ label: "The Gunroom", href: "/the-gunroom/" }, { label: c.name }]}
+        label={`The Gunroom · ${c.n}`}
+        title={c.name}
+        intro={c.intro}
+      >
+        <p className="pill">{c.licence}</p>
+      </PageHero>
+
+      <section className="featured">
+        <div className="wrap">
+          <SectionHead label="In Store" title={items.length ? "Selected pieces." : "Ask us what is in store."} />
+          {items.length ? (
+            <div className="products">
+              {items.map((p) => (
+                <ProductCard p={p} key={p.slug} />
+              ))}
+            </div>
+          ) : (
+            <div className="empty">
+              <p>
+                Pieces in this category change often and many are one of a kind. Call or message us and we will tell you what is
+                available.
+              </p>
+            </div>
+          )}
+          <p className="fine">Availability and specifications are confirmed in store. Prices on request.</p>
+        </div>
+      </section>
+
+      <section>
+        <div className="wrap lic-grid">
+          <div>
+            <span className="label">Buying Guide</span>
+            <h2>Before you choose.</h2>
+            <LicenceNotice />
+          </div>
+          <ol className="checklist">
+            {c.guide.map((g) => (
+              <li key={g}>{g}</li>
+            ))}
+            <li>
+              Unsure about your licence? <TextLink href="/licence-help/">Read our licence guides</TextLink>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section className="licence">
+        <div className="wrap form-wrap">
+          <EnquiryForm dark={false} title={`Ask about ${c.name.toLowerCase()}`} intro="Tell us what you are looking for. We reply on WhatsApp during store hours." />
+        </div>
+      </section>
+    </>
+  );
+}

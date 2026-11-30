@@ -1,0 +1,83 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { guideBySlug, guides, guidesUpdated, site } from "@/lib/site";
+import { PageHero } from "@/components/page";
+import { Arrow } from "@/components/ui";
+
+type Params = { params: Promise<{ guide: string }> };
+
+export function generateStaticParams() {
+  return guides.map((g) => ({ guide: g.slug }));
+}
+export const dynamicParams = false;
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const g = guideBySlug((await params).guide);
+  return g ? { title: `${g.title}: Licence Guide`, description: `${g.text} ${g.who}` } : {};
+}
+
+export default async function GuidePage({ params }: Params) {
+  const g = guideBySlug((await params).guide);
+  if (!g) notFound();
+  const others = guides.filter((x) => x.slug !== g.slug);
+
+  return (
+    <>
+      <PageHero
+        crumbs={[{ label: "Licence Help", href: "/licence-help/" }, { label: g.title }]}
+        label="Licence Guide"
+        title={g.title}
+        intro={g.text}
+      >
+        <p className="updated">Last updated {guidesUpdated}</p>
+      </PageHero>
+
+      <section className="pt-0">
+        <div className="wrap guide-grid">
+          <article className="prose guide-body">
+            <h2>Who this is for</h2>
+            <p>{g.who}</p>
+
+            <h2>Step by step</h2>
+            <ol className="numbered">
+              {g.steps.map((s) => (
+                <li key={s}>{s}</li>
+              ))}
+            </ol>
+
+            <h2>Documents needed</h2>
+            <ul className="checklist">
+              {g.documents.map((d) => (
+                <li key={d}>{d}</li>
+              ))}
+            </ul>
+            <p className="note-sm">
+              Requirements can change and the licensing authority may ask for more. Please confirm with them before you apply.
+            </p>
+          </article>
+
+          <aside className="guide-side">
+            <div className="help-card">
+              <span className="label">How We Can Help</span>
+              <p>{g.help}</p>
+              <a className="btn btn-brass" href={`tel:${site.phone.tel}`}>
+                Call {site.phone.display}
+              </a>
+              <p className="disclaim-dark">We offer guidance only. Licences are issued solely by the licensing authority.</p>
+            </div>
+            <nav className="side-guides" aria-label="Other guides">
+              <span className="label">Other Guides</span>
+              {others.map((o) => (
+                <Link key={o.slug} href={`/licence-help/${o.slug}/`}>
+                  <span>{o.title}</span>
+                  <Arrow />
+                </Link>
+              ))}
+            </nav>
+          </aside>
+        </div>
+      </section>
+    </>
+  );
+}

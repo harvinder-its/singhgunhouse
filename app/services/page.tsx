@@ -1,0 +1,81 @@
+import type { Metadata } from "next";
+import { serviceSteps, services } from "@/lib/site";
+import { CtaBand, PageHero } from "@/components/page";
+import EnquiryForm from "@/components/EnquiryForm";
+import { Photo } from "@/components/ui";
+
+export const metadata: Metadata = {
+  title: "Services",
+  description: "Firearm servicing, cleaning, repairs, valuation and safe custody at Singh Gun House, Sector 17, Chandigarh.",
+};
+
+export default function ServicesPage() {
+  return (
+    <>
+      <PageHero
+        crumbs={[{ label: "Services" }]}
+        label="Services"
+        title={
+          <>
+            Expert care <em>for every firearm.</em>
+          </>
+        }
+        intro="From routine cleaning to heirloom valuation, handled by people who have looked after Chandigarh's firearms for fifty years."
+        aside={<Photo caption="Workshop photograph" className="ph-photo" />}
+      />
+
+      <section className="pt-0">
+        <div className="wrap">
+          <div className="svc-rows">
+            {services.map((s, i) => (
+              <article className="svc-row" key={s.title}>
+                <span className="n">{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <h2>{s.title}</h2>
+                  <p>{s.text}</p>
+                </div>
+                <ul>
+                  {s.points.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="paper-2">
+        <div className="wrap">
+          <span className="label">How It Works</span>
+          <h2>Three simple steps.</h2>
+          <ol className="steps steps-3">
+            {serviceSteps.map((s, i) => (
+              <li className="step" key={s.title}>
+                <span className="n">STEP {String(i + 1).padStart(2, "0")}</span>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section id="book">
+        <div className="wrap lic-grid">
+          <div>
+            <span className="label">Book a Service</span>
+            <h2>Tell us what you need.</h2>
+            <p className="intro">
+              Share the firearm and the work you have in mind. We will reply on WhatsApp with timings. Please bring a copy of your
+              valid licence when you drop it off.
+            </p>
+          </div>
+          <EnquiryForm dark={false} title="Book a service" intro="We reply on WhatsApp during store hours." defaultTopic="Servicing or repairs" />
+        </div>
+      </section>
+
+      <CtaBand />
+    </>
+  );
+}

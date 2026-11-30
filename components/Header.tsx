@@ -1,11 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import { nav, site } from "@/lib/site";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const path = usePathname();
   return (
     <>
       <div className="util">
@@ -20,14 +23,20 @@ export default function Header() {
       </div>
       <header>
         <div className="wrap head">
-          <a className="logo" href="#top" aria-label="Singh Gun House home">
+          <Link className="logo" href="/" aria-label="Singh Gun House home">
             <Logo />
-          </a>
+          </Link>
           <nav id="nav" aria-label="Main" className={open ? "open" : undefined}>
             {nav.map((item) => (
-              <a key={item.href} className="nl" href={item.href} onClick={() => setOpen(false)}>
+              <Link
+                key={item.href}
+                className="nl"
+                href={item.href}
+                aria-current={path?.startsWith(item.href.slice(0, -1)) ? "page" : undefined}
+                onClick={() => setOpen(false)}
+              >
                 {item.label}
-              </a>
+              </Link>
             ))}
             {/* Punjabi version planned for phase 2 */}
             <span className="lang" aria-label="Language">

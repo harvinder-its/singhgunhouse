@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { site } from "@/lib/site";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import "./globals.css";
 
 const caslonDisplay = localFont({
@@ -33,7 +35,10 @@ const gurmukhi = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Singh Gun House | Licensed Arms Dealer in Sector 17, Chandigarh since 1975",
+  title: {
+    default: "Singh Gun House | Licensed Arms Dealer in Sector 17, Chandigarh since 1975",
+    template: "%s | Singh Gun House, Chandigarh",
+  },
   description:
     "Singh Gun House, SCO 38-39, Sector 17-A, Chandigarh. Licensed arms and ammunition dealer since 1975. Servicing, repairs and arms licence guidance. Sales in store only, to valid licence holders.",
   openGraph: {
@@ -76,7 +81,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-IN" className={fonts}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        {children}
+        <Header />
+        <main id="top">{children}</main>
+        <Footer />
       </body>
     </html>
   );

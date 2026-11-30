@@ -23,7 +23,7 @@ export default function Visit() {
         <div className="visit-grid">
           <div>
             <span className="label">Visit the Store</span>
-            <h2>Come and see us in Sector 17.</h2>
+            <h2>Come and see us in Sector&nbsp;17.</h2>
             <div className="vlist">
               {rows.map((r) => (
                 <div className="vrow" key={r.k}>
