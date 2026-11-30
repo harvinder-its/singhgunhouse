@@ -5,9 +5,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
-const caslonDisplay = localFont({
-  src: "./fonts/LibreCaslonDisplay-Regular.ttf",
-  variable: "--font-caslon-display",
+const bebas = localFont({
+  src: "./fonts/BebasNeue-Regular.ttf",
+  variable: "--font-bebas",
   display: "swap",
 });
 const caslonText = localFont({
@@ -18,9 +18,9 @@ const caslonText = localFont({
   variable: "--font-caslon-text",
   display: "swap",
 });
-const franklin = localFont({
-  src: "./fonts/LibreFranklin-Variable.ttf",
-  variable: "--font-franklin",
+const workSans = localFont({
+  src: "./fonts/WorkSans-Variable.ttf",
+  variable: "--font-work",
   display: "swap",
 });
 const garamond = localFont({
@@ -76,7 +76,7 @@ const jsonLd = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const fonts = [caslonDisplay, caslonText, franklin, garamond, gurmukhi].map((f) => f.variable).join(" ");
+  const fonts = [bebas, caslonText, workSans, garamond, gurmukhi].map((f) => f.variable).join(" ");
   return (
     <html lang="en-IN" className={fonts}>
       <body>

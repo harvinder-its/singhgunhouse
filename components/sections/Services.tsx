@@ -1,27 +1,43 @@
+import Link from "next/link";
 import { services } from "@/lib/site";
-import { SectionHead, TextLink } from "../ui";
+import { IconCustody, IconRepairs, IconServicing, IconValuation } from "../Icons";
+
+const icons = [IconServicing, IconRepairs, IconValuation, IconCustody];
 
 export default function Services() {
   return (
-    <section id="services">
+    <section id="services" className="svc2">
       <div className="wrap">
-        <SectionHead
-          label="Services"
-          title="Care for every firearm you own."
-          intro="Expert hands for everyday upkeep and for pieces that have been in the family for years."
-        />
-        <div className="svc">
-          {services.map((s, i) => (
-            <div className="svc-item" key={s.title}>
-              <span className="n">{String(i + 1).padStart(2, "0")}</span>
-              <h3>{s.title}</h3>
-              <p>{s.text}</p>
-            </div>
-          ))}
+        <div className="split-head">
+          <div>
+            <span className="label">Services</span>
+            <h2>Your licensed dealer for every need</h2>
+          </div>
+          <div>
+            <p>
+              Beyond the Gunroom, we look after the firearms you already own. Servicing, repairs, honest valuation and secure
+              custody, handled with the same care for fifty years.
+            </p>
+            <p>Please bring a copy of your valid licence with any firearm you drop off.</p>
+          </div>
         </div>
-        <p className="more">
-          <TextLink href="/services/">All services</TextLink>
-        </p>
+        <div className="icon-row">
+          {services.map((s, i) => {
+            const Icon = icons[i];
+            return (
+              <Link className="icon-item" href="/services/" key={s.title}>
+                <span className="icon">
+                  <Icon />
+                </span>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+                <span className="arrow" aria-hidden="true">
+                  &rarr;
+                </span>
+              </Link>
+            );
+          })}
+        </div>
       </div>
     </section>
   );

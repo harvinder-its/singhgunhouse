@@ -25,6 +25,8 @@ export const site = {
   mapEmbed:
     "https://www.google.com/maps?q=Singh+Gun+House,+SCO+38-39,+Sector+17A,+Chandigarh&output=embed",
   owner: "Jugraj Singh Mann",
+  // TODO: add the store's arms dealer licence number once the client shares it; the row stays hidden until then.
+  dealerLicence: "" as string,
 } as const;
 
 export const whatsappLink = (message?: string) =>
@@ -382,4 +384,19 @@ export const visitTips = [
   { k: "Parking", v: "Public parking is available in the Sector 17 parking areas nearby." },
   { k: "Landmark", v: "We are in Sector 17-A, near the Taj Hotel." },
   { k: "Call ahead", v: "For a licence question or a valuation, call before you visit so we can give you time." },
+];
+
+export const collections = [
+  { title: "Sporting Shotguns", slug: "shotguns", text: "Single and double barrel, including the classic 12 bore." },
+  { title: "Rifles", slug: "rifles", text: "Sporting and target rifles in common bores." },
+  { title: "Pistols & Revolvers", slug: "pistols-revolvers", text: "For licence holders whose licence covers a handgun." },
+  { title: "Air Guns & Target", slug: "air-guns", text: "Air rifles and pistols for practice and sport." },
+  { title: "Heirloom & Antique", slug: "antique-collectable", text: "Valuation and guidance for family pieces." },
+];
+
+export const complianceFacts = [
+  { k: "The law", v: "We operate under the Arms Act, 1959 and the Arms Rules, 2016, as a licensed arms and ammunition dealer in U.T. Chandigarh." },
+  { k: "What we sell", v: "Only arms and ammunition permitted for civilian licence holders. We do not deal in prohibited arms." },
+  { k: "Who can buy", v: "Holders of a valid arms licence, with the matching bore endorsed, on producing the original licence and photo ID." },
+  { k: "How you buy", v: "There is no online checkout. Every sale is completed in person at our store in Sector 17-A." },
 ];

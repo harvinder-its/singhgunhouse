@@ -1,25 +1,42 @@
-import { products } from "@/lib/site";
-import ProductCard from "../ProductCard";
-import { SectionHead } from "../ui";
+import Link from "next/link";
+import { products, whatsappLink } from "@/lib/site";
+import { Photo } from "../ui";
 
 export default function Featured() {
   return (
-    <section className="featured">
+    <section className="featured2">
       <div className="wrap">
-        <SectionHead
-          label="Featured in the Gunroom"
-          title="A few pieces worth a closer look."
-          intro="Ask us about availability and details. Prices are shared in store or on request."
-        />
-        <div className="products">
-          {products.map((p) => (
-            <ProductCard p={p} key={p.slug} />
-          ))}
+        <div className="center-head">
+          <span className="label">The Gunroom</span>
+          <h2>Featured pieces</h2>
         </div>
-        <p className="fine">
-          Availability and specifications are confirmed in store. Firearms and ammunition are sold only in person, against a valid
-          arms licence and as per the Arms Act, 1959 and the Arms Rules, 2016.
-        </p>
+        <div className="ptiles">
+          {products.map((p) => {
+            const href = `/the-gunroom/product/${p.slug}/`;
+            const licence = p.specs.find(([k]) => k === "Licence")?.[1];
+            return (
+              <article className="ptile" key={p.slug}>
+                <Link href={href} className="ptile-img" tabIndex={-1} aria-hidden="true">
+                  <Photo caption="Product photograph" />
+                </Link>
+                <h3>
+                  <Link href={href}>{p.name}</Link>
+                </h3>
+                <p className="ptile-spec">{p.specs.slice(0, 2).map(([, v]) => v).join(" · ")}</p>
+                <p className="ptile-licence">Licence: {licence}</p>
+                <a className="ptile-ask" href={whatsappLink(`Hello, I would like to know more about the ${p.name}.`)} target="_blank" rel="noopener">
+                  Ask on WhatsApp <span aria-hidden="true">&rarr;</span>
+                </a>
+              </article>
+            );
+          })}
+        </div>
+        <div className="center-cta">
+          <Link className="btn btn-navy" href="/the-gunroom/">
+            View the Gunroom
+          </Link>
+          <p className="fine">Prices on request. Availability and specifications are confirmed in store.</p>
+        </div>
       </div>
     </section>
   );

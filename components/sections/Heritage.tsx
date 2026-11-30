@@ -1,33 +1,31 @@
-import { timeline } from "@/lib/site";
-import { Photo, TextLink } from "../ui";
+import Link from "next/link";
+import { site, timeline } from "@/lib/site";
+import { Photo } from "../ui";
 
 export default function Heritage() {
   return (
-    <section id="heritage" className="dark heritage">
-      <div className="wrap heritage-grid">
-        <Photo dark caption="Archive photograph, 1970s" />
-        <div className="body">
-          <span className="label">Our Heritage</span>
-          <h2>The same address, the same values, since 1975.</h2>
+    <section id="heritage" className="intro2">
+      <div className="wrap intro-grid">
+        {/* Replace with a photograph of the store counter or the family at work */}
+        <Photo caption="Store photograph, Sector 17" className="intro-photo" />
+        <div className="intro-body">
+          <span className="label">Welcome to {site.name}</span>
+          <h2>Fifty years of trust, at the same address since {site.founded}</h2>
           <p>
-            Singh Gun House opened its doors at SCO 38-39 in Sector 17-A, in the heart of Le Corbusier&rsquo;s Chandigarh. Shooters,
-            collectors and licence holders from across the tricity have come to us ever since.
+            We opened at SCO 38-39, Sector 17-A, in the heart of Le Corbusier&rsquo;s Chandigarh. Shooters, collectors and licence
+            holders from across the tricity have come to us ever since, and many now bring their own children.
           </p>
-          <p>
-            Some of our customers first visited as children with their parents. Today they bring their own families. That trust is
-            what we work to keep, one honest conversation at a time.
-          </p>
-          <div className="timeline">
+          <div className="mini-tl">
             {timeline.map((t) => (
-              <div className="tl" key={t.year}>
+              <div key={t.year}>
                 <b>{t.year}</b>
                 <span>{t.text}</span>
               </div>
             ))}
           </div>
-          <p className="more">
-            <TextLink href="/our-story/">Read our story</TextLink>
-          </p>
+          <Link className="btn btn-navy" href="/our-story/">
+            Read Our Story
+          </Link>
         </div>
       </div>
     </section>
