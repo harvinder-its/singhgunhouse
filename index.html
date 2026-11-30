@@ -3,278 +3,607 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Singh Gun House | Licensed Arms Dealer, Sector 17 Chandigarh, since 1975</title>
-<meta name="description" content="Singh Gun House, SCO 38-39, Sector 17-A, Chandigarh. Licensed arms and ammunition dealers since 1975. Air guns, servicing, repairs and arms licence guidance.">
+<title>Singh Gun House | Licensed Arms Dealer in Sector 17, Chandigarh since 1975</title>
+<meta name="description" content="Singh Gun House, SCO 38-39, Sector 17-A, Chandigarh. Licensed arms and ammunition dealer since 1975. Servicing, repairs and arms licence guidance. Sales in store only, to valid licence holders.">
+<meta name="theme-color" content="#14223D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;1,400&family=Libre+Franklin:wght@400;500;600&family=Noto+Serif+Gurmukhi:wght@500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;1,400&family=Libre+Franklin:wght@400;500;600&family=Noto+Serif+Gurmukhi:wght@500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Store","name":"Singh Gun House","description":"Licensed arms and ammunition dealers in Sector 17, Chandigarh since 1975","foundingDate":"1975","telephone":"+91-172-2707542","address":{"@type":"PostalAddress","streetAddress":"SCO 38-39, Sector 17-A","addressLocality":"Chandigarh","postalCode":"160017","addressCountry":"IN"},"openingHours":"Mo-Sa 10:00-18:30"}
+{"@context":"https://schema.org","@type":"Store","name":"Singh Gun House","description":"Licensed arms and ammunition dealer in Sector 17, Chandigarh since 1975","foundingDate":"1975","telephone":"+91-172-2707542","address":{"@type":"PostalAddress","streetAddress":"SCO 38-39, Sector 17-A, near Taj Hotel","addressLocality":"Chandigarh","postalCode":"160017","addressCountry":"IN"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"18:30"}]}
 </script>
 <style>
-:root{--navy:#14223D;--navy-deep:#0D1729;--brass:#B8955A;--brass-light:#D9BC84;--brass-ink:#7A5C2E;--paper:#F5F0E6;--paper-2:#ECE4D4;--rule:#D8CDB6;--ink:#1F1F1F;--soft:#55514A}
+:root{
+--navy:#14223D;--navy-deep:#0D1729;--navy-2:#1B2C4C;
+--brass:#B8955A;--brass-light:#D9BC84;--brass-ink:#7A5C2E;
+--paper:#F5F0E6;--paper-2:#ECE4D4;--paper-3:#FBF8F2;
+--rule:#D8CDB6;--ink:#1F1F1F;--soft:#55514A;
+--line-dark:rgba(217,188,132,.28);
+--display:'Libre Caslon Display',Georgia,serif;
+--text-serif:'Libre Caslon Text',Georgia,serif;
+--sans:'Libre Franklin',system-ui,sans-serif;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Libre Franklin',system-ui,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img,svg{display:block}
+h1,h2,h3{font-family:var(--display);font-weight:400;color:var(--navy);margin:0}
+p{margin:0}
 .wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 32px}
-.serif{font-family:'Libre Caslon Display',Georgia,serif}
-.label{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-ink)}
+.label{display:block;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-ink)}
+.dark .label{color:var(--brass-light)}
+.pa{font-family:'Noto Serif Gurmukhi',serif}
+section{padding:112px 0}
+h2{font-size:clamp(36px,4.2vw,58px);line-height:1.08;letter-spacing:-.01em;margin-top:16px}
+.dark{background:var(--navy);color:#E9E2D4}
+.dark h2,.dark h3{color:var(--paper)}
+.intro{color:var(--soft);font-size:17px;max-width:440px}
+.dark .intro{color:#C9C1B1}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
+.textlink{display:inline-flex;gap:10px;align-items:center;font-size:14px;font-weight:600;letter-spacing:.04em;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:3px}
+.textlink:hover{color:var(--brass-ink)}
+.dark .textlink{color:var(--brass-light)}
 
-/* utility bar */
-.util{background:var(--navy-deep);color:#CFC6B5;font-size:13px}
-.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
-.util a{text-decoration:none;color:var(--brass-light)}
-
-/* header */
-header{background:var(--paper);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:20}
-.head{display:flex;align-items:center;justify-content:space-between;gap:24px;height:88px}
-.head .logo svg{width:196px;height:auto}
-nav{display:flex;align-items:center;gap:34px}
-nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--navy)}
-nav a:hover{color:var(--brass-ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;font-size:14px;font-weight:600;letter-spacing:.04em;text-decoration:none;border-radius:2px;transition:background .2s,color .2s}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.04em;text-decoration:none;border-radius:2px;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .btn-navy{background:var(--navy);color:var(--paper)}
-.btn-navy:hover{background:#1E3157}
-.btn-ghost{border:1px solid var(--navy);color:var(--navy)}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-ghost{border-color:var(--navy);color:var(--navy);background:transparent}
 .btn-ghost:hover{background:var(--navy);color:var(--paper)}
 .btn-brass{background:var(--brass-light);color:var(--navy)}
 .btn-brass:hover{background:#E6CD9C}
-
-/* hero */
-.hero{padding:88px 0 96px}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:stretch}
-.hero h1{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;font-size:clamp(48px,6.6vw,94px);line-height:1.04;letter-spacing:-.015em;color:var(--navy);margin:22px 0 28px}
-.hero h1 em{font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;font-size:.9em;color:var(--brass-ink)}
-.hero .lede{font-size:19px;color:var(--soft);max-width:540px;margin:0 0 40px}
+.btn-line{border-color:var(--brass-light);color:var(--brass-light);background:transparent}
+.btn-line:hover{background:var(--brass-light);color:var(--navy)}
 .actions{display:flex;gap:14px;flex-wrap:wrap}
-.panel{background:var(--navy);color:var(--paper);padding:56px 48px;display:flex;flex-direction:column;justify-content:center;gap:48px;position:relative}
-.panel::after{content:"";position:absolute;inset:12px;border:1px solid rgba(217,188,132,.35);pointer-events:none}
-.panel svg{width:100%;height:auto}
 
-.pa{font-family:'Noto Serif Gurmukhi',serif;font-size:22px;color:var(--brass-light);text-align:center;margin:-24px 0 0;position:relative;z-index:1}
-.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:15px;position:relative;z-index:1}
-.hours dt{color:var(--brass-light);font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding-top:3px}
-.hours dd{margin:0;color:#E9E2D4}
+/* photo placeholder: replaced by real shoot images */
+.photo{position:relative;background:var(--paper-2);background-image:repeating-linear-gradient(135deg,rgba(122,92,46,.07) 0 1px,transparent 1px 9px);overflow:hidden}
+.photo::after{content:attr(data-caption);position:absolute;left:14px;bottom:12px;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(122,92,46,.7)}
+.photo.on-dark{background-color:#22355A;background-image:repeating-linear-gradient(135deg,rgba(217,188,132,.08) 0 1px,transparent 1px 9px)}
+.photo.on-dark::after{color:rgba(217,188,132,.6)}
 
-/* fact strip */
-.strip{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+/* utility bar */
+.util{background:var(--navy-deep);color:#CFC6B5;font-size:13px}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px}
+.util a{text-decoration:none;color:var(--brass-light)}
+
+/* header */
+header{background:rgba(245,240,230,.97);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:30;backdrop-filter:blur(6px)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:24px;height:86px}
+.logo svg{width:188px;height:auto}
+nav{display:flex;align-items:center;gap:30px}
+nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--navy)}
+nav a:hover{color:var(--brass-ink)}
+.lang{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft);padding-left:24px;border-left:1px solid var(--rule)}
+.lang b{color:var(--navy);font-weight:600}
+.lang .pa{font-size:14px}
+.menu-btn{display:none;background:none;border:1px solid var(--navy);color:var(--navy);height:42px;padding:0 16px;font:600 13px var(--sans);letter-spacing:.08em;border-radius:2px;cursor:pointer}
+
+/* 1 hero */
+.hero{padding:84px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:72px;align-items:stretch}
+.hero-copy{display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(46px,6.2vw,90px);line-height:1.03;letter-spacing:-.015em;margin:22px 0 28px}
+.hero h1 em{display:block;font-family:var(--text-serif);font-style:italic;font-size:.86em;color:var(--brass-ink)}
+.lede{font-size:19px;color:var(--soft);max-width:540px;margin-bottom:40px}
+.hero-note{margin-top:34px;padding-top:22px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--soft);max-width:520px}
+.facade{background:var(--navy);position:relative;padding:44px 40px 30px;display:flex;flex-direction:column;gap:22px}
+.facade::after{content:"";position:absolute;inset:12px;border:1px solid var(--line-dark);pointer-events:none}
+.facade svg{width:100%;height:auto}
+.facade-cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:#C9C1B1;font-size:13px;position:relative;z-index:1}
+.facade-cap .pa{font-size:20px;color:var(--brass-light)}
+
+/* 2 trust strip */
+.strip{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
 .strip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.strip-item{padding:34px 28px;border-left:1px solid var(--rule)}
+.strip-item{padding:32px 28px;border-left:1px solid var(--rule)}
 .strip-item:first-child{border-left:0;padding-left:0}
-.strip-item b{display:block;font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;font-size:36px;color:var(--navy);line-height:1.1}
+.strip-item b{display:block;font-family:var(--display);font-weight:400;font-size:32px;color:var(--navy);line-height:1.15}
 .strip-item span{font-size:14px;color:var(--soft)}
+.strip-item a{color:var(--soft)}
 
-/* about */
-section{padding:110px 0}
-.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px}
-h2{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;font-size:clamp(38px,4.4vw,60px);line-height:1.08;letter-spacing:-.01em;color:var(--navy);margin:16px 0 0}
-.body p{font-size:17px;color:#3A3732;margin:0 0 20px}
-blockquote{margin:40px 0 0;padding:28px 0 0;border-top:1px solid var(--rule)}
-blockquote p{font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;font-size:26px;line-height:1.3;color:var(--navy);margin:0 0 10px}
-blockquote cite{font-style:normal;font-size:13px;color:var(--soft);letter-spacing:.06em}
+/* 3 categories */
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px}
+.cat{text-decoration:none;display:block}
+.cat .photo{aspect-ratio:4/3;transition:filter .3s}
+.cat:hover .photo{filter:brightness(.96)}
+.cat-body{display:grid;grid-template-columns:44px 1fr auto;gap:4px 8px;align-items:baseline;padding-top:20px;border-bottom:1px solid var(--rule);padding-bottom:18px}
+.cat .n{font-family:var(--text-serif);font-style:italic;font-size:18px;color:var(--brass-ink)}
+.cat h3{font-size:27px;line-height:1.2}
+.cat .arrow{font-size:18px;color:var(--brass-ink);transition:transform .2s}
+.cat:hover .arrow{transform:translateX(4px)}
+.cat p{grid-column:2 / 4;font-size:15px;color:var(--soft)}
 
-/* services */
-.services{background:#FBF8F2;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
-.svc-head p{max-width:420px;color:var(--soft);margin:0}
-.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:72px}
-.svc-item{display:grid;grid-template-columns:64px 1fr;gap:8px;padding:30px 0;border-top:1px solid var(--rule)}
-.svc-item .n{font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;font-size:20px;color:var(--brass-ink)}
-.svc-item h3{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;font-size:29px;line-height:1.2;color:var(--navy);margin:0 0 6px}
-.svc-item p{margin:0;color:var(--soft);font-size:15.5px}
+/* 4 featured */
+.featured{background:var(--paper-3);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.product{background:#fff;border:1px solid var(--rule);display:flex;flex-direction:column}
+.product .photo{aspect-ratio:3/2;background-color:var(--paper)}
+.product-body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.product .kind{font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-ink)}
+.product h3{font-size:25px;line-height:1.2;margin:8px 0 18px}
+.specs{margin:0 0 24px;border-top:1px solid var(--rule)}
+.specs div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.specs dt{color:var(--soft)}
+.specs dd{margin:0;color:var(--ink);font-weight:500}
+.product .btn{margin-top:auto;width:100%;min-height:46px}
+.fine{margin-top:36px;font-size:13.5px;color:var(--soft);max-width:760px}
 
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:56px;border-top:2px solid var(--navy)}
+/* 5 brands */
+.brands{padding:72px 0}
+.brands-grid{display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:center}
+.brands h2{font-size:clamp(28px,2.8vw,38px)}
+.plates{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-left:1px solid var(--rule)}
+.plate{height:96px;display:flex;align-items:center;justify-content:center;border-right:1px solid var(--rule);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#A79E8C}
+
+/* 6 heritage */
+.heritage-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:start}
+.heritage .photo::after{left:28px;bottom:26px}
+.heritage .photo{aspect-ratio:4/5;outline:1px solid rgba(217,188,132,.35);outline-offset:-14px}
+.heritage .body p{font-size:17px;color:#D4CCBC;margin-top:20px}
+.heritage .body p:first-of-type{margin-top:28px}
+.timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-top:1px solid var(--brass-light)}
+.tl{padding:22px 22px 0 0;position:relative}
+.tl::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--brass-light)}
+.tl b{display:block;font-family:var(--display);font-weight:400;font-size:30px;color:var(--brass-light);line-height:1.1}
+.tl span{display:block;margin-top:8px;font-size:14.5px;color:#C9C1B1}
+
+/* 7 services */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--navy)}
+.svc-item{padding:30px 28px 8px 0}
+.svc-item + .svc-item{padding-left:28px;border-left:1px solid var(--rule)}
+.svc-item .n{font-family:var(--text-serif);font-style:italic;font-size:18px;color:var(--brass-ink)}
+.svc-item h3{font-size:26px;line-height:1.2;margin:10px 0 10px}
+.svc-item p{font-size:15px;color:var(--soft)}
+
+/* 8 licence help */
+.licence{background:var(--paper-2)}
+.lic-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.lic-grid .intro{margin-top:24px}
+.disclaim{margin-top:32px;padding:20px 22px;border-left:2px solid var(--brass);background:rgba(255,255,255,.45);font-size:14px;color:#4A463F;max-width:460px}
+.guides{border-top:1px solid var(--navy)}
+.guide{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:26px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.guide .n{font-family:var(--text-serif);font-style:italic;font-size:18px;color:var(--brass-ink)}
+.guide h3{font-size:26px;line-height:1.2}
+.guide p{font-size:14.5px;color:var(--soft);margin-top:4px}
+.guide .arrow{font-size:20px;color:var(--brass-ink);transition:transform .2s}
+.guide:hover .arrow{transform:translateX(4px)}
+.guide:hover h3{color:var(--brass-ink)}
+
+/* 9 steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--navy)}
 .step{padding:30px 28px 0 0}
 .step .n{font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--brass-ink)}
-.step h3{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;font-size:26px;color:var(--navy);margin:10px 0 8px;line-height:1.2}
-.step p{margin:0;font-size:15px;color:var(--soft)}
+.step h3{font-size:25px;line-height:1.2;margin:10px 0 8px}
+.step p{font-size:15px;color:var(--soft)}
 
-/* visit */
-.visit{background:var(--navy);color:var(--paper)}
-.visit h2{color:var(--paper)}
-.visit .label{color:var(--brass-light)}
-.visit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:stretch}
-.vlist{margin:40px 0 40px;border-top:1px solid rgba(217,188,132,.3)}
-.vrow{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid rgba(217,188,132,.3);font-size:16.5px;color:#E9E2D4}
+/* 10 letter */
+.letter{background:var(--paper-3);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.letter-grid{display:grid;grid-template-columns:340px 1fr;gap:80px;align-items:center;max-width:1040px;margin:0 auto}
+.letter .photo{aspect-ratio:4/5}
+.letter-text p{font-family:var(--text-serif);font-size:21px;line-height:1.6;color:#2E2B27;margin-top:20px}
+.letter-text p.salute{font-style:italic;margin-top:24px}
+.sign{margin-top:32px;padding-top:22px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sign b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--navy)}
+.sign span{font-size:13px;color:var(--soft);letter-spacing:.04em}
+
+/* 11 reviews */
+.reviews{text-align:center}
+.reviews .wrap{max-width:960px}
+.big-quote{font-family:var(--text-serif);font-style:italic;font-size:clamp(30px,3.6vw,48px);line-height:1.25;color:var(--navy);margin:28px 0 24px}
+.big-quote::before{content:"\201C"}
+.big-quote::after{content:"\201D"}
+.reviews cite{display:block;font-style:normal;font-size:14px;color:var(--soft);letter-spacing:.04em}
+.reviews .textlink{margin-top:36px}
+
+/* 12 visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.vlist{margin:36px 0 36px;border-top:1px solid var(--line-dark)}
+.vrow{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-dark);font-size:16px;color:#E9E2D4}
 .vrow span{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-light);padding-top:4px}
 .vrow a{text-decoration:none}
 .vrow a:hover{color:var(--brass-light)}
-.map{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.35) contrast(1.05)}
+.form{background:var(--navy-deep);padding:40px;position:relative}
+.form::after{content:"";position:absolute;inset:10px;border:1px solid rgba(217,188,132,.18);pointer-events:none}
+.form h3{font-size:30px}
+.form > p{font-size:14.5px;color:#BDB4A3;margin:8px 0 26px}
+.field{display:block;margin-bottom:18px;position:relative;z-index:1}
+.field span{display:block;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-light);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(217,188,132,.4);color:var(--paper);font:400 16px var(--sans);padding:8px 0 10px;border-radius:0;outline:none}
+.field select option{color:var(--ink)}
+.field textarea{resize:vertical;min-height:84px}
+.field input:focus,.field select:focus,.field textarea:focus{border-bottom-color:var(--brass-light)}
+.two-f{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.check{display:grid;grid-template-columns:20px 1fr;gap:12px;font-size:13.5px;color:#C9C1B1;margin:8px 0 26px;position:relative;z-index:1}
+.check input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--brass-light)}
+.form .btn{position:relative;z-index:1;width:100%}
+.map-wrap{margin-top:72px;border-top:1px solid var(--line-dark);padding-top:72px}
+.map{width:100%;height:420px;border:0;display:block;filter:grayscale(.4) contrast(1.05)}
 
-/* note + footer */
-.note{background:var(--paper-2);padding:26px 0;font-size:14px;color:#4A463F}
-.note .wrap{display:flex;gap:18px;align-items:baseline}
+/* 13 faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.faq{border-top:1px solid var(--navy)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:24px 0;font-family:var(--display);font-size:23px;line-height:1.3;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);font-weight:400;font-size:24px;color:var(--brass-ink);transition:transform .2s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 48px 26px 0;color:var(--soft);font-size:16px}
+
+/* 14 compliance + footer */
+.note{background:var(--paper-2);padding:28px 0;font-size:14px;color:#4A463F;border-top:1px solid var(--rule)}
+.note .wrap{display:flex;gap:22px;align-items:baseline}
 .note b{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-ink);white-space:nowrap}
-footer{background:var(--navy-deep);color:#AFA797;font-size:14px;padding:56px 0 40px}
-.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px;align-items:start}
-.foot svg{width:220px;height:auto}
-.foot h4{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-light);font-weight:600}
-.foot p{margin:0 0 6px}
-.foot a{text-decoration:none}
+footer{background:var(--navy-deep);color:#AFA797;font-size:14px;padding:64px 0 40px}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:48px;align-items:start}
+.foot svg{width:210px;height:auto}
+.foot .pa{font-size:18px;color:var(--brass-light);margin-top:18px}
+.foot h4{margin:0 0 14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-light);font-weight:600}
+.foot p{margin:0 0 7px}
+.foot a,.copy a{text-decoration:none}
+.copy a:hover{color:var(--brass-light)}
 .foot a:hover{color:var(--brass-light)}
-.copy{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.copy{margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
 
-/* responsive */
+/* mobile action bar */
+.mbar{display:none}
+
+@media (max-width:1100px){
+nav a.nl{display:none}
+.menu-btn{display:inline-block}
+nav.open{position:absolute;top:86px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--rule);flex-direction:column;align-items:flex-start;gap:0;padding:12px 32px 24px}
+nav.open a.nl{display:block;padding:12px 0;font-size:17px;width:100%;border-bottom:1px solid var(--rule)}
+nav.open .lang{border:0;padding:16px 0 0}
+nav.open .btn{display:none}
+}
 @media (max-width:980px){
-.hero-grid,.two,.visit-grid{grid-template-columns:1fr;gap:48px}
+section{padding:88px 0}
+.hero-grid,.heritage-grid,.lic-grid,.visit-grid,.faq-grid,.letter-grid,.brands-grid{grid-template-columns:1fr;gap:48px}
 .strip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .strip-item:nth-child(3){border-left:0;padding-left:0}
-.strip-item{border-top:1px solid var(--rule)}
-.strip-item:nth-child(-n+2){border-top:0}
-.svc{grid-template-columns:1fr}
-.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}
-.foot{grid-template-columns:1fr}
-nav a.nl{display:none}
+.strip-item:nth-child(n+3){border-top:1px solid var(--rule)}
+.cats,.products{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plates{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plate:nth-child(n+4){border-top:0}
+.svc,.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}
+.svc-item + .svc-item{padding-left:0;border-left:0}
+.svc-item:nth-child(even){padding-left:28px;border-left:1px solid var(--rule)}
+.heritage .photo{max-width:440px}
+.letter .photo{max-width:300px}
+.foot{grid-template-columns:1fr 1fr}
 }
-@media (max-width:560px){
+@media (max-width:640px){
+body{padding-bottom:64px}
 .wrap{padding:0 20px}
-section{padding:76px 0}
-.hero{padding:56px 0 64px}
-.head{height:72px}
-.head .logo svg{width:150px}
-.panel{padding:36px 28px}
-.steps{grid-template-columns:1fr}
-.vrow{grid-template-columns:1fr;gap:4px}
-.note .wrap{flex-direction:column;gap:6px}
+section{padding:72px 0}
 .util .hide-sm{display:none}
-.strip-item b{font-size:26px}
-.strip-item{padding:26px 16px}
+.util .wrap{justify-content:center}
+.head{height:70px}
+.logo svg{width:146px}
+nav.open{top:70px;padding:8px 20px 20px}
+nav .btn{display:none}
+.lang{display:none}
+nav.open .lang{display:flex}
+.hero{padding:48px 0 64px}
+.lede{font-size:17px}
+.facade{padding:30px 24px 22px}
+.strip-item{padding:22px 14px}
+.strip-item b{font-size:24px}
+.strip-item span{font-size:13px}
+.cats,.products{grid-template-columns:1fr}
+.svc,.steps,.timeline{grid-template-columns:1fr}
+.svc-item:nth-child(even){padding-left:0;border-left:0}
+.svc-item{border-bottom:1px solid var(--rule);padding-bottom:26px}
+.tl{padding-bottom:22px}
+.plates{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plate:nth-child(n+3){border-top:0}
+.plate{height:76px}
+.guide h3{font-size:23px}
+.two-f{grid-template-columns:1fr;gap:0}
+.form{padding:30px 22px}
+.letter-text p{font-size:19px}
+.vrow{grid-template-columns:1fr;gap:4px}
+.map{height:320px}
+.faq summary{font-size:20px}
+.faq details p{padding-right:0}
+.note .wrap{flex-direction:column;gap:6px}
+.foot{grid-template-columns:1fr;gap:32px}
+.hero .actions .btn{flex:1 1 100%}
+.cat .photo{aspect-ratio:16/9}
+.products{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -20px;padding:0 20px 8px;scrollbar-width:none}
+.products::-webkit-scrollbar{display:none}
+.product{flex:0 0 84%;scroll-snap-align:start}
+.timeline{border-top:0;border-left:1px solid var(--brass-light);margin-left:4px}
+.tl{padding:0 0 26px 24px}
+.tl::before{top:12px;left:-5px}
+.mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy-deep);border-top:1px solid rgba(217,188,132,.3)}
+.mbar a{display:flex;align-items:center;justify-content:center;height:60px;color:var(--brass-light);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.mbar a + a{border-left:1px solid rgba(217,188,132,.2)}
 }
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <div class="util"><div class="wrap">
-<span class="hide-sm">SCO 38-39, Sector 17-A, Chandigarh</span>
+<span class="hide-sm">SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh</span>
 <span>Mon to Sat, 10 AM to 6:30 PM &nbsp;·&nbsp; <a href="tel:+919316114971">+91 93161 14971</a></span>
 </div></div>
 
 <header>
 <div class="wrap head">
 <a class="logo" href="#top" aria-label="Singh Gun House home"><svg viewBox="0 0 1400 420" role="img" aria-label="Singh Gun House logo"><path d="M 50 4 H 1350 A 46 46 0 0 0 1396 50 V 370 A 46 46 0 0 0 1350 416 H 50 A 46 46 0 0 0 4 370 V 50 A 46 46 0 0 0 50 4 Z" fill="none" stroke="#14223D" style="stroke-width: 7"></path><path d="M 56 24 H 1344 A 32 32 0 0 0 1376 56 V 364 A 32 32 0 0 0 1344 396 H 56 A 32 32 0 0 0 24 364 V 56 A 32 32 0 0 0 56 24 Z" fill="none" stroke="#14223D" style="stroke-width: 2"></path><text x="700.0" y="190.0" fill="#14223D" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 700; font-size: 120px; letter-spacing: 4px; text-anchor: middle">SINGH GUN HOUSE</text><line x1="123.4" y1="247" x2="486.1" y2="247" stroke="#14223D" style="stroke-width: 3"></line><line x1="913.9" y1="247" x2="1276.6" y2="247" stroke="#14223D" style="stroke-width: 3"></line><text x="707.0" y="258.0" fill="#14223D" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 14px; text-anchor: middle">CHANDIGARH</text><path d="M 582.3515625 299.0 H 817.6484375 A 12 12 0 0 0 829.6484375 311.0 V 349.0 A 12 12 0 0 0 817.6484375 361.0 H 582.3515625 A 12 12 0 0 0 570.3515625 349.0 V 311.0 A 12 12 0 0 0 582.3515625 299.0 Z" fill="none" stroke="#14223D" style="stroke-width: 3"></path><text x="703.0" y="342.0" fill="#14223D" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 6px; text-anchor: middle">EST. 1975</text></svg></a>
-<nav aria-label="Main">
-<a class="nl" href="#about">About</a>
+<nav id="nav" aria-label="Main">
+<a class="nl" href="#heritage">Our Story</a>
+<a class="nl" href="#gunroom">The Gunroom</a>
 <a class="nl" href="#services">Services</a>
-<a class="nl" href="#process">How to Buy</a>
+<a class="nl" href="#licence">Licence Help</a>
 <a class="nl" href="#visit">Visit</a>
+<span class="lang" aria-label="Language"><b>EN</b><span aria-hidden="true">/</span><span class="pa" lang="pa">ਪੰਜਾਬੀ</span></span>
 <a class="btn btn-navy" href="tel:+919316114971">Call the Store</a>
 </nav>
+<button class="menu-btn" aria-controls="nav" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'CLOSE':'MENU'">MENU</button>
 </div>
 </header>
 
 <main id="top">
 
+<!-- 1. Hero -->
 <section class="hero">
 <div class="wrap hero-grid">
-<div>
-<p class="label">Licensed Arms &amp; Ammunition Dealers</p>
-<h1>A trusted name in Sector 17, <em>since 1975.</em></h1>
-<p class="lede">For five decades, Chandigarh has come to Singh Gun House for genuine products, honest advice and a dealer who does everything by the book.</p>
+<div class="hero-copy">
+<span class="label">Licensed Arms &amp; Ammunition Dealer</span>
+<h1>Fifty years in Sector&nbsp;17, <em>since 1975.</em></h1>
+<p class="lede">A family-run store trusted across the tricity for genuine products, honest advice and doing everything by the book.</p>
 <div class="actions">
-<a class="btn btn-navy" href="tel:+919316114971">Call +91 93161 14971</a>
-<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Get Directions</a>
+<a class="btn btn-navy" href="#visit">Plan Your Visit</a>
+<a class="btn btn-ghost" href="tel:+919316114971">Call +91 93161 14971</a>
 </div>
+<p class="hero-note">Sales are made in person at our store, only to holders of a valid arms licence.</p>
 </div>
-<aside class="panel" aria-label="Store details">
-<svg viewBox="0 0 1400 420" role="img" aria-label="Singh Gun House logo"><path d="M 50 4 H 1350 A 46 46 0 0 0 1396 50 V 370 A 46 46 0 0 0 1350 416 H 50 A 46 46 0 0 0 4 370 V 50 A 46 46 0 0 0 50 4 Z" fill="none" stroke="#D9BC84" style="stroke-width: 7"></path><path d="M 56 24 H 1344 A 32 32 0 0 0 1376 56 V 364 A 32 32 0 0 0 1344 396 H 56 A 32 32 0 0 0 24 364 V 56 A 32 32 0 0 0 56 24 Z" fill="none" stroke="#D9BC84" style="stroke-width: 2"></path><text x="700.0" y="190.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 700; font-size: 120px; letter-spacing: 4px; text-anchor: middle">SINGH GUN HOUSE</text><line x1="123.4" y1="247" x2="486.1" y2="247" stroke="#D9BC84" style="stroke-width: 3"></line><line x1="913.9" y1="247" x2="1276.6" y2="247" stroke="#D9BC84" style="stroke-width: 3"></line><text x="707.0" y="258.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 14px; text-anchor: middle">CHANDIGARH</text><path d="M 582.3515625 299.0 H 817.6484375 A 12 12 0 0 0 829.6484375 311.0 V 349.0 A 12 12 0 0 0 817.6484375 361.0 H 582.3515625 A 12 12 0 0 0 570.3515625 349.0 V 311.0 A 12 12 0 0 0 582.3515625 299.0 Z" fill="none" stroke="#D9BC84" style="stroke-width: 3"></path><text x="703.0" y="342.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 6px; text-anchor: middle">EST. 1975</text></svg>
-<p class="pa" lang="pa">ਸਿੰਘ ਗੰਨ ਹਾਊਸ</p>
-<dl class="hours">
-<dt>Open</dt><dd>Monday to Saturday, 10 AM to 6:30 PM</dd>
-<dt>Closed</dt><dd>Sunday</dd>
-<dt>Find us</dt><dd>SCO 38-39, Sector 17-A, near Taj Hotel</dd>
-</dl>
-</aside>
+<figure class="facade" style="margin:0">
+<svg viewBox="0 0 520 600" role="img" aria-label="Line drawing of the Singh Gun House storefront in Sector 17" fill="none" stroke="#D9BC84"><rect x="30" y="40" width="460" height="520" style="stroke-width:1.6"/><line x1="22" y1="40" x2="498" y2="40" style="stroke-width:3"/><line x1="30" y1="128" x2="490" y2="128" style="stroke-width:1.6"/><line x1="30" y1="216" x2="490" y2="216" style="stroke-width:1.6"/><line x1="87.5" y1="40" x2="87.5" y2="304" style="stroke-width:1.6"/><line x1="145.0" y1="40" x2="145.0" y2="304" style="stroke-width:1.6"/><line x1="202.5" y1="40" x2="202.5" y2="304" style="stroke-width:1.6"/><line x1="260.0" y1="40" x2="260.0" y2="304" style="stroke-width:1.6"/><line x1="317.5" y1="40" x2="317.5" y2="304" style="stroke-width:1.6"/><line x1="375.0" y1="40" x2="375.0" y2="304" style="stroke-width:1.6"/><line x1="432.5" y1="40" x2="432.5" y2="304" style="stroke-width:1.6"/><rect x="39.0" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="39.0" y1="116" x2="78.5" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="96.5" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="96.5" y1="116" x2="136.0" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="154.0" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="154.0" y1="116" x2="193.5" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="211.5" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="211.5" y1="116" x2="251.0" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="269.0" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="269.0" y1="116" x2="308.5" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="326.5" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="326.5" y1="116" x2="366.0" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="384.0" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="384.0" y1="116" x2="423.5" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="441.5" y="52" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="441.5" y1="116" x2="481.0" y2="116" style="stroke-width:.8" opacity=".5"/><rect x="39.0" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="39.0" y1="204" x2="78.5" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="96.5" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="96.5" y1="204" x2="136.0" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="154.0" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="154.0" y1="204" x2="193.5" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="211.5" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="211.5" y1="204" x2="251.0" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="269.0" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="269.0" y1="204" x2="308.5" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="326.5" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="326.5" y1="204" x2="366.0" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="384.0" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="384.0" y1="204" x2="423.5" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="441.5" y="140" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="441.5" y1="204" x2="481.0" y2="204" style="stroke-width:.8" opacity=".5"/><rect x="39.0" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="39.0" y1="292" x2="78.5" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="96.5" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="96.5" y1="292" x2="136.0" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="154.0" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="154.0" y1="292" x2="193.5" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="211.5" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="211.5" y1="292" x2="251.0" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="269.0" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="269.0" y1="292" x2="308.5" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="326.5" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="326.5" y1="292" x2="366.0" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="384.0" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="384.0" y1="292" x2="423.5" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="441.5" y="228" width="39.5" height="58" style="stroke-width:.8" opacity=".75"/><line x1="441.5" y1="292" x2="481.0" y2="292" style="stroke-width:.8" opacity=".5"/><rect x="30" y="304" width="460" height="58" style="stroke-width:1.6"/><rect x="78" y="314" width="364" height="38" style="stroke-width:1"/><text x="260" y="341" fill="#D9BC84" stroke="none" style="font-family:'EB Garamond',serif;font-weight:700;font-size:22px;letter-spacing:4px;text-anchor:middle">SINGH GUN HOUSE</text><line x1="30" y1="372" x2="490" y2="372" style="stroke-width:1"/><rect x="30" y="362" width="14" height="198" style="stroke-width:1.4"/><rect x="140" y="362" width="14" height="198" style="stroke-width:1.4"/><rect x="366" y="362" width="14" height="198" style="stroke-width:1.4"/><rect x="476" y="362" width="14" height="198" style="stroke-width:1.4"/><line x1="44" y1="400" x2="476" y2="400" style="stroke-width:.8" opacity=".6"/><line x1="70" y1="400" x2="70" y2="560" style="stroke-width:.8" opacity=".45"/><line x1="105" y1="400" x2="105" y2="560" style="stroke-width:.8" opacity=".45"/><line x1="180" y1="400" x2="180" y2="560" style="stroke-width:.8" opacity=".45"/><line x1="210" y1="400" x2="210" y2="560" style="stroke-width:.8" opacity=".45"/><line x1="310" y1="400" x2="310" y2="560" style="stroke-width:.8" opacity=".45"/><line x1="340" y1="400" x2="340" y2="560" style="stroke-width:.8" opacity=".45"/><line x1="410" y1="400" x2="410" y2="560" style="stroke-width:.8" opacity=".45"/><line x1="445" y1="400" x2="445" y2="560" style="stroke-width:.8" opacity=".45"/><rect x="232" y="430" width="56" height="130" style="stroke-width:1.2"/><line x1="260" y1="430" x2="260" y2="560" style="stroke-width:.8"/><text x="260" y="390" fill="#D9BC84" stroke="none" style="font-family:'EB Garamond',serif;font-weight:600;font-size:10px;letter-spacing:3px;text-anchor:middle" opacity=".85">S.C.O. 38-39</text><line x1="0" y1="560" x2="520" y2="560" style="stroke-width:1.6"/><line x1="0" y1="576" x2="520" y2="576" style="stroke-width:.8" opacity=".5"/><line x1="10" y1="560" x2="2" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="50" y1="560" x2="42" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="90" y1="560" x2="82" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="130" y1="560" x2="122" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="170" y1="560" x2="162" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="210" y1="560" x2="202" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="250" y1="560" x2="242" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="290" y1="560" x2="282" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="330" y1="560" x2="322" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="370" y1="560" x2="362" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="410" y1="560" x2="402" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="450" y1="560" x2="442" y2="576" style="stroke-width:.6" opacity=".4"/><line x1="490" y1="560" x2="482" y2="576" style="stroke-width:.6" opacity=".4"/></svg>
+<figcaption class="facade-cap"><span>SCO 38-39, Sector 17-A</span><span class="pa" lang="pa">ਸਿੰਘ ਗੰਨ ਹਾਊਸ</span></figcaption>
+</figure>
 </div>
 </section>
 
+<!-- 2. Trust strip -->
 <div class="strip"><div class="wrap strip-grid">
 <div class="strip-item"><b>Est. 1975</b><span>Five decades in business</span></div>
-<div class="strip-item"><b>Sector 17</b><span>The heart of Chandigarh</span></div>
 <div class="strip-item"><b>Licensed</b><span>Authorised arms dealer</span></div>
-<div class="strip-item"><b>All bores</b><span>Indian and imported</span></div>
+<div class="strip-item"><b>Google</b><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Read our reviews</a></span></div>
+<div class="strip-item"><b>Sector 17-A</b><span>Near Taj Hotel, Chandigarh</span></div>
 </div></div>
 
-<section id="about">
-<div class="wrap two">
-<div>
-<p class="label">Our Story</p>
-<h2>Fifty years of doing it the right way.</h2>
+<!-- 3. Shop by Category -->
+<section id="gunroom">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="label">The Gunroom</span><h2>What you will find in store.</h2></div>
+<p class="intro">Indian and imported makes, chosen with care. Every licensed item is sold only against a valid arms licence.</p>
 </div>
-<div class="body">
-<p>Singh Gun House opened its doors at SCO 38-39, Sector 17-A in 1975. Since then, shooters, collectors and licence holders across the tricity have trusted us for the right firearm and the right guidance.</p>
-<p>Whether you are buying your first firearm, renewing a licence, or caring for a family heirloom, we take the time to explain every option and every step, with complete transparency.</p>
-<blockquote>
-<p>&ldquo;Always a very pleasant experience. Love the place since I was a child.&rdquo;</p>
-<cite>Customer review on Google</cite>
-</blockquote>
+<div class="cats">
+<a class="cat" href="#gunroom"><div class="photo" data-caption="Store photograph"></div><div class="cat-body"><span class="n">i.</span><h3>Pistols &amp; Revolvers</h3><span class="arrow" aria-hidden="true">&rarr;</span><p>For licence holders, with full documentation.</p></div></a>
+<a class="cat" href="#gunroom"><div class="photo" data-caption="Store photograph"></div><div class="cat-body"><span class="n">ii.</span><h3>Rifles</h3><span class="arrow" aria-hidden="true">&rarr;</span><p>Sporting and target rifles in common bores.</p></div></a>
+<a class="cat" href="#gunroom"><div class="photo" data-caption="Store photograph"></div><div class="cat-body"><span class="n">iii.</span><h3>Shotguns</h3><span class="arrow" aria-hidden="true">&rarr;</span><p>Single and double barrel, for sport shooting.</p></div></a>
+<a class="cat" href="#gunroom"><div class="photo" data-caption="Store photograph"></div><div class="cat-body"><span class="n">iv.</span><h3>Air Guns &amp; CO2</h3><span class="arrow" aria-hidden="true">&rarr;</span><p>Air rifles and pistols for target practice and sport.</p></div></a>
+<a class="cat" href="#gunroom"><div class="photo" data-caption="Store photograph"></div><div class="cat-body"><span class="n">v.</span><h3>Ammunition &amp; Accessories</h3><span class="arrow" aria-hidden="true">&rarr;</span><p>Cartridges for licence holders, cases and cleaning kits.</p></div></a>
+<a class="cat" href="#gunroom"><div class="photo" data-caption="Store photograph"></div><div class="cat-body"><span class="n">vi.</span><h3>Antique &amp; Collectable</h3><span class="arrow" aria-hidden="true">&rarr;</span><p>Guidance for collectors and families with heirloom pieces.</p></div></a>
 </div>
 </div>
 </section>
 
-<section id="services" class="services">
+<!-- 4. Featured in the Gunroom -->
+<section class="featured">
 <div class="wrap">
-<div class="svc-head">
-<div><p class="label">What We Offer</p><h2>Everything under one roof.</h2></div>
-<p>From your first purchase to years of servicing, we look after licence holders and collectors at every stage.</p>
+<div class="sec-head">
+<div><span class="label">Featured in the Gunroom</span><h2>A few pieces worth a closer look.</h2></div>
+<p class="intro">Ask us about availability and details. Prices are shared in store or on request.</p>
+</div>
+<div class="products">
+<article class="product"><div class="photo" data-caption="Product photograph"></div><div class="product-body"><span class="kind">Shotgun</span><h3>Double Barrel Shotgun</h3><dl class="specs"><div><dt>Bore</dt><dd>12 Bore</dd></div><div><dt>Action</dt><dd>Side by side, break action</dd></div><div><dt>Licence</dt><dd>Required</dd></div></dl><a class="btn btn-ghost" href="https://wa.me/919316114971?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20the%20Double%20Barrel%20Shotgun." target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="product"><div class="photo" data-caption="Product photograph"></div><div class="product-body"><span class="kind">Rifle</span><h3>Bolt Action Sporting Rifle</h3><dl class="specs"><div><dt>Bore</dt><dd>.315 Bore</dd></div><div><dt>Action</dt><dd>Bolt action</dd></div><div><dt>Licence</dt><dd>Required</dd></div></dl><a class="btn btn-ghost" href="https://wa.me/919316114971?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20the%20Bolt%20Action%20Sporting%20Rifle." target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="product"><div class="photo" data-caption="Product photograph"></div><div class="product-body"><span class="kind">Revolver</span><h3>Six Shot Revolver</h3><dl class="specs"><div><dt>Bore</dt><dd>.32 Bore</dd></div><div><dt>Action</dt><dd>Double action</dd></div><div><dt>Licence</dt><dd>Required</dd></div></dl><a class="btn btn-ghost" href="https://wa.me/919316114971?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20the%20Six%20Shot%20Revolver." target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="product"><div class="photo" data-caption="Product photograph"></div><div class="product-body"><span class="kind">Air Rifle</span><h3>Break Barrel Air Rifle</h3><dl class="specs"><div><dt>Calibre</dt><dd>.177 (4.5 mm)</dd></div><div><dt>Use</dt><dd>Target and sport</dd></div><div><dt>Licence</dt><dd>Confirmed per model</dd></div></dl><a class="btn btn-ghost" href="https://wa.me/919316114971?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20the%20Break%20Barrel%20Air%20Rifle." target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="product"><div class="photo" data-caption="Product photograph"></div><div class="product-body"><span class="kind">Air Pistol</span><h3>CO2 Air Pistol</h3><dl class="specs"><div><dt>Calibre</dt><dd>.177 (4.5 mm)</dd></div><div><dt>Power</dt><dd>CO2 capsule</dd></div><div><dt>Licence</dt><dd>Confirmed per model</dd></div></dl><a class="btn btn-ghost" href="https://wa.me/919316114971?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20the%20CO2%20Air%20Pistol." target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="product"><div class="photo" data-caption="Product photograph"></div><div class="product-body"><span class="kind">Accessories</span><h3>Gun Care &amp; Cleaning Kit</h3><dl class="specs"><div><dt>Fits</dt><dd>Most common bores</dd></div><div><dt>Includes</dt><dd>Rods, brushes, oil, case</dd></div><div><dt>Licence</dt><dd>Not required</dd></div></dl><a class="btn btn-ghost" href="https://wa.me/919316114971?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20the%20Gun%20Care%20and%20Cleaning%20Kit." target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+</div>
+<p class="fine">Availability and specifications are confirmed in store. Firearms and ammunition are sold only in person, against a valid arms licence and as per the Arms Act, 1959 and the Arms Rules, 2016.</p>
+</div>
+</section>
+
+<!-- 5. Brands we carry -->
+<section class="brands">
+<div class="wrap brands-grid">
+<div><span class="label">Brands We Carry</span><h2>Trusted makers, Indian and imported.</h2></div>
+<div class="plates" aria-label="Brand logos">
+<div class="plate">Brand logo</div><div class="plate">Brand logo</div><div class="plate">Brand logo</div><div class="plate">Brand logo</div><div class="plate">Brand logo</div><div class="plate">Brand logo</div>
+</div>
+</div>
+</section>
+
+<!-- 6. Our Heritage -->
+<section id="heritage" class="dark heritage">
+<div class="wrap heritage-grid">
+<div class="photo on-dark" data-caption="Archive photograph, 1970s"></div>
+<div class="body">
+<span class="label">Our Heritage</span>
+<h2>The same address, the same values, since 1975.</h2>
+<p>Singh Gun House opened its doors at SCO 38-39 in Sector 17-A, in the heart of Le Corbusier&rsquo;s Chandigarh. Shooters, collectors and licence holders from across the tricity have come to us ever since.</p>
+<p>Some of our customers first visited as children with their parents. Today they bring their own families. That trust is what we work to keep, one honest conversation at a time.</p>
+<div class="timeline">
+<div class="tl"><b>1975</b><span>The store opens at SCO 38-39, Sector 17-A</span></div>
+<div class="tl"><b>Decades</b><span>Serving generations of licence holders and collectors</span></div>
+<div class="tl"><b>Today</b><span>Still family run, still by the book</span></div>
+</div>
+<p style="margin-top:44px"><a class="textlink" href="#heritage">Read our story <span aria-hidden="true">&rarr;</span></a></p>
+</div>
+</div>
+</section>
+
+<!-- 7. Services -->
+<section id="services">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="label">Services</span><h2>Care for every firearm you own.</h2></div>
+<p class="intro">Expert hands for everyday upkeep and for pieces that have been in the family for years.</p>
 </div>
 <div class="svc">
-<div class="svc-item"><span class="n">01</span><div><h3>Licensed Firearms</h3><p>Indian and imported handguns, rifles and shotguns for valid arms licence holders, with complete documentation.</p></div></div>
-<div class="svc-item"><span class="n">02</span><div><h3>Air Guns &amp; Air Rifles</h3><p>Air pistols, air rifles and CO2 guns for sport and target shooting, with advice on the right choice.</p></div></div>
-<div class="svc-item"><span class="n">03</span><div><h3>Ammunition &amp; Accessories</h3><p>Ammunition for licence holders, plus cleaning kits, cases and shooting accessories.</p></div></div>
-<div class="svc-item"><span class="n">04</span><div><h3>Servicing &amp; Repairs</h3><p>Expert cleaning, inspection and repair to keep every firearm safe and reliable.</p></div></div>
-<div class="svc-item"><span class="n">05</span><div><h3>Licence Guidance</h3><p>Help with new arms licences, renewals, transfers and the paperwork that comes with them.</p></div></div>
-<div class="svc-item"><span class="n">06</span><div><h3>Antique &amp; Collectable</h3><p>Advice for collectors and families on antique firearms, heirlooms and their upkeep.</p></div></div>
+<div class="svc-item"><span class="n">01</span><h3>Servicing &amp; Cleaning</h3><p>Thorough cleaning, lubrication and inspection to keep your firearm safe and reliable.</p></div>
+<div class="svc-item"><span class="n">02</span><h3>Repairs</h3><p>Careful repair and part replacement, carried out as the rules require.</p></div>
+<div class="svc-item"><span class="n">03</span><h3>Valuation</h3><p>An honest assessment of firearms, including antique and inherited pieces.</p></div>
+<div class="svc-item"><span class="n">04</span><h3>Safe Custody</h3><p>Secure deposit of licensed firearms when you need it, with proper records.</p></div>
+</div>
+<p style="margin-top:44px"><a class="textlink" href="#services">All services <span aria-hidden="true">&rarr;</span></a></p>
+</div>
+</section>
+
+<!-- 8. Licence Help -->
+<section id="licence" class="licence">
+<div class="wrap lic-grid">
+<div>
+<span class="label">Licence Help</span>
+<h2>Arms licence questions, answered plainly.</h2>
+<p class="intro">Applying, renewing or transferring a licence can feel complicated. Our guides explain each step and the documents you will need.</p>
+<p class="disclaim">We offer guidance only. Arms licences are issued solely by the licensing authority, and every application is decided by them.</p>
+</div>
+<div class="guides">
+<a class="guide" href="#licence"><span class="n">01</span><div><h3>Applying for a new licence</h3><p>Eligibility, documents and what to expect.</p></div><span class="arrow" aria-hidden="true">&rarr;</span></a>
+<a class="guide" href="#licence"><span class="n">02</span><div><h3>Renewing your licence</h3><p>When to renew and how to stay on time.</p></div><span class="arrow" aria-hidden="true">&rarr;</span></a>
+<a class="guide" href="#licence"><span class="n">03</span><div><h3>Transferring a licence</h3><p>Inheritance and transfer between family members.</p></div><span class="arrow" aria-hidden="true">&rarr;</span></a>
+<a class="guide" href="#licence"><span class="n">04</span><div><h3>Bore endorsement</h3><p>Adding or changing a weapon on your licence.</p></div><span class="arrow" aria-hidden="true">&rarr;</span></a>
 </div>
 </div>
 </section>
 
+<!-- 9. How buying works -->
 <section id="process">
 <div class="wrap">
-<p class="label">How to Buy</p>
-<h2>A simple, lawful process.</h2>
+<div class="sec-head">
+<div><span class="label">How Buying Works</span><h2>A simple, lawful process.</h2></div>
+<p class="intro">No online sales. Every purchase is completed in person, with the right paperwork.</p>
+</div>
 <div class="steps">
-<div class="step"><span class="n">STEP 01</span><h3>Visit with your licence</h3><p>Bring your valid arms licence and ID to our Sector 17 store.</p></div>
+<div class="step"><span class="n">STEP 01</span><h3>Visit with your licence</h3><p>Bring your valid arms licence and photo ID to our Sector 17 store.</p></div>
 <div class="step"><span class="n">STEP 02</span><h3>Choose with guidance</h3><p>We help you compare options that suit your licence, purpose and budget.</p></div>
-<div class="step"><span class="n">STEP 03</span><h3>Paperwork done right</h3><p>Every entry and endorsement completed properly, as the law requires.</p></div>
-<div class="step"><span class="n">STEP 04</span><h3>Aftercare</h3><p>Servicing, repairs and advice for as long as you own it.</p></div>
+<div class="step"><span class="n">STEP 03</span><h3>Paperwork done right</h3><p>Every entry and endorsement is completed properly, as the law requires.</p></div>
+<div class="step"><span class="n">STEP 04</span><h3>Care that continues</h3><p>Servicing, repairs and advice for as long as you own it.</p></div>
 </div>
 </div>
 </section>
 
-<section id="visit" class="visit">
-<div class="wrap visit-grid">
+<!-- 10. A letter from the family (draft copy, for client approval) -->
+<section class="letter">
+<div class="wrap letter-grid">
+<div class="photo" data-caption="Portrait, Jugraj Singh Mann"></div>
+<div class="letter-text">
+<span class="label">A Letter from the Family</span>
+<p class="salute">Dear friends,</p>
+<p>For fifty years our family has stood behind this counter in Sector 17. We have seen first purchases, family heirlooms passed down, and customers who now bring their own children.</p>
+<p>Our promise has never changed. We will give you honest advice, follow every rule, and look after you long after you leave the store. Do visit us. We would be glad to meet you.</p>
+<div class="sign"><b>Jugraj Singh Mann</b><span>Singh Gun House, Chandigarh</span></div>
+</div>
+</div>
+</section>
+
+<!-- 11. Customer reviews -->
+<section class="reviews">
+<div class="wrap">
+<span class="label">What Our Customers Say</span>
+<p class="big-quote">Always a very pleasant experience. Love the place since I was a child.</p>
+<cite>Customer review on Google</cite>
+<a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Read all reviews on Google <span aria-hidden="true">&rarr;</span></a>
+</div>
+</section>
+
+<!-- 12. Visit the Store -->
+<section id="visit" class="dark">
+<div class="wrap">
+<div class="visit-grid">
 <div>
-<p class="label">Visit the Store</p>
+<span class="label">Visit the Store</span>
 <h2>Come and see us in Sector 17.</h2>
 <div class="vlist">
 <div class="vrow"><span>Address</span><div>SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh 160017</div></div>
 <div class="vrow"><span>Hours</span><div>Monday to Saturday, 10 AM to 6:30 PM<br>Sunday closed</div></div>
 <div class="vrow"><span>Phone</span><div><a href="tel:+919316114971">+91 93161 14971</a><br><a href="tel:+911722707542">0172-2707542</a></div></div>
+<div class="vrow"><span>Bring</span><div>Your arms licence and a photo ID for any purchase</div></div>
 </div>
 <div class="actions">
-<a class="btn btn-brass" href="tel:+919316114971">Call the Store</a>
-<a class="btn btn-ghost" style="border-color:var(--brass-light);color:var(--brass-light)" href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Open in Google Maps</a>
+<a class="btn btn-brass" href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Get Directions</a>
+<a class="btn btn-line" href="tel:+919316114971">Call the Store</a>
 </div>
 </div>
+<form class="form" id="enquiry" onsubmit="return sendEnquiry(event)">
+<h3>Send an enquiry</h3>
+<p>We reply on WhatsApp during store hours.</p>
+<div class="two-f">
+<label class="field"><span>Name</span><input name="fullname" required autocomplete="name"></label>
+<label class="field"><span>Phone</span><input name="phone" type="tel" required autocomplete="tel"></label>
+</div>
+<label class="field"><span>I am asking about</span>
+<select name="topic"><option>A product in the Gunroom</option><option>Servicing or repairs</option><option>Licence guidance</option><option>Valuation</option><option>Something else</option></select></label>
+<label class="field"><span>Message</span><textarea name="msg" rows="3"></textarea></label>
+<label class="check"><input type="checkbox" required><span>I understand that firearms and ammunition are sold only in person, to holders of a valid arms licence.</span></label>
+<button class="btn btn-brass" type="submit">Send on WhatsApp</button>
+</form>
+</div>
+<div class="map-wrap">
 <iframe class="map" title="Singh Gun House on Google Maps" loading="lazy" src="https://www.google.com/maps?q=Singh+Gun+House,+SCO+38-39,+Sector+17A,+Chandigarh&amp;output=embed"></iframe>
+</div>
 </div>
 </section>
 
-<div class="note"><div class="wrap"><b>Please note</b><span>All firearm and ammunition sales are made in person at our store, only to holders of a valid arms licence, as per the Arms Act, 1959 and the Arms Rules. We do not sell online.</span></div></div>
+<!-- 13. FAQ -->
+<section id="faq">
+<div class="wrap faq-grid">
+<div>
+<span class="label">Questions</span>
+<h2>Good to know before you visit.</h2>
+</div>
+<div class="faq">
+<details open><summary>Can I buy a firearm or ammunition online?</summary><p>No. All firearm and ammunition sales happen in person at our store, only to holders of a valid arms licence. This website is for information and enquiries.</p></details>
+<details><summary>What should I bring when I visit to buy?</summary><p>Your original arms licence and a photo ID. We will check the licence and complete the required entries before any sale.</p></details>
+<details><summary>Do I need a licence for an air gun?</summary><p>It depends on the model and its specifications under the Arms Rules. We confirm the requirement for each air gun before you buy.</p></details>
+<details><summary>Can you help with my licence application?</summary><p>We can explain the process and the documents needed. Licences are issued only by the licensing authority, who decide every application.</p></details>
+<details><summary>Do you service firearms bought elsewhere?</summary><p>Yes. Bring the firearm with a copy of your valid licence and we will advise on servicing or repair.</p></details>
+</div>
+</div>
+</section>
+
+<div class="note"><div class="wrap"><b>Please note</b><span>Singh Gun House is a licensed arms dealer. All firearm and ammunition sales are made in person at our store, only to holders of a valid arms licence, as per the Arms Act, 1959 and the Arms Rules, 2016. We do not sell online.</span></div></div>
 
 </main>
 
+<!-- 14. Footer -->
 <footer>
 <div class="wrap">
 <div class="foot">
-<div><svg viewBox="0 0 1400 420" role="img" aria-label="Singh Gun House logo"><path d="M 50 4 H 1350 A 46 46 0 0 0 1396 50 V 370 A 46 46 0 0 0 1350 416 H 50 A 46 46 0 0 0 4 370 V 50 A 46 46 0 0 0 50 4 Z" fill="none" stroke="#D9BC84" style="stroke-width: 7"></path><path d="M 56 24 H 1344 A 32 32 0 0 0 1376 56 V 364 A 32 32 0 0 0 1344 396 H 56 A 32 32 0 0 0 24 364 V 56 A 32 32 0 0 0 56 24 Z" fill="none" stroke="#D9BC84" style="stroke-width: 2"></path><text x="700.0" y="190.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 700; font-size: 120px; letter-spacing: 4px; text-anchor: middle">SINGH GUN HOUSE</text><line x1="123.4" y1="247" x2="486.1" y2="247" stroke="#D9BC84" style="stroke-width: 3"></line><line x1="913.9" y1="247" x2="1276.6" y2="247" stroke="#D9BC84" style="stroke-width: 3"></line><text x="707.0" y="258.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 14px; text-anchor: middle">CHANDIGARH</text><path d="M 582.3515625 299.0 H 817.6484375 A 12 12 0 0 0 829.6484375 311.0 V 349.0 A 12 12 0 0 0 817.6484375 361.0 H 582.3515625 A 12 12 0 0 0 570.3515625 349.0 V 311.0 A 12 12 0 0 0 582.3515625 299.0 Z" fill="none" stroke="#D9BC84" style="stroke-width: 3"></path><text x="703.0" y="342.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 6px; text-anchor: middle">EST. 1975</text></svg></div>
-<div><h4>Store</h4><p>SCO 38-39, Sector 17-A</p><p>Chandigarh 160017</p><p>Mon to Sat, 10 AM to 6:30 PM</p></div>
-<div><h4>Contact</h4><p><a href="tel:+919316114971">+91 93161 14971</a></p><p><a href="tel:+911722707542">0172-2707542</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Directions</a></p></div>
+<div><svg viewBox="0 0 1400 420" role="img" aria-label="Singh Gun House logo"><path d="M 50 4 H 1350 A 46 46 0 0 0 1396 50 V 370 A 46 46 0 0 0 1350 416 H 50 A 46 46 0 0 0 4 370 V 50 A 46 46 0 0 0 50 4 Z" fill="none" stroke="#D9BC84" style="stroke-width: 7"></path><path d="M 56 24 H 1344 A 32 32 0 0 0 1376 56 V 364 A 32 32 0 0 0 1344 396 H 56 A 32 32 0 0 0 24 364 V 56 A 32 32 0 0 0 56 24 Z" fill="none" stroke="#D9BC84" style="stroke-width: 2"></path><text x="700.0" y="190.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 700; font-size: 120px; letter-spacing: 4px; text-anchor: middle">SINGH GUN HOUSE</text><line x1="123.4" y1="247" x2="486.1" y2="247" stroke="#D9BC84" style="stroke-width: 3"></line><line x1="913.9" y1="247" x2="1276.6" y2="247" stroke="#D9BC84" style="stroke-width: 3"></line><text x="707.0" y="258.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 14px; text-anchor: middle">CHANDIGARH</text><path d="M 582.3515625 299.0 H 817.6484375 A 12 12 0 0 0 829.6484375 311.0 V 349.0 A 12 12 0 0 0 817.6484375 361.0 H 582.3515625 A 12 12 0 0 0 570.3515625 349.0 V 311.0 A 12 12 0 0 0 582.3515625 299.0 Z" fill="none" stroke="#D9BC84" style="stroke-width: 3"></path><text x="703.0" y="342.0" fill="#D9BC84" opacity="1" style="font-family: 'EB Garamond', serif; font-weight: 600; font-size: 34px; letter-spacing: 6px; text-anchor: middle">EST. 1975</text></svg><p class="pa" lang="pa">ਸਿੰਘ ਗੰਨ ਹਾਊਸ</p></div>
+<div><h4>Visit</h4><p>SCO 38-39, Sector 17-A</p><p>Near Taj Hotel</p><p>Chandigarh 160017</p><p>Mon to Sat, 10 AM to 6:30 PM</p></div>
+<div><h4>Explore</h4><p><a href="#heritage">Our Story</a></p><p><a href="#gunroom">The Gunroom</a></p><p><a href="#services">Services</a></p><p><a href="#licence">Licence Help</a></p><p><a href="#faq">FAQ</a></p></div>
+<div><h4>Contact</h4><p><a href="tel:+919316114971">+91 93161 14971</a></p><p><a href="tel:+911722707542">0172-2707542</a></p><p><a href="https://wa.me/919316114971" target="_blank" rel="noopener">WhatsApp</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Directions</a></p></div>
 </div>
-<div class="copy"><span>&copy; 2026 Singh Gun House. All rights reserved.</span><span>Licensed arms dealer, Chandigarh</span></div>
+<div class="copy"><span>&copy; 2026 Singh Gun House. All rights reserved.</span><span><a href="#">Compliance</a> &nbsp;·&nbsp; <a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Use</a></span></div>
 </div>
 </footer>
+
+<nav class="mbar" aria-label="Quick actions">
+<a href="tel:+919316114971">Call</a>
+<a href="https://wa.me/919316114971" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Singh+Gun+House+Sector+17+Chandigarh" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+<script>
+function sendEnquiry(e){
+e.preventDefault();
+var f=e.target;
+var t='Hello Singh Gun House,%0A%0AName: '+encodeURIComponent(f.fullname.value)+'%0APhone: '+encodeURIComponent(f.phone.value)+'%0ATopic: '+encodeURIComponent(f.topic.value)+'%0A%0A'+encodeURIComponent(f.msg.value);
+window.open('https://wa.me/919316114971?text='+t,'_blank','noopener');
+return false;
+}
+</script>
 </body>
 </html>
