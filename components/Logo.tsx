@@ -1,17 +1,35 @@
-type Props = { color?: string; className?: string };
+type Props = { variant?: "light" | "dark"; className?: string };
 
-// Nameplate logo. Text is set in EB Garamond (self-hosted via next/font).
-export default function Logo({ color = "#14223D", className }: Props) {
+// Horizontal logo: SGH roundel + Bebas Neue wordmark. Fonts come from next/font via CSS variables.
+export default function Logo({ variant = "light", className }: Props) {
+  const dark = variant === "dark";
+  const word = dark ? "#F5F0E6" : "#14223D";
+  const ring = dark ? "#D9BC84" : "#B8955A";
+  const sub = dark ? "#D9BC84" : "#7A5C2E";
+  const disp = "var(--font-bebas), Impact, sans-serif";
+  const sans = "var(--font-work), system-ui, sans-serif";
   return (
-    <svg viewBox="0 0 1400 420" role="img" aria-label="Singh Gun House, Chandigarh, established 1975" className={className}>
-      <path d="M 50 4 H 1350 A 46 46 0 0 0 1396 50 V 370 A 46 46 0 0 0 1350 416 H 50 A 46 46 0 0 0 4 370 V 50 A 46 46 0 0 0 50 4 Z" fill="none" stroke={color} style={{ strokeWidth: 7 }} />
-      <path d="M 56 24 H 1344 A 32 32 0 0 0 1376 56 V 364 A 32 32 0 0 0 1344 396 H 56 A 32 32 0 0 0 24 364 V 56 A 32 32 0 0 0 56 24 Z" fill="none" stroke={color} style={{ strokeWidth: 2 }} />
-      <text x="700.0" y="190.0" fill={color} opacity="1" style={{ fontFamily: "var(--font-garamond), Georgia, serif", fontWeight: 700, fontSize: 120, letterSpacing: 4, textAnchor: "middle" }}>SINGH GUN HOUSE</text>
-      <line x1="123.4" y1="247" x2="486.1" y2="247" stroke={color} style={{ strokeWidth: 3 }} />
-      <line x1="913.9" y1="247" x2="1276.6" y2="247" stroke={color} style={{ strokeWidth: 3 }} />
-      <text x="707.0" y="258.0" fill={color} opacity="1" style={{ fontFamily: "var(--font-garamond), Georgia, serif", fontWeight: 600, fontSize: 34, letterSpacing: 14, textAnchor: "middle" }}>CHANDIGARH</text>
-      <path d="M 582.3515625 299.0 H 817.6484375 A 12 12 0 0 0 829.6484375 311.0 V 349.0 A 12 12 0 0 0 817.6484375 361.0 H 582.3515625 A 12 12 0 0 0 570.3515625 349.0 V 311.0 A 12 12 0 0 0 582.3515625 299.0 Z" fill="none" stroke={color} style={{ strokeWidth: 3 }} />
-      <text x="703.0" y="342.0" fill={color} opacity="1" style={{ fontFamily: "var(--font-garamond), Georgia, serif", fontWeight: 600, fontSize: 34, letterSpacing: 6, textAnchor: "middle" }}>EST. 1975</text>
-      </svg>
+    <svg viewBox="0 0 548 140" role="img" aria-label="Singh Gun House, Chandigarh, established 1975" className={className}>
+      <circle cx="70" cy="70" r="62" fill="#14223D" />
+      <circle cx="70" cy="70" r="55" fill="none" stroke={ring} strokeWidth="1.5" />
+      <circle cx="70" cy="70" r="50" fill="none" stroke={ring} strokeWidth=".75" opacity=".6" />
+      <text x="70" y="48" textAnchor="middle" fill={ring} style={{ fontFamily: sans, fontWeight: 600, fontSize: 7.5, letterSpacing: 2.2 }}>
+        EST.
+      </text>
+      <text x="70" y="82" textAnchor="middle" fill="#F5F0E6" style={{ fontFamily: disp, fontSize: 40, letterSpacing: 1.5 }}>
+        SGH
+      </text>
+      <line x1="50" y1="90" x2="90" y2="90" stroke={ring} strokeWidth="1" />
+      <text x="70" y="103" textAnchor="middle" fill={ring} style={{ fontFamily: sans, fontWeight: 600, fontSize: 9, letterSpacing: 2.6 }}>
+        1975
+      </text>
+      <text x="158" y="84" fill={word} style={{ fontFamily: disp, fontSize: 66, letterSpacing: 2 }}>
+        SINGH GUN HOUSE
+      </text>
+      <line x1="160" y1="98" x2="200" y2="98" stroke={ring} strokeWidth="2" />
+      <text x="212" y="102" fill={sub} style={{ fontFamily: sans, fontWeight: 600, fontSize: 12.5, letterSpacing: 4.2 }}>
+        CHANDIGARH · SECTOR 17
+      </text>
+    </svg>
   );
 }

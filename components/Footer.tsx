@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="wrap">
           <div className="foot">
             <div>
-              <Logo color="#D9BC84" />
+              <Logo variant="dark" />
               <p className="pa" lang="pa">
                 {site.namePa}
               </p>
