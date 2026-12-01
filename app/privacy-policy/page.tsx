@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMeta, withPlace } from "@/lib/seo";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { alternates: { canonical: "/privacy-policy/" }, title: "Privacy Policy", description: "How Singh Gun House handles personal information shared through this website." };
+export const metadata: Metadata = pageMeta({ title: "Privacy Policy", description: "How Singh Gun House, Chandigarh handles personal information you share through this website, including WhatsApp enquiries and phone calls.", path: "/privacy-policy/" });
 
 export default function Privacy() {
   return (

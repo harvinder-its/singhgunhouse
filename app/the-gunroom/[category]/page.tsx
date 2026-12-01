@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { imageFile, pageMeta, withPlace } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { categories, categoryBySlug, products } from "@/lib/site";
 import { LicenceNotice, PageHero } from "@/components/page";
@@ -15,7 +16,7 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const c = categoryBySlug((await params).category);
-  return c ? { title: `${c.name} in Chandigarh`, description: c.intro, alternates: { canonical: `/the-gunroom/${c.slug}/` } } : {};
+  return c ? pageMeta({ title: `${c.name} in Chandigarh`, description: withPlace(c.intro), path: `/the-gunroom/${c.slug}/`, image: c.image ? imageFile(c.image) : undefined, imageAlt: c.name }) : {};
 }
 
 export default async function CategoryPage({ params }: Params) {

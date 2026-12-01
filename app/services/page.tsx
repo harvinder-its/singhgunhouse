@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta, withPlace } from "@/lib/seo";
 import { serviceSteps, services } from "@/lib/site";
 import { CtaBand, PageHero } from "@/components/page";
 import EnquiryForm from "@/components/EnquiryForm";
 import { Photo } from "@/components/ui";
 
-export const metadata: Metadata = { alternates: { canonical: "/services/" },
-  title: "Services",
-  description: "Firearm servicing, cleaning, repairs, valuation and safe custody at Singh Gun House, Sector 17, Chandigarh.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Firearm Servicing & Repairs in Chandigarh",
+  description: "Firearm servicing, cleaning, repairs, valuation and safe custody at Singh Gun House, Sector 17, Chandigarh. Trusted by licence holders across the Tricity since 1975.",
+  path: "/services/",
+});
 
 export default function ServicesPage() {
   return (

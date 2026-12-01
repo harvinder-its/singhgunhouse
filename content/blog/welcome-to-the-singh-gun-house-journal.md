@@ -1,7 +1,7 @@
 ---
 title: "Welcome to the Singh Gun House Journal"
 description: "Why we are starting a journal, and what you can expect to read here each week: store news, licence updates and practical care guides."
-date: 2026-12-01
+date: 2026-12-01T09:00
 category: Store News
 image: /images/singh-gun-house-gunroom-interior.webp
 imageAlt: "Inside the Singh Gun House gunroom in Sector 17, Chandigarh"

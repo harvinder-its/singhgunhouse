@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMeta, withPlace } from "@/lib/seo";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { alternates: { canonical: "/terms-of-use/" }, title: "Terms of Use", description: "Terms for using the Singh Gun House website." };
+export const metadata: Metadata = pageMeta({ title: "Terms of Use", description: "Terms for using the Singh Gun House website, including how product information, licence guidance and enquiries are provided. Sales happen in store only.", path: "/terms-of-use/" });
 
 export default function Terms() {
   return (

@@ -9,7 +9,7 @@ export function PostCard({ p, lead }: { p: Post; lead?: boolean }) {
       <Link href={`/blog/${p.slug}/`} className="pc-link">
         <div className="pc-img">
           {p.image ? (
-            <Img src={p.image} alt={p.imageAlt ?? ""} sizes={lead ? "(max-width: 980px) 100vw, 60vw" : "(max-width: 640px) 100vw, 33vw"} />
+            <Img src={p.image} alt={p.imageAlt ?? ""} priority={lead} sizes={lead ? "(max-width: 980px) 100vw, 60vw" : "(max-width: 640px) 100vw, 33vw"} />
           ) : (
             <span className="pc-ph" aria-hidden="true">
               {p.category}

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
 import { guides, licenceFaqs, licensingOffice, site } from "@/lib/site";
 import { PageHero } from "@/components/page";
 import GuideFinder from "@/components/GuideFinder";
 import { Arrow, SectionHead } from "@/components/ui";
 
-export const metadata: Metadata = { alternates: { canonical: "/licence-help/" },
-  title: "Licence Help Centre",
-  description:
-    "Plain-language guides to arms licences in Chandigarh: new licence, renewal, transfer, bore endorsement and a documents checklist.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Arms Licence Help in Chandigarh & the Tricity",
+  description: "Plain-language arms licence guides for Chandigarh, Mohali and Panchkula: new licence, renewal, transfer, bore endorsement and a documents checklist.",
+  path: "/licence-help/",
+});
 
 export default function LicenceHelpPage() {
   return (
@@ -32,6 +33,7 @@ export default function LicenceHelpPage() {
 
       <section className="pt-0">
         <div className="wrap">
+          <h2 className="sr-only">Licence guides</h2>
           <div className="guides">
             {guides.map((g, i) => (
               <Link className="guide" href={`/licence-help/${g.slug}/`} key={g.slug}>

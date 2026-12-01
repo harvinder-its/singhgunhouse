@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta, withPlace } from "@/lib/seo";
 import { principles, site, timeline } from "@/lib/site";
 import { CtaBand, PageHero } from "@/components/page";
 import { Photo } from "@/components/ui";
 import Storefront from "@/components/Storefront";
 
-export const metadata: Metadata = { alternates: { canonical: "/our-story/" },
-  title: "Our Story",
-  description: "Since 1975 at SCO 38-39, Sector 17-A, Chandigarh. The story of Singh Gun House, a family-run licensed arms dealer.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Our Story: A Family Gun House Since 1975",
+  description: "The story of Singh Gun House, a family-run licensed arms dealer at SCO 38-39, Sector 17-A, Chandigarh since 1975, trusted across the Tricity.",
+  path: "/our-story/",
+});
 
 export default function OurStory() {
   return (

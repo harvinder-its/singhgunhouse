@@ -13,14 +13,14 @@ export default function Logo({ variant = "light", iconOnly = false, className = 
   }
   if (variant === "dark") {
     // eslint-disable-next-line @next/next/no-img-element
-    return <img className={className} src="/assets/logo-main-light.webp" alt={alt} width={720} height={173} />;
+    return <img className={className} src="/assets/logo-main-light.webp" srcSet="/assets/logo-main-light-480.webp 480w, /assets/logo-main-light.webp 720w" sizes="(max-width: 640px) 200px, 256px" alt={alt} width={720} height={173} />;
   }
   return (
     <span className={`logo-swap ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="logo-l" src="/assets/logo-main.webp" alt={alt} width={720} height={173} />
+      <img className="logo-l" src="/assets/logo-main.webp" srcSet="/assets/logo-main-480.webp 480w, /assets/logo-main.webp 720w" sizes="(max-width: 640px) 200px, 256px" alt={alt} width={720} height={173} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="logo-d" src="/assets/logo-main-light.webp" alt="" aria-hidden="true" width={720} height={173} />
+      <img className="logo-d" src="/assets/logo-main-light.webp" srcSet="/assets/logo-main-light-480.webp 480w, /assets/logo-main-light.webp 720w" sizes="(max-width: 640px) 200px, 256px" alt="" aria-hidden="true" width={720} height={173} />
     </span>
   );
 }

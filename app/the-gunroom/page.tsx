@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
 import { categories, products, site, whatsappLink } from "@/lib/site";
 import { CtaBand, LicenceNotice, PageHero } from "@/components/page";
 import ProductCard from "@/components/ProductCard";
 import { Arrow, Photo, SectionHead, TextLink } from "@/components/ui";
 
-export const metadata: Metadata = { alternates: { canonical: "/the-gunroom/" },
-  title: "The Gunroom",
-  description:
-    "Pistols, revolvers, rifles, shotguns, air guns, ammunition and accessories at Singh Gun House, Chandigarh. Sold in person, only to valid licence holders.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Firearms, Air Guns & Accessories in Chandigarh",
+  description: "Pistols, revolvers, rifles, shotguns, air guns and accessories at Singh Gun House, Sector 17, Chandigarh. Sold in person, only to valid licence holders.",
+  path: "/the-gunroom/",
+});
 
 export default function Gunroom() {
   return (
@@ -29,6 +30,7 @@ export default function Gunroom() {
 
       <section className="pt-0">
         <div className="wrap">
+          <h2 className="sr-only">Browse by category</h2>
           <div className="cats">
             {categories.map((c) => (
               <Link className="cat" href={`/the-gunroom/${c.slug}/`} key={c.slug}>

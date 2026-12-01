@@ -1,7 +1,8 @@
 ---
 title: "Caring for a Firearm After the Range: A Simple Routine"
+seoTitle: "Gun Cleaning Routine After the Range"
 description: "A short, repeatable cleaning routine for licence holders after a day at the range, from safety checks to storage."
-date: 2026-12-01
+date: 2026-12-01T08:00
 category: Care & Safety
 image: /images/gun-cleaning-kit-accessories.webp
 imageAlt: "Gun cleaning kit with rods, brushes and oil laid out on a workbench"

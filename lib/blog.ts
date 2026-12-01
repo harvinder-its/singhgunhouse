@@ -3,6 +3,18 @@ import path from "node:path";
 import matter from "gray-matter";
 import { marked } from "marked";
 
+// External links in posts open in a new tab; internal links stay as normal site links.
+marked.use({
+  renderer: {
+    link({ href, title, tokens }) {
+      const text = this.parser.parseInline(tokens);
+      const ext = /^https?:\/\//.test(href) && !href.startsWith("https://www.singhgunhousechd.com");
+      const t = title ? ` title="${title}"` : "";
+      return ext ? `<a href="${href}"${t} target="_blank" rel="noopener">${text}</a>` : `<a href="${href}"${t}>${text}</a>`;
+    },
+  },
+});
+
 /**
  * Blog / news posts live as Markdown files in /content/blog.
  * File name = URL slug (e.g. safe-storage-at-home.md -> /blog/safe-storage-at-home/).
@@ -12,6 +24,8 @@ import { marked } from "marked";
 export type Post = {
   slug: string;
   title: string;
+  /** Optional shorter title for search results (keep under ~48 chars). */
+  seoTitle?: string;
   description: string;
   date: string;
   updated?: string;
@@ -25,7 +39,7 @@ export type Post = {
 
 const DIR = path.join(process.cwd(), "content/blog");
 export const PER_PAGE = 12;
-export const categories = ["Store News", "Guides", "Licence Updates", "Care & Safety"] as const;
+export const categories = ["Store News", "Shooting Sports", "Guides", "Licence Updates", "Care & Safety"] as const;
 
 let cache: Post[] | null = null;
 export function allPosts(): Post[] {
@@ -36,12 +50,16 @@ export function allPosts(): Post[] {
     .filter((f) => f.endsWith(".md"))
     .map((f) => {
       const { data, content } = matter(fs.readFileSync(path.join(DIR, f), "utf8"));
-      const date = String(data.date instanceof Date ? data.date.toISOString().slice(0, 10) : data.date);
+      // date may be "YYYY-MM-DD" or "YYYY-MM-DDTHH:mm" (time only orders posts published the same day)
+      const stamp = data.date instanceof Date ? data.date.toISOString() : String(data.date);
+      const date = stamp.slice(0, 10);
       return {
         slug: f.replace(/\.md$/, ""),
         title: String(data.title),
+        seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
         description: String(data.description ?? ""),
         date,
+        stamp,
         updated: data.updated ? String(data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : data.updated) : undefined,
         category: String(data.category ?? "Store News"),
         image: data.image ? String(data.image) : undefined,
@@ -53,8 +71,8 @@ export function allPosts(): Post[] {
       };
     })
     .filter((p) => !p.draft && p.date <= today)
-    .sort((a, b) => (a.date < b.date ? 1 : -1))
-    .map(({ draft: _d, ...p }) => p);
+    .sort((a, b) => (a.stamp < b.stamp ? 1 : a.stamp > b.stamp ? -1 : 0))
+    .map(({ draft: _d, stamp: _s, ...p }) => p);
   return cache;
 }
 export const postBySlug = (slug: string) => allPosts().find((p) => p.slug === slug);

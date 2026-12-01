@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { imageFile, pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allPosts, fmtDate, postBySlug } from "@/lib/blog";
@@ -17,21 +18,16 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = postBySlug((await params).slug);
   if (!p) return {};
-  const img = p.image ? `${site.url}${p.image.replace(/\.webp$/, "-1200.webp")}` : undefined;
-  return {
-    title: p.title,
+  return pageMeta({
+    title: p.seoTitle ?? p.title,
     description: p.description,
-    alternates: { canonical: `/blog/${p.slug}/` },
-    openGraph: {
-      type: "article",
-      title: p.title,
-      description: p.description,
-      url: `/blog/${p.slug}/`,
-      publishedTime: p.date,
-      modifiedTime: p.updated ?? p.date,
-      ...(img ? { images: [img] } : {}),
-    },
-  };
+    path: `/blog/${p.slug}/`,
+    type: "article",
+    image: p.image ? imageFile(p.image) : undefined,
+    imageAlt: p.imageAlt,
+    published: p.date,
+    modified: p.updated ?? p.date,
+  });
 }
 
 export default async function PostPage({ params }: Params) {
@@ -44,11 +40,13 @@ export default async function PostPage({ params }: Params) {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: p.title,
+    inLanguage: "en-IN",
+    articleSection: p.category,
     description: p.description,
     datePublished: p.date,
     dateModified: p.updated ?? p.date,
     mainEntityOfPage: `${site.url}/blog/${p.slug}/`,
-    ...(p.image ? { image: `${site.url}${p.image}` } : {}),
+    ...(p.image ? { image: `${site.url}${imageFile(p.image)}` } : {}),
     author: { "@type": "Organization", name: p.author, url: site.url },
     publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/assets/logo-icon.png` } },
   };

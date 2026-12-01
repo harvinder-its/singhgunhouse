@@ -395,6 +395,7 @@ export const principles = [
 export const visitTips = [
   { k: "Parking", v: "Public parking is available in the Sector 17 parking areas nearby." },
   { k: "Landmark", v: "We are in Sector 17-A, near the Taj Hotel." },
+  { k: "From Mohali & Panchkula", v: "Sector 17 sits at the centre of the Tricity, a short drive from Mohali and Panchkula." },
   { k: "Call ahead", v: "For a licence question or a valuation, call before you visit so we can give you time." },
 ];
 

@@ -1,0 +1,41 @@
+---
+title: "Getting Started in Sport Shooting in the Tricity: Chandigarh, Mohali and Panchkula"
+seoTitle: "Sport Shooting in Chandigarh & Mohali: Start Here"
+description: "A practical first-steps guide to sport shooting in Chandigarh, Mohali and Panchkula: choosing a discipline, finding a club and coach, and the equipment you need."
+date: 2026-12-01T09:30
+category: Guides
+image: /images/venom-x-pcp-air-pistol-detail.webp
+imageAlt: "Close-up of a target air pistol used in 10m shooting"
+---
+
+Sport shooting is one of the most disciplined and rewarding sports a young person or adult can take up, and the Tricity is a good place to start. Punjab has produced Olympic and world championship medallists, and Mohali's Phase 6 range hosts state and national events every year.
+
+## 1. Pick a discipline
+
+Most beginners start with **10m air rifle or 10m air pistol**. These are Olympic events, the equipment is the most affordable, and they are shot indoors at a 10 metre distance. Later, shooters often move to 25m and 50m events or to shotgun disciplines such as trap and skeet.
+
+## 2. Join a recognised club or academy
+
+Look for a club or academy affiliated with the district or state rifle association. A recognised club gives you:
+
+- Supervised range time with safety rules enforced
+- A qualified coach who can correct technique early
+- A route into district, state and national competitions
+
+The Phase 6 range in Mohali is the main competitive venue in the Tricity, and several private academies in Chandigarh and Mohali offer air rifle and air pistol coaching.
+
+## 3. Train before you buy
+
+Most academies let beginners use club equipment for the first few months. Use that time to learn which discipline suits you before investing in your own rifle or pistol.
+
+## 4. Choose equipment with advice
+
+When you are ready to buy, the right choice depends on your discipline, your level and the rules that apply to the model. Some air guns can be bought without an arms licence and some cannot, depending on their specifications. We confirm the requirement for each model before any sale.
+
+## 5. Register to compete
+
+Competitive shooters register with the national federation through their state association. Your coach or club will guide you through this when you are ready.
+
+## Visit us in Sector 17
+
+If you or your child is starting out, call in at our store in Sector 17, Chandigarh. We are happy to talk through equipment, care and the next steps, with no pressure to buy.

@@ -1,7 +1,8 @@
 ---
 title: "Planning Your Visit to Our Sector 17 Store"
+seoTitle: "Visiting Our Gun Shop in Sector 17, Chandigarh"
 description: "Where to find us, when we are open and what to bring, so your visit to Singh Gun House in Chandigarh goes smoothly."
-date: 2026-12-01
+date: 2026-12-01T07:00
 category: Guides
 image: /images/singh-gun-house-sector-17-store-cabinets.webp
 imageAlt: "Display cabinets inside the Singh Gun House store in Sector 17"

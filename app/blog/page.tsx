@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta, withPlace } from "@/lib/seo";
 import { BlogIndex } from "@/components/Blog";
 import { postsForPage } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "News & Guides",
-  description:
-    "Store news, arms licence updates and practical guidance on the care and safe keeping of sporting arms from Singh Gun House, Sector 17, Chandigarh.",
+  ...pageMeta({
+    title: "News & Guides for Tricity Licence Holders",
+    description:
+      "Shooting sports news from Punjab and the Tricity, arms licence updates and practical care guides from Singh Gun House, Sector 17, Chandigarh.",
+    path: "/blog/",
+  }),
   alternates: { canonical: "/blog/", types: { "application/rss+xml": "/blog/rss.xml" } },
 };
 

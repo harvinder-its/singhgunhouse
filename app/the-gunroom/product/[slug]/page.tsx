@@ -1,17 +1,12 @@
 import type { Metadata } from "next";
+import { imageFile, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { categoryBySlug, productBySlug, products, site, whatsappLink } from "@/lib/site";
 import { Crumbs, LicenceNotice } from "@/components/page";
 import ProductCard from "@/components/ProductCard";
 import { Photo, ProductPhoto, SectionHead } from "@/components/ui";
 
-import manifest from "@/lib/image-manifest.json";
 
-const ogImage = (src: string) => {
-  const key = src.replace(/^\/images\/|\.webp$/g, "");
-  const m = (manifest as Record<string, { widths: number[] }>)[key];
-  return m ? `/images/${key}-${m.widths[m.widths.length - 1]}.webp` : src;
-};
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -23,12 +18,13 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = productBySlug((await params).slug);
   return p
-    ? {
+    ? pageMeta({
         title: p.name,
         description: p.description,
-        alternates: { canonical: `/the-gunroom/product/${p.slug}/` },
-        openGraph: p.image ? { images: [ogImage(p.image)] } : undefined,
-      }
+        path: `/the-gunroom/product/${p.slug}/`,
+        image: p.image ? imageFile(p.image) : undefined,
+        imageAlt: p.name,
+      })
     : {};
 }
 

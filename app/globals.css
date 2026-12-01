@@ -954,3 +954,4 @@ img.seal-icon{width:64px;height:75px}
 @media (max-width:640px){.post-grid{grid-template-columns:1fr}.pm-head{flex-direction:column}}
 .post-body h2{font-size:34px;line-height:1.1;margin:44px 0 0}
 @media (max-width:640px){.post-body h2{font-size:28px}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
