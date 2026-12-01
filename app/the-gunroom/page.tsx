@@ -32,7 +32,7 @@ export default function Gunroom() {
           <div className="cats">
             {categories.map((c) => (
               <Link className="cat" href={`/the-gunroom/${c.slug}/`} key={c.slug}>
-                <Photo caption="Store photograph" />
+                <Photo src={c.image} alt="" caption="Store photograph" />
                 <div className="cat-body">
                   <span className="n">{c.n}</span>
                   <h3>{c.name}</h3>

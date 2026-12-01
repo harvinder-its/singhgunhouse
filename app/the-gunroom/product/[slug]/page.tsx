@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { categoryBySlug, productBySlug, products, site, whatsappLink } from "@/lib/site";
 import { Crumbs, LicenceNotice } from "@/components/page";
 import ProductCard from "@/components/ProductCard";
-import { Photo, SectionHead } from "@/components/ui";
+import { Photo, ProductPhoto, SectionHead } from "@/components/ui";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -37,11 +37,17 @@ export default async function ProductPage({ params }: Params) {
           />
           <div className="pd-grid">
             <div className="gallery">
-              <Photo caption="Product photograph" className="g-main" />
+              <div className="g-main">
+                <ProductPhoto src={p.image} alt={p.name} />
+              </div>
               <div className="g-thumbs">
-                <Photo caption="Detail" />
-                <Photo caption="Detail" />
-                <Photo caption="Detail" />
+                {(p.gallery ?? []).map((g) => (
+                  <Photo key={g} src={g} alt={`${p.name}, detail`} caption="Detail" />
+                ))}
+                {p.video && (
+                  <video className="photo g-video" src={p.video} muted loop playsInline controls preload="metadata" poster={p.image} aria-label={`${p.name} video`} />
+                )}
+                
               </div>
             </div>
             <div className="pd-info">
@@ -68,6 +74,7 @@ export default async function ProductPage({ params }: Params) {
                   Call the Store
                 </a>
               </div>
+              {p.inStock && <p className="pill">In store now</p>}
               {licence !== "Not required" && <LicenceNotice />}
             </div>
           </div>

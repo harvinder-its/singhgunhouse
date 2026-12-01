@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { collections } from "@/lib/site";
+import { categories, collections } from "@/lib/site";
 import { Photo } from "../ui";
 
 /** Expanding photo panels. The hovered (or focused) panel opens; the first is open by default. */
@@ -14,7 +14,7 @@ export default function Collections() {
         <div className="coll">
           {collections.map((c, i) => (
             <Link className="panel" href={`/the-gunroom/${c.slug}/`} key={c.slug}>
-              <Photo dark caption="Collection photograph" />
+              <Photo dark src={categories.find((x) => x.slug === c.slug)?.image} alt="" caption="Collection photograph" />
               <span className="panel-shade" aria-hidden="true" />
               <span className="panel-n" aria-hidden="true">
                 {String(i + 1).padStart(2, "0")}

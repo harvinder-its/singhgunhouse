@@ -6,8 +6,7 @@ export default function Heritage() {
   return (
     <section id="heritage" className="intro2">
       <div className="wrap intro-grid">
-        {/* Replace with a photograph of the store counter or the family at work */}
-        <Photo caption="Store photograph, Sector 17" className="intro-photo" />
+        <Photo src="/images/store-interior.jpg" alt="Inside Singh Gun House: gun cabinets and accessory shelves" caption="" className="intro-photo" />
         <div className="intro-body">
           <span className="label">Welcome to {site.name}</span>
           <h2>Fifty years of trust, at the same address since {site.founded}</h2>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { products, whatsappLink } from "@/lib/site";
-import { Photo } from "../ui";
+import { ProductPhoto } from "../ui";
 
 export default function Featured() {
   return (
@@ -17,7 +17,8 @@ export default function Featured() {
             return (
               <article className="ptile" key={p.slug}>
                 <Link href={href} className="ptile-img" tabIndex={-1} aria-hidden="true">
-                  <Photo caption="Product photograph" />
+                  <ProductPhoto src={p.image} alt={p.name} />
+                  {p.inStock && <span className="badge">In store now</span>}
                 </Link>
                 <h3>
                   <Link href={href}>{p.name}</Link>

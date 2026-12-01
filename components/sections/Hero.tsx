@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { categories, site } from "@/lib/site";
 import { Photo } from "../ui";
-import Storefront from "../Storefront";
 
 const tiles = ["pistols-revolvers", "rifles", "shotguns", "air-guns"];
 
@@ -10,13 +9,8 @@ export default function Hero() {
     <section className="hero2">
       <div className="wrap">
         <div className="hero-banner">
-          {/* Replace with the storefront / counter photograph from the shoot */}
-          <Photo dark caption="Hero photograph, store interior" className="hero-bg" />
+          <Photo dark src="/images/store-cabinets-wide.jpg" alt="Wooden gun cabinets at Singh Gun House, Sector 17" caption="" className="hero-bg" />
           <div className="hero-shade" aria-hidden="true" />
-          {/* Interim artwork until the shoot photo arrives: remove this block once hero-bg has a src */}
-          <div className="hero-art" aria-hidden="true">
-            <Storefront />
-          </div>
           <div className="hero-content">
             <span className="label">Licensed Arms &amp; Ammunition Dealer · Since {site.founded}</span>
             <h1>
@@ -38,7 +32,7 @@ export default function Hero() {
             const c = categories.find((x) => x.slug === slug)!;
             return (
               <Link className="tile" href={`/the-gunroom/${c.slug}/`} key={slug}>
-                <Photo dark caption="Category photograph" />
+                <Photo dark src={c.image} alt="" caption="Category photograph" />
                 <span className="tile-shade" aria-hidden="true" />
                 <span className="tile-label">{c.name}</span>
               </Link>

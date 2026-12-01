@@ -682,3 +682,23 @@ body:has(.reg) .note{display:none}
 .logo svg{width:236px}
 .foot svg{width:256px}
 @media (max-width:640px){.logo svg{width:190px}}
+/* real photography */
+.photo.photo-img{background:none;object-fit:cover;width:100%;display:block}
+.hero-bg.photo-img{height:100%}
+.tile .photo-img,.panel .photo-img{height:100%}
+.intro-photo.photo-img{height:auto}
+.ptile-img{position:relative}
+.badge{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--brass-light);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:6px 10px}
+.g-video{aspect-ratio:1;object-fit:cover;background:#000}
+.product .photo-img{aspect-ratio:3/2}
+.cat .photo-img{aspect-ratio:4/3}
+.hero-shade{background:linear-gradient(90deg,rgba(13,23,41,.94) 0%,rgba(13,23,41,.78) 42%,rgba(13,23,41,.35) 100%)}
+.ph-brand{background:var(--navy)!important;background-image:none!important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:rgba(217,188,132,.45)}
+.ph-brand::after{display:none}
+.ph-brand svg{width:22%;max-width:84px;height:auto}
+.ph-brand span{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(217,188,132,.7)}
+.ptile-img .ph-brand{aspect-ratio:1}
+.product .ph-brand{aspect-ratio:3/2}
+.g-main .photo{aspect-ratio:4/3;height:auto}
+.g-thumbs > *{width:100%!important;height:auto!important;aspect-ratio:1;min-width:0;object-fit:cover}
+.g-thumbs:empty{display:none}
