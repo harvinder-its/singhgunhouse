@@ -899,3 +899,10 @@ img.seal-icon{width:64px;height:75px}
 [data-theme="dark"] .hc-icon{background:#14223D;color:var(--brass-light)}
 [data-theme="dark"] .hc-text small{color:#7A5C2E}
 @media (max-width:1200px){.head .nav-item .nl{font-size:18px}.head nav{gap:26px}}
+/* call button v3: filled phone glyph, no circle */
+.head-call{gap:12px;padding:8px 20px 8px 16px}
+.hc-icon{width:auto;height:auto;border-radius:0;background:none;color:var(--brass-light)}
+.hc-icon svg{width:24px;height:24px}
+.hc-text{padding-left:12px;border-left:1px solid rgba(201,169,110,.35)}
+[data-theme="dark"] .hc-icon{background:none;color:#14223D}
+[data-theme="dark"] .hc-text{border-left-color:rgba(20,34,61,.3)}
