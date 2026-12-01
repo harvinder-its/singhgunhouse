@@ -6,6 +6,17 @@ date: 2026-12-01T07:30
 category: Care & Safety
 image: /images/venom-x-pcp-air-pistol-in-case.webp
 imageAlt: "Pistol secured in a fitted, locked case"
+takeaways:
+- Safe custody means depositing a licensed firearm with a licensed dealer, with a recorded receipt, until you collect it.
+- 'Common reasons: long travel, moving home, an official deposit order, a lapsed licence or an inherited firearm.'
+- Singh Gun House in Sector 17, Chandigarh offers recorded safe custody against a valid licence.
+faq:
+- q: What is safe custody of a firearm?
+  a: Depositing a licensed firearm with a licensed arms dealer, with a proper record and receipt, so it is stored securely until the owner collects it with their licence.
+- q: Where can I deposit my firearm in Chandigarh?
+  a: Singh Gun House, SCO 38-39, Sector 17-A, Chandigarh, offers recorded safe custody. Bring the firearm and your valid licence. Follow any official deposit order that applies to your area.
+- q: What should a family do with an inherited firearm?
+  a: Do not keep or use it without a licence. Contact the licensing authority about transfer or other steps, and deposit the firearm in safe custody while the paperwork is sorted out.
 ---
 
 A licensed firearm is your responsibility every day of the year, including the days you cannot look after it yourself. That is what safe custody is for: depositing the firearm with a licensed dealer, with a proper record, until you collect it.

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
@@ -7,6 +8,8 @@ export const metadata: Metadata = pageMeta({ title: "Compliance", description: "
 
 export default function Compliance() {
   return (
+    <>
+    <JsonLd data={graph(webPage({ path: "/compliance/", name: "Compliance", description: "How Singh Gun House sells lawfully under the Arms Act, 1959 and Arms Rules, 2016." }))} />
     <Legal title="Compliance" intro={`${site.name} is a licensed arms and ammunition dealer. This page explains how we operate.`}>
       <h2>In-person sales only</h2>
       <p>
@@ -37,5 +40,6 @@ export default function Compliance() {
         regardless of licence.
       </p>
     </Legal>
+    </>
   );
 }

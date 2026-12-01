@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, faqJson, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
 import { guides, licenceFaqs, licensingOffice, site } from "@/lib/site";
@@ -15,6 +16,7 @@ export const metadata: Metadata = pageMeta({
 export default function LicenceHelpPage() {
   return (
     <>
+      <JsonLd data={graph(webPage({ type: "CollectionPage", path: "/licence-help/", name: "Arms Licence Help", description: "Plain-language arms licence guides for Chandigarh, Mohali and Panchkula." }), faqJson(licenceFaqs))} />
       <PageHero
         crumbs={[{ label: "Licence Help" }]}
         label="Licence Help Centre"

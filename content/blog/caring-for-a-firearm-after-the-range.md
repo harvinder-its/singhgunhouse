@@ -6,6 +6,15 @@ date: 2026-12-01T08:00
 category: Care & Safety
 image: /images/gun-cleaning-kit-accessories.webp
 imageAlt: "Gun cleaning kit with rods, brushes and oil laid out on a workbench"
+takeaways:
+- Always confirm the firearm is unloaded and keep ammunition in another room before cleaning.
+- Clean the bore with solvent, brush and dry patches, then apply a very thin coat of oil.
+- Store the firearm and ammunition securely and separately, as your licence requires.
+faq:
+- q: How often should I clean my firearm?
+  a: After every session at the range, and every few months if it is stored unused, especially during the monsoon.
+- q: Where can I get a firearm serviced in Chandigarh?
+  a: Singh Gun House in Sector 17, Chandigarh services and repairs firearms. Bring the firearm with a copy of your valid licence.
 ---
 
 A clean firearm is a safer and longer-lasting one. Residue left in the bore and action attracts moisture, and over time that means rust and wear. The good news is that a basic routine takes about twenty minutes.

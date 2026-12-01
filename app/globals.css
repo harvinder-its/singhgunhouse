@@ -978,3 +978,8 @@ img.seal-icon{width:64px;height:75px}
   .mbar a + a{border-left:0}
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 }
+.post-tldr{max-width:720px;margin:0 auto 40px;padding:24px 28px;background:var(--bg-2);border-top:3px solid var(--brass)}
+.post-tldr ul{margin:10px 0 0;padding-left:20px;color:var(--text);font-size:16.5px;line-height:1.65}
+.post-tldr li{margin:6px 0}
+.post-faq{max-width:720px;margin:56px auto 0}
+.post-faq h2{font-size:34px;margin-bottom:16px}

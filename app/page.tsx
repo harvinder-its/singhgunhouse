@@ -1,4 +1,5 @@
 import Hero from "@/components/sections/Hero";
+import { graph, JsonLd, webPage } from "@/lib/schema";
 import Featured from "@/components/sections/Featured";
 import Services from "@/components/sections/Services";
 import Heritage from "@/components/sections/Heritage";
@@ -16,6 +17,7 @@ import Compliance from "@/components/sections/Compliance";
 export default function Home() {
   return (
     <>
+      <JsonLd data={graph(webPage({ path: "/", name: "Singh Gun House, licensed arms dealer in Chandigarh since 1975", description: "Licensed gun shop in Sector 17, Chandigarh, serving Mohali and Panchkula since 1975." }))} />
       <Hero />
       <Featured />
       <Services />

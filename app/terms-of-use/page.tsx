@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
@@ -7,6 +8,8 @@ export const metadata: Metadata = pageMeta({ title: "Terms of Use", description:
 
 export default function Terms() {
   return (
+    <>
+    <JsonLd data={graph(webPage({ path: "/terms-of-use/", name: "Terms of Use", description: "Terms for using the Singh Gun House website." }))} />
     <Legal title="Terms of Use" intro={`By using this website you agree to these terms. The site is operated by ${site.name}, ${site.address.city}.`}>
       <h2>Information only</h2>
       <p>
@@ -29,5 +32,6 @@ export default function Terms() {
         Questions about these terms: call {site.phone.display} or visit us at {site.address.line1}, {site.address.city}.
       </p>
     </Legal>
+    </>
   );
 }

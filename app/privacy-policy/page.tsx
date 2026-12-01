@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
@@ -7,6 +8,8 @@ export const metadata: Metadata = pageMeta({ title: "Privacy Policy", descriptio
 
 export default function Privacy() {
   return (
+    <>
+    <JsonLd data={graph(webPage({ path: "/privacy-policy/", name: "Privacy Policy", description: "How Singh Gun House handles personal information." }))} />
     <Legal title="Privacy Policy" intro="We collect as little information as possible, and only to answer your enquiry.">
       <h2>What we collect</h2>
       <p>
@@ -27,5 +30,6 @@ export default function Privacy() {
       <h2>Changes</h2>
       <p>We may update this policy. The date at the top shows the latest version.</p>
     </Legal>
+    </>
   );
 }

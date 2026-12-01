@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { site } from "@/lib/site";
+import { graph, serviceNodes, STORE_ID, WEBSITE_ID } from "@/lib/schema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AgeGate from "@/components/AgeGate";
@@ -36,7 +37,8 @@ const gurmukhi = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/blog/rss.xml", title: "Singh Gun House: News & Guides" }] } },
+  other: { "geo.region": "IN-CH", "geo.placename": "Chandigarh" },
   applicationName: site.name,
   category: "Shopping",
   robots: { index: true, follow: true, "max-image-preview": "large" },
@@ -60,43 +62,70 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: "#14223D" };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Store",
-  "@id": `${site.url}/#store`,
-  name: site.name,
-  url: site.url,
-  logo: `${site.url}/assets/logo-icon.png`,
-  image: `${site.url}/og-image.jpg`,
-  hasMap: site.mapsUrl,
-  areaServed: [
-    { "@type": "City", name: "Chandigarh" },
-    { "@type": "City", name: "Mohali" },
-    { "@type": "City", name: "Panchkula" },
-  ],
-  knowsAbout: ["Arms licence guidance", "Firearm servicing", "Air guns"],
-  description: "Licensed arms and ammunition dealer in Sector 17, Chandigarh since 1975, serving Chandigarh, Mohali and Panchkula (the Tricity).",
-  slogan: "Licensed arms dealer in Chandigarh since 1975",
-  sameAs: [site.mapsUrl],
-  foundingDate: String(site.founded),
-  telephone: "+91-172-2707542",
-  contactPoint: [{ "@type": "ContactPoint", telephone: "+91-93161-14971", contactType: "customer service", areaServed: "IN", availableLanguage: ["en", "pa", "hi"] }],
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: `${site.address.line1}, ${site.address.landmark}`,
-    addressLocality: site.address.city,
-    postalCode: site.address.pin,
-    addressCountry: "IN",
+const jsonLd = graph(
+  {
+    "@type": "WebSite",
+    "@id": WEBSITE_ID,
+    url: site.url,
+    name: site.name,
+    alternateName: [site.namePa, "Singh Gun House Chandigarh"],
+    inLanguage: "en-IN",
+    publisher: { "@id": STORE_ID },
   },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "10:00",
-      closes: "18:30",
+  {
+    "@type": ["Store", "LocalBusiness"],
+    "@id": STORE_ID,
+    name: site.name,
+    alternateName: site.namePa,
+    url: site.url,
+    logo: `${site.url}/assets/logo-icon.png`,
+    image: [`${site.url}/og-image.jpg`, `${site.url}/images/singh-gun-house-gunroom-interior-1440.webp`],
+    hasMap: site.mapsUrl,
+    sameAs: [site.mapsUrl],
+    email: site.email,
+    telephone: "+91-172-2707542",
+    description:
+      "Licensed arms and ammunition dealer in Sector 17, Chandigarh since 1975, serving Chandigarh, Mohali and Panchkula (the Tricity). Firearms, air guns, accessories, servicing, repairs, valuation, safe custody and arms licence guidance. Sales in store only, to valid licence holders.",
+    slogan: "Licensed arms dealer in Chandigarh since 1975",
+    foundingDate: String(site.founded),
+    foundingLocation: { "@type": "Place", name: "Sector 17, Chandigarh" },
+    areaServed: ["Chandigarh", "Mohali", "Panchkula"].map((name) => ({ "@type": "City", name })),
+    knowsAbout: [
+      "Arms licence guidance in Chandigarh",
+      "Arms Act 1959 and Arms Rules 2016",
+      "Firearm servicing and repairs",
+      "Air rifles and air pistols",
+      "Sporting shotguns and rifles",
+      "Safe custody of firearms",
+      "Valuation of antique and inherited firearms",
+      "Sport shooting in the Tricity",
+    ],
+    contactPoint: [
+      { "@type": "ContactPoint", telephone: "+91-93161-14971", contactType: "customer service", areaServed: "IN", availableLanguage: ["en", "pa", "hi"] },
+    ],
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: `${site.address.line1}, ${site.address.landmark}`,
+      addressLocality: site.address.city,
+      addressRegion: "Chandigarh",
+      postalCode: site.address.pin,
+      addressCountry: "IN",
     },
-  ],
-};
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "10:00",
+        closes: "18:30",
+      },
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Services",
+      itemListElement: serviceNodes().map((s) => ({ "@type": "Offer", itemOffered: s })),
+    },
+  },
+);
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const fonts = [bebas, caslonText, workSans, gurmukhi].map((f) => f.variable).join(" ");

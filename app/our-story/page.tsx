@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import { principles, site, timeline } from "@/lib/site";
 import { CtaBand, PageHero } from "@/components/page";
@@ -14,6 +15,7 @@ export const metadata: Metadata = pageMeta({
 export default function OurStory() {
   return (
     <>
+      <JsonLd data={graph(webPage({ type: "AboutPage", path: "/our-story/", name: "Our Story", description: "The story of Singh Gun House, a family-run licensed arms dealer in Sector 17, Chandigarh since 1975." }))} />
       <PageHero
         dark
         crumbs={[{ label: "Our Story" }]}

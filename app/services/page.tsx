@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, serviceNodes, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import { serviceSteps, services } from "@/lib/site";
 import { CtaBand, PageHero } from "@/components/page";
@@ -14,6 +15,7 @@ export const metadata: Metadata = pageMeta({
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd data={graph(webPage({ path: "/services/", name: "Firearm Servicing & Repairs in Chandigarh", description: "Servicing, repairs, valuation and safe custody at Singh Gun House, Sector 17, Chandigarh." }), ...serviceNodes())} />
       <PageHero
         crumbs={[{ label: "Services" }]}
         label="Services"

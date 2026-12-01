@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { graph, JsonLd, webPage } from "@/lib/schema";
 import { imageFile, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { categoryBySlug, productBySlug, products, site, whatsappLink } from "@/lib/site";
@@ -37,6 +38,7 @@ export default async function ProductPage({ params }: Params) {
 
   return (
     <>
+      <JsonLd data={graph(webPage({ type: "ItemPage", path: `/the-gunroom/product/${p.slug}/`, name: p.name, description: p.description, extra: p.image ? { primaryImageOfPage: `${site.url}${imageFile(p.image)}` } : {} }))} />
       <section className="page-hero product-page">
         <div className="wrap">
           <Crumbs

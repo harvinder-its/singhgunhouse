@@ -5,6 +5,10 @@ date: 2026-12-01T09:00
 category: Store News
 image: /images/singh-gun-house-gunroom-interior.webp
 imageAlt: "Inside the Singh Gun House gunroom in Sector 17, Chandigarh"
+takeaways:
+- The journal shares store news, licence updates, care guides and shooting sports news from Punjab and the Tricity.
+- New articles are published every week.
+- Everything is general information, not legal advice.
 ---
 
 Since 1975, most of what we know has been shared across the counter in Sector 17. Customers ask about licence renewals, about looking after an inherited shotgun, about what to bring on their first visit. This journal is where we will start writing those answers down.

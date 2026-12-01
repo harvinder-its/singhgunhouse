@@ -7,6 +7,7 @@ import { site } from "@/lib/site";
 import { PageHero } from "@/components/page";
 import { PostCard } from "@/components/Blog";
 import { Img } from "@/components/ui";
+import { faqJson, graph, STORE_ID } from "@/lib/schema";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -36,9 +37,9 @@ export default async function PostPage({ params }: Params) {
   const more = allPosts()
     .filter((x) => x.slug !== p.slug)
     .slice(0, 3);
-  const jsonLd = {
-    "@context": "https://schema.org",
+  const article = {
     "@type": "BlogPosting",
+    "@id": `${site.url}/blog/${p.slug}/#article`,
     headline: p.title,
     inLanguage: "en-IN",
     articleSection: p.category,
@@ -48,8 +49,11 @@ export default async function PostPage({ params }: Params) {
     mainEntityOfPage: `${site.url}/blog/${p.slug}/`,
     ...(p.image ? { image: `${site.url}${imageFile(p.image)}` } : {}),
     author: { "@type": "Organization", name: p.author, url: site.url },
-    publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/assets/logo-icon.png` } },
+    publisher: { "@id": STORE_ID },
+    isPartOf: { "@id": `${site.url}/blog/#blog` },
+    ...(p.takeaways.length ? { abstract: p.takeaways.join(" ") } : {}),
   };
+  const jsonLd = graph(article, ...(p.faq.length ? [faqJson(p.faq)] : []));
 
   return (
     <>
@@ -68,7 +72,28 @@ export default async function PostPage({ params }: Params) {
               <Img src={p.image} alt={p.imageAlt ?? ""} sizes="(max-width: 980px) 100vw, 1100px" priority />
             </div>
           )}
+          {p.takeaways.length > 0 && (
+            <aside className="post-tldr" aria-label="In short">
+              <span className="label">In short</span>
+              <ul>
+                {p.takeaways.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+            </aside>
+          )}
           <article className="prose post-body" dangerouslySetInnerHTML={{ __html: p.html }} />
+          {p.faq.length > 0 && (
+            <div className="post-faq faq">
+              <h2>Common questions</h2>
+              {p.faq.map((f, i) => (
+                <details key={f.q} open={i === 0}>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </div>
+          )}
           <p className="post-note">
             General information only, not legal advice. Arms licences are issued solely by the licensing authority. For anything specific to
             your licence, please <Link href="/visit/">visit the store</Link> or call <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a>.

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -25,6 +26,18 @@ export default async function GuidePage({ params }: Params) {
 
   return (
     <>
+      <JsonLd data={graph(
+        webPage({ path: `/licence-help/${g.slug}/`, name: g.title, description: g.text }),
+        {
+          "@type": "HowTo",
+          name: g.title,
+          description: `${g.text} ${g.who}`,
+          inLanguage: "en-IN",
+          supply: g.documents.map((d) => ({ "@type": "HowToSupply", name: d })),
+          step: g.steps.map((t, i) => ({ "@type": "HowToStep", position: i + 1, text: t })),
+          dateModified: new Date(`${guidesUpdated} 12:00 UTC`).toISOString().slice(0, 10),
+        },
+      )} />
       <PageHero
         crumbs={[{ label: "Licence Help", href: "/licence-help/" }, { label: g.title }]}
         label="Licence Guide"

@@ -6,6 +6,15 @@ date: 2026-12-01T12:00
 category: Shooting Sports
 image: /images/double-barrel-shotgun-12-bore.webp
 imageAlt: "Double barrel sporting shotgun of the kind used in skeet and trap"
+takeaways:
+- Punjab won both youth skeet golds at the 69th National Shooting Championship on 18 November 2026.
+- Zorawar Singh Bedi won youth men's skeet with 119/125; Parmeet Kaur won youth women's skeet with 110.
+- Yuvaan Neyol (youth men) and Rupinder Singh Sandhu (senior master men) added skeet bronzes for Punjab.
+faq:
+- q: Who won youth skeet gold at the 69th National Shooting Championship?
+  a: Punjab's Zorawar Singh Bedi won the youth men's skeet title with 119 out of 125, and Punjab's Parmeet Kaur won the youth women's skeet title with 110, on 18 November 2026.
+- q: Where was the 69th National Shooting Championship held?
+  a: At the Dr. Karni Singh Shooting Ranges near New Delhi, organised by the National Rifle Association of India. The shotgun events began on 12 November 2026.
 ---
 
 It has been a proud fortnight for shotgun shooting in Punjab. At the **69th National Shooting Championship Competitions (NSCC)**, held at the Dr. Karni Singh Shooting Ranges near New Delhi, Punjab shooters won both youth skeet titles on 18 November 2026.

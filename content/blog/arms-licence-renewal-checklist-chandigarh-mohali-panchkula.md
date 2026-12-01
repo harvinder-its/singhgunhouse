@@ -6,6 +6,17 @@ date: 2026-12-01T08:30
 category: Licence Updates
 image: /images/bolt-action-sporting-rifle.webp
 imageAlt: "Licensed bolt-action sporting rifle"
+takeaways:
+- An arms licence is valid for five years under the Arms Act as amended in 2019.
+- Apply for renewal at least 60 days before expiry (Rule 24, Arms Rules, 2016).
+- 'Apply to the licensing authority for your district: in Chandigarh, the Arms Licensing branch at the Deputy Commissioner''s office, Sector 17.'
+faq:
+- q: How long is an arms licence valid in India?
+  a: Five years from the date it is granted or renewed, under the Arms Act as amended in 2019.
+- q: When should I apply to renew my arms licence?
+  a: At least 60 days before it expires, as required by Rule 24 of the Arms Rules, 2016.
+- q: Where do I renew an arms licence in Chandigarh?
+  a: At the Arms Licensing branch of the Deputy Commissioner's office, Sector 17, Chandigarh. In Mohali and Panchkula, contact the Deputy Commissioner's office of that district, and check the official district website for the current process.
 ---
 
 A late renewal is the most common and most avoidable licence problem we see at our counter. Here is a simple checklist for licence holders in the Tricity.

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import { site, visitTips, whatsappLink } from "@/lib/site";
 import { PageHero } from "@/components/page";
@@ -38,6 +39,7 @@ export default function VisitPage() {
 
   return (
     <>
+      <JsonLd data={graph(webPage({ type: "ContactPage", path: "/visit/", name: "Visit Singh Gun House", description: "Address, hours, directions and contact details for Singh Gun House, Sector 17-A, Chandigarh." }))} />
       <PageHero
         dark
         crumbs={[{ label: "Visit Us" }]}

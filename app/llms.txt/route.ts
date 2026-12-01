@@ -23,6 +23,8 @@ export function GET() {
 - [Our Story](${u}/our-story/)
 - [Compliance](${u}/compliance/)
 
+- [Full reference for AI assistants](${u}/llms-full.txt)
+
 ## News & Guides
 ${allPosts()
   .slice(0, 20)

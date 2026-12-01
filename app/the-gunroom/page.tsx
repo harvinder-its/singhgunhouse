@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
 import { categories, products, site, whatsappLink } from "@/lib/site";
@@ -15,6 +16,20 @@ export const metadata: Metadata = pageMeta({
 export default function Gunroom() {
   return (
     <>
+      <JsonLd data={graph(
+        webPage({
+          type: "CollectionPage",
+          path: "/the-gunroom/",
+          name: "The Gunroom",
+          description: "Firearms, air guns and accessories at Singh Gun House, Chandigarh. Sold in person to valid licence holders.",
+          extra: {
+            mainEntity: {
+              "@type": "ItemList",
+              itemListElement: categories.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, url: `${site.url}/the-gunroom/${c.slug}/` })),
+            },
+          },
+        }),
+      )} />
       <PageHero
         crumbs={[{ label: "The Gunroom" }]}
         label="The Gunroom"

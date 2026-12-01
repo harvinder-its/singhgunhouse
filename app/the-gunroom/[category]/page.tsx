@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { JsonLd, graph, webPage } from "@/lib/schema";
 import { imageFile, pageMeta, withPlace } from "@/lib/seo";
 import { notFound } from "next/navigation";
-import { categories, categoryBySlug, products } from "@/lib/site";
+import { categories, categoryBySlug, products, site } from "@/lib/site";
 import { LicenceNotice, PageHero } from "@/components/page";
 import ProductCard from "@/components/ProductCard";
 import EnquiryForm from "@/components/EnquiryForm";
@@ -26,6 +27,20 @@ export default async function CategoryPage({ params }: Params) {
 
   return (
     <>
+      <JsonLd data={graph(
+        webPage({
+          type: "CollectionPage",
+          path: `/the-gunroom/${c.slug}/`,
+          name: `${c.name} in Chandigarh`,
+          description: c.intro,
+          extra: {
+            mainEntity: {
+              "@type": "ItemList",
+              itemListElement: items.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: `${site.url}/the-gunroom/product/${p.slug}/` })),
+            },
+          },
+        }),
+      )} />
       <PageHero
         crumbs={[{ label: "The Gunroom", href: "/the-gunroom/" }, { label: c.name }]}
         label={`The Gunroom · ${c.n}`}

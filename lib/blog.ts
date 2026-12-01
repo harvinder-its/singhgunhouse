@@ -35,6 +35,10 @@ export type Post = {
   author: string;
   html: string;
   readMins: number;
+  /** 2-4 one-line answers shown at the top ("In short"), for readers and answer engines. */
+  takeaways: string[];
+  /** Question and answer pairs shown at the end and marked up as FAQPage. */
+  faq: { q: string; a: string }[];
 };
 
 const DIR = path.join(process.cwd(), "content/blog");
@@ -67,6 +71,8 @@ export function allPosts(): Post[] {
         author: String(data.author ?? "Singh Gun House"),
         html: marked.parse(content, { async: false }) as string,
         readMins: Math.max(1, Math.ceil(content.split(/\s+/).length / 220)),
+        takeaways: Array.isArray(data.takeaways) ? data.takeaways.map(String) : [],
+        faq: Array.isArray(data.faq) ? data.faq.map((f: { q: unknown; a: unknown }) => ({ q: String(f.q), a: String(f.a) })) : [],
         draft: Boolean(data.draft),
       };
     })

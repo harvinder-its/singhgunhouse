@@ -6,6 +6,17 @@ date: 2026-12-01T09:30
 category: Guides
 image: /images/venom-x-pcp-air-pistol-detail.webp
 imageAlt: "Close-up of a target air pistol used in 10m shooting"
+takeaways:
+- Most beginners start with 10m air rifle or 10m air pistol, both Olympic events.
+- Join a club or academy affiliated with the district or state rifle association, and train on club equipment first.
+- Buy your own equipment only once you know your discipline, and check the licence requirement for the model.
+faq:
+- q: How do I start sport shooting in Chandigarh or Mohali?
+  a: Choose a discipline (usually 10m air rifle or air pistol), join a club or academy affiliated with the district or state rifle association, and train with a qualified coach on club equipment before buying your own.
+- q: Do I need an arms licence for an air rifle or air pistol?
+  a: It depends on the model and its specifications under the Arms Rules. Some air guns can be bought without a licence and some cannot. Singh Gun House confirms the requirement for each model before any sale.
+- q: Where can I compete in the Tricity?
+  a: The Shooting Range at Phase 6, Mohali hosts district, state and national championships. Your club registers you through the state association.
 ---
 
 Sport shooting is one of the most disciplined and rewarding sports a young person or adult can take up, and the Tricity is a good place to start. Punjab has produced Olympic and world championship medallists, and Mohali's Phase 6 range hosts state and national events every year.
