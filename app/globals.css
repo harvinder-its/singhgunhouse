@@ -869,3 +869,4 @@ nav:not(.open) .nav-item{display:none}
 .hero3-shade{background:
  linear-gradient(90deg,rgba(10,18,34,.96) 0%,rgba(10,18,34,.86) 34%,rgba(10,18,34,.35) 62%,rgba(10,18,34,.25) 100%),
  linear-gradient(0deg,rgba(10,18,34,.95) 0%,rgba(10,18,34,0) 30%)}
+.hero3-seal{background:rgba(10,18,34,.78)}
