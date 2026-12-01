@@ -19,6 +19,7 @@ export default function Featured() {
                 <Link href={href} className="ptile-img" tabIndex={-1} aria-hidden="true">
                   <ProductPhoto src={p.image} alt={p.name} />
                   {p.inStock && <span className="badge">In store now</span>}
+                  {p.representative && <span className="rep">Representative image</span>}
                 </Link>
                 <h3>
                   <Link href={href}>{p.name}</Link>

@@ -8,6 +8,7 @@ export default function ProductCard({ p }: { p: Product }) {
     <article className="product">
       <Link href={href} tabIndex={-1} aria-hidden="true">
         <ProductPhoto src={p.image} alt={p.name} />
+        {p.representative && <span className="rep">Representative image</span>}
       </Link>
       <div className="product-body">
         <span className="kind">{p.kind}</span>

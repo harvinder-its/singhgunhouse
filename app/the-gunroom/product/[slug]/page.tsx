@@ -39,6 +39,7 @@ export default async function ProductPage({ params }: Params) {
             <div className="gallery">
               <div className="g-main">
                 <ProductPhoto src={p.image} alt={p.name} />
+                {p.representative && <span className="rep">Representative image. Actual item may differ.</span>}
               </div>
               <div className="g-thumbs">
                 {(p.gallery ?? []).map((g) => (
