@@ -13,14 +13,14 @@ export default function Logo({ variant = "light", iconOnly = false, className = 
   }
   if (variant === "dark") {
     // eslint-disable-next-line @next/next/no-img-element
-    return <img className={className} src="/assets/logo-main-light.webp" alt={alt} width={720} height={168} />;
+    return <img className={className} src="/assets/logo-main-light.webp" alt={alt} width={720} height={173} />;
   }
   return (
     <span className={`logo-swap ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="logo-l" src="/assets/logo-main.webp" alt={alt} width={720} height={168} />
+      <img className="logo-l" src="/assets/logo-main.webp" alt={alt} width={720} height={173} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="logo-d" src="/assets/logo-main-light.webp" alt="" aria-hidden="true" width={720} height={168} />
+      <img className="logo-d" src="/assets/logo-main-light.webp" alt="" aria-hidden="true" width={720} height={173} />
     </span>
   );
 }
