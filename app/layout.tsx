@@ -4,6 +4,7 @@ import { site } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AgeGate from "@/components/AgeGate";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 import "./globals.css";
 
 const bebas = localFont({
@@ -113,6 +114,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="top">{children}</main>
         <Footer />
+        <WhatsAppFloat />
         <AgeGate />
       </body>
     </html>

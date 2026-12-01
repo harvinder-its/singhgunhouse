@@ -73,7 +73,7 @@ export default function ServicesPage() {
               valid licence when you drop it off.
             </p>
           </div>
-          <EnquiryForm dark={false} title="Book a service" intro="We reply on WhatsApp during store hours." defaultTopic="Servicing or repairs" />
+          <EnquiryForm dark={false} title="Book a service" intro="We reply by phone or email during store hours." defaultTopic="Servicing or repairs" />
         </div>
       </section>
 

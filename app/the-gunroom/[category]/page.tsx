@@ -76,7 +76,7 @@ export default async function CategoryPage({ params }: Params) {
 
       <section className="licence">
         <div className="wrap form-wrap">
-          <EnquiryForm dark={false} title={`Ask about ${c.name.toLowerCase()}`} intro="Tell us what you are looking for. We reply on WhatsApp during store hours." />
+          <EnquiryForm dark={false} title={`Ask about ${c.name.toLowerCase()}`} intro="Tell us what you are looking for. We reply by phone or email during store hours." />
         </div>
       </section>
     </>

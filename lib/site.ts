@@ -21,6 +21,7 @@ export const site = {
   landline: { display: "0172-2707542", tel: "+911722707542" },
   // TODO: confirm the store's WhatsApp number with the client.
   whatsapp: "919316114971",
+  email: "singhgunhousesec17@gmail.com",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Singh+Gun+House+Sector+17+Chandigarh",
   mapEmbed:
