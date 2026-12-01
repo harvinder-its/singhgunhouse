@@ -1,0 +1,64 @@
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+import { marked } from "marked";
+
+/**
+ * Blog / news posts live as Markdown files in /content/blog.
+ * File name = URL slug (e.g. safe-storage-at-home.md -> /blog/safe-storage-at-home/).
+ * Front matter: title, description, date (YYYY-MM-DD), category, image (optional /images/... path), imageAlt, author.
+ * Posts dated in the future, or with draft: true, are not published.
+ */
+export type Post = {
+  slug: string;
+  title: string;
+  description: string;
+  date: string;
+  updated?: string;
+  category: string;
+  image?: string;
+  imageAlt?: string;
+  author: string;
+  html: string;
+  readMins: number;
+};
+
+const DIR = path.join(process.cwd(), "content/blog");
+export const PER_PAGE = 12;
+export const categories = ["Store News", "Guides", "Licence Updates", "Care & Safety"] as const;
+
+let cache: Post[] | null = null;
+export function allPosts(): Post[] {
+  if (cache) return cache;
+  const today = new Date().toISOString().slice(0, 10);
+  cache = fs
+    .readdirSync(DIR)
+    .filter((f) => f.endsWith(".md"))
+    .map((f) => {
+      const { data, content } = matter(fs.readFileSync(path.join(DIR, f), "utf8"));
+      const date = String(data.date instanceof Date ? data.date.toISOString().slice(0, 10) : data.date);
+      return {
+        slug: f.replace(/\.md$/, ""),
+        title: String(data.title),
+        description: String(data.description ?? ""),
+        date,
+        updated: data.updated ? String(data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : data.updated) : undefined,
+        category: String(data.category ?? "Store News"),
+        image: data.image ? String(data.image) : undefined,
+        imageAlt: data.imageAlt ? String(data.imageAlt) : undefined,
+        author: String(data.author ?? "Singh Gun House"),
+        html: marked.parse(content, { async: false }) as string,
+        readMins: Math.max(1, Math.ceil(content.split(/\s+/).length / 220)),
+        draft: Boolean(data.draft),
+      };
+    })
+    .filter((p) => !p.draft && p.date <= today)
+    .sort((a, b) => (a.date < b.date ? 1 : -1))
+    .map(({ draft: _d, ...p }) => p);
+  return cache;
+}
+export const postBySlug = (slug: string) => allPosts().find((p) => p.slug === slug);
+export const pageCount = () => Math.max(1, Math.ceil(allPosts().length / PER_PAGE));
+export const postsForPage = (n: number) => allPosts().slice((n - 1) * PER_PAGE, n * PER_PAGE);
+export const fmtDate = (d: string) =>
+  new Date(`${d}T00:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });

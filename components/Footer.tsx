@@ -1,8 +1,10 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import { complianceLine, nav, site, whatsappLink } from "@/lib/site";
+import { allPosts, fmtDate } from "@/lib/blog";
 
 export default function Footer() {
+  const latest = allPosts().slice(0, 3);
   return (
     <>
       <div className="note">
@@ -38,6 +40,21 @@ export default function Footer() {
                   <Link href={n.href}>{n.label}</Link>
                 </p>
               ))}
+              <p>
+                <Link href="/blog/">News &amp; Guides</Link>
+              </p>
+            </div>
+            <div className="foot-blog">
+              <h2 className="foot-h">From the Journal</h2>
+              {latest.map((p) => (
+                <Link key={p.slug} href={`/blog/${p.slug}/`} className="fb-item">
+                  <time dateTime={p.date}>{fmtDate(p.date)}</time>
+                  <span>{p.title}</span>
+                </Link>
+              ))}
+              <p className="fb-all">
+                <Link href="/blog/">All news &amp; guides</Link>
+              </p>
             </div>
             <div>
               <h2 className="foot-h">Contact</h2>
