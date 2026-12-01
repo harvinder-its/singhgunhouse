@@ -138,8 +138,16 @@ export default function Header() {
           </nav>
           <div className="head-right">
             <ThemeToggle />
-            <a className="btn btn-navy head-call" href={`tel:${site.phone.tel}`}>
-              Call the Store
+            <a className="head-call" href={`tel:${site.phone.tel}`} aria-label={`Call the store on ${site.phone.display}`}>
+              <span className="hc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+                </svg>
+              </span>
+              <span className="hc-text">
+                <small>Call the store</small>
+                <b>{site.phone.display}</b>
+              </span>
             </a>
             <button className="menu-btn" aria-controls="nav" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
               {open ? "CLOSE" : "MENU"}
