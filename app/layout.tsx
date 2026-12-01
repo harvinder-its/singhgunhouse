@@ -78,7 +78,14 @@ const jsonLd = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const fonts = [bebas, caslonText, workSans, garamond, gurmukhi].map((f) => f.variable).join(" ");
   return (
-    <html lang="en-IN" className={fonts}>
+    <html lang="en-IN" className={fonts} suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem("sgh-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}`,
+          }}
+        />
+      </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <Header />

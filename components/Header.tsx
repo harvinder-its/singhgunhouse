@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Logo from "./Logo";
+import ThemeToggle from "./ThemeToggle";
 import { nav, site } from "@/lib/site";
 
 export default function Header() {
@@ -38,21 +39,16 @@ export default function Header() {
                 {item.label}
               </Link>
             ))}
-            {/* Punjabi version planned for phase 2 */}
-            <span className="lang" aria-label="Language">
-              <b>EN</b>
-              <span aria-hidden="true">/</span>
-              <span className="pa" lang="pa">
-                ਪੰਜਾਬੀ
-              </span>
-            </span>
             <a className="btn btn-navy" href={`tel:${site.phone.tel}`}>
               Call the Store
             </a>
           </nav>
-          <button className="menu-btn" aria-controls="nav" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
-            {open ? "CLOSE" : "MENU"}
-          </button>
+          <div className="head-right">
+            <ThemeToggle />
+            <button className="menu-btn" aria-controls="nav" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+              {open ? "CLOSE" : "MENU"}
+            </button>
+          </div>
         </div>
       </header>
     </>

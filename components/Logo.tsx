@@ -8,7 +8,8 @@ const SUB = "M149.21515151515152 119.0V102.0H161.96515151515152V104.859090909090
 
 export default function Logo({ variant = "light", iconOnly = false, className }: Props) {
   const dark = variant === "dark";
-  const gap = dark ? "#0D1729" : "#F5F0E6";
+  // Light variant follows the site theme through CSS variables (see globals.css).
+  const gap = dark ? "#0D1729" : "var(--bg, #F5F0E6)";
   return (
     <svg
       viewBox={iconOnly ? "0 0 579 140" : "0 0 579 140"}
@@ -18,13 +19,17 @@ export default function Logo({ variant = "light", iconOnly = false, className }:
     >
       <path d={SHIELD} fill="#14223D" />
       <path d="M8,8 H112 V30 H8 Z" fill="#B8955A" />
-      <rect x="8" y="30" width="104" height="2.5" fill={gap} />
+      <rect x="8" y="30" width="104" height="2.5" style={{ fill: gap }} />
       <path d={LETTER} fill="#F5F0E6" stroke="#F5F0E6" strokeWidth="2.2" strokeLinejoin="round" />
-      {dark && <path d={SHIELD} fill="none" stroke="#D9BC84" strokeWidth="2.5" />}
+      {dark ? (
+        <path d={SHIELD} fill="none" stroke="#D9BC84" strokeWidth="2.5" />
+      ) : (
+        <path d={SHIELD} fill="none" style={{ stroke: "var(--logo-edge, transparent)" }} strokeWidth="2.5" />
+      )}
       {!iconOnly && (
         <>
-          <path d={WORD} fill={dark ? "#F5F0E6" : "#14223D"} />
-          <path d={SUB} fill={dark ? "#D9BC84" : "#7A5C2E"} />
+          <path d={WORD} style={{ fill: dark ? "#F5F0E6" : "var(--logo-word, #14223D)" }} />
+          <path d={SUB} style={{ fill: dark ? "#D9BC84" : "var(--logo-sub, #7A5C2E)" }} />
         </>
       )}
     </svg>
