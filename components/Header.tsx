@@ -39,12 +39,12 @@ export default function Header() {
                 {item.label}
               </Link>
             ))}
-            <a className="btn btn-navy" href={`tel:${site.phone.tel}`}>
-              Call the Store
-            </a>
           </nav>
           <div className="head-right">
             <ThemeToggle />
+            <a className="btn btn-navy head-call" href={`tel:${site.phone.tel}`}>
+              Call the Store
+            </a>
             <button className="menu-btn" aria-controls="nav" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
               {open ? "CLOSE" : "MENU"}
             </button>
