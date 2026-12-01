@@ -10,7 +10,7 @@ export default function Hero() {
     <>
       <section className="hero3">
         {/* Store cabinets, softened and graded so the type leads */}
-        <img className="hero3-bg" src="/images/hero-bg.jpg" alt="" aria-hidden="true" fetchPriority="high" />
+        <img className="hero3-bg" src="/images/hero-ai.jpg" alt="" aria-hidden="true" fetchPriority="high" />
         <div className="hero3-shade" aria-hidden="true" />
         <div className="wrap hero3-grid">
           <div className="hero3-copy">

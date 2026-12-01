@@ -865,3 +865,7 @@ nav:not(.open) .nav-item{display:none}
 }
 .mf-tag{font-family:var(--sans)}
 .mega-col li a{line-height:1.15}
+.hero3-bg{object-position:70% 50%}
+.hero3-shade{background:
+ linear-gradient(90deg,rgba(10,18,34,.96) 0%,rgba(10,18,34,.86) 34%,rgba(10,18,34,.35) 62%,rgba(10,18,34,.25) 100%),
+ linear-gradient(0deg,rgba(10,18,34,.95) 0%,rgba(10,18,34,0) 30%)}
