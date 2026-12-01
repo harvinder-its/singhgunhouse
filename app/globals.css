@@ -906,3 +906,7 @@ img.seal-icon{width:64px;height:75px}
 .hc-text{padding-left:12px;border-left:1px solid rgba(201,169,110,.35)}
 [data-theme="dark"] .hc-icon{background:none;color:#14223D}
 [data-theme="dark"] .hc-text{border-left-color:rgba(20,34,61,.3)}
+@media (max-width:640px){.head-call{display:none}}
+.logo img{width:236px}
+.head .nav-item .nl{white-space:nowrap}
+@media (max-width:640px){.logo img{width:200px}}
