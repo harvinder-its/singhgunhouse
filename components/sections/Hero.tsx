@@ -1,16 +1,28 @@
 import Link from "next/link";
+import { preload } from "react-dom";
+import manifest from "@/lib/image-manifest.json";
 import { categories, site } from "@/lib/site";
-import { Photo } from "../ui";
+import { Img, Photo } from "../ui";
 import Logo from "../Logo";
 
 const tiles = ["pistols-revolvers", "rifles", "shotguns", "air-guns"];
 
+const HERO = "singh-gun-house-gunroom-interior";
+
 export default function Hero() {
+  const widths = (manifest as Record<string, { widths: number[] }>)[HERO].widths;
+  // Let the browser fetch the LCP image as early as the HTML head is parsed
+  preload(`/images/${HERO}-${widths[1]}.webp`, {
+    as: "image",
+    fetchPriority: "high",
+    imageSrcSet: widths.map((w) => `/images/${HERO}-${w}.webp ${w}w`).join(", "),
+    imageSizes: "100vw",
+  });
   return (
     <>
       <section className="hero3">
         {/* Store cabinets, softened and graded so the type leads */}
-        <img className="hero3-bg" src="/images/hero-ai.jpg" alt="" aria-hidden="true" fetchPriority="high" />
+        <Img className="hero3-bg" src="/images/singh-gun-house-gunroom-interior.webp" alt="" sizes="100vw" priority />
         <div className="hero3-shade" aria-hidden="true" />
         <div className="wrap hero3-grid">
           <div className="hero3-copy">
@@ -70,7 +82,7 @@ export default function Hero() {
             const c = categories.find((x) => x.slug === slug)!;
             return (
               <Link className="tile" href={`/the-gunroom/${c.slug}/`} key={slug}>
-                <Photo dark src={c.image} alt="" caption="Category photograph" />
+                <Photo dark src={c.image} alt="" caption="Category photograph" sizes="(max-width: 980px) 50vw, 25vw" />
                 <span className="tile-shade" aria-hidden="true" />
                 <span className="tile-label">
                   {c.name}

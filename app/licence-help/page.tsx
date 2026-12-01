@@ -5,7 +5,7 @@ import { PageHero } from "@/components/page";
 import GuideFinder from "@/components/GuideFinder";
 import { Arrow, SectionHead } from "@/components/ui";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = { alternates: { canonical: "/licence-help/" },
   title: "Licence Help Centre",
   description:
     "Plain-language guides to arms licences in Chandigarh: new licence, renewal, transfer, bore endorsement and a documents checklist.",

@@ -5,6 +5,14 @@ import { Crumbs, LicenceNotice } from "@/components/page";
 import ProductCard from "@/components/ProductCard";
 import { Photo, ProductPhoto, SectionHead } from "@/components/ui";
 
+import manifest from "@/lib/image-manifest.json";
+
+const ogImage = (src: string) => {
+  const key = src.replace(/^\/images\/|\.webp$/g, "");
+  const m = (manifest as Record<string, { widths: number[] }>)[key];
+  return m ? `/images/${key}-${m.widths[m.widths.length - 1]}.webp` : src;
+};
+
 type Params = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
@@ -14,7 +22,14 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = productBySlug((await params).slug);
-  return p ? { title: p.name, description: p.description } : {};
+  return p
+    ? {
+        title: p.name,
+        description: p.description,
+        alternates: { canonical: `/the-gunroom/product/${p.slug}/` },
+        openGraph: p.image ? { images: [ogImage(p.image)] } : undefined,
+      }
+    : {};
 }
 
 export default async function ProductPage({ params }: Params) {
@@ -38,7 +53,7 @@ export default async function ProductPage({ params }: Params) {
           <div className="pd-grid">
             <div className="gallery">
               <div className="g-main">
-                <ProductPhoto src={p.image} alt={p.name} />
+                <ProductPhoto src={p.image} alt={p.name} sizes="(max-width: 980px) 100vw, 55vw" />
                 {p.representative && <span className="rep">Representative image. Actual item may differ.</span>}
               </div>
               <div className="g-thumbs">
@@ -46,7 +61,7 @@ export default async function ProductPage({ params }: Params) {
                   <Photo key={g} src={g} alt={`${p.name}, detail`} caption="Detail" />
                 ))}
                 {p.video && (
-                  <video className="photo g-video" src={p.video} muted loop playsInline controls preload="metadata" poster={p.image} aria-label={`${p.name} video`} />
+                  <video className="photo g-video" src={p.video} muted loop playsInline controls preload="metadata" poster={p.image?.replace(".webp", "-800.webp")} aria-label={`${p.name} video`} />
                 )}
                 
               </div>

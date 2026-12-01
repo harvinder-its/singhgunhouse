@@ -6,8 +6,19 @@ type Crumb = { label: string; href?: string };
 
 export function Crumbs({ items }: { items: Crumb[] }) {
   const all: Crumb[] = [{ label: "Home", href: "/" }, ...items];
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: all.map((c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.label,
+      ...(c.href ? { item: `${site.url}${c.href}` } : {}),
+    })),
+  };
   return (
     <nav className="crumbs" aria-label="Breadcrumb">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ol>
         {all.map((c, i) => (
           <li key={c.label}>

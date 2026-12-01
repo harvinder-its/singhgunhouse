@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Compliance", description: "How Singh Gun House sells firearms and ammunition lawfully, in person, to valid licence holders only." };
+export const metadata: Metadata = { alternates: { canonical: "/compliance/" }, title: "Compliance", description: "How Singh Gun House sells firearms and ammunition lawfully, in person, to valid licence holders only." };
 
 export default function Compliance() {
   return (

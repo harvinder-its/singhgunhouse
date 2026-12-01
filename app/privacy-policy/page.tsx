@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Privacy Policy", description: "How Singh Gun House handles personal information shared through this website." };
+export const metadata: Metadata = { alternates: { canonical: "/privacy-policy/" }, title: "Privacy Policy", description: "How Singh Gun House handles personal information shared through this website." };
 
 export default function Privacy() {
   return (

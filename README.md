@@ -85,3 +85,23 @@ approval of the family letter, WhatsApp number, confirmation of 1975.
 - **GitHub Pages:** Settings → Pages → Source: *GitHub Actions*. The workflow in `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
 - **Hostinger / any static host:** run `npm run build` and upload the `out/` folder.
 - **Vercel:** import the repo, no settings needed.
+
+## SEO and performance
+
+- **Images:** WebP only, responsive `srcset` (480/800/1200, hero up to 2560), SEO file names
+  (e.g. `double-barrel-shotgun-12-bore-800.webp`), intrinsic `width`/`height` (no layout shift),
+  lazy loading below the fold, hero preloaded with `fetchpriority="high"`.
+  Build them with `python3 scripts/optimize-images.py <folder-with-originals>`; it also writes `lib/image-manifest.json`.
+  Originals (camera and Canva files) stay out of the repo.
+- **Fonts:** self-hosted WOFF2, subset to Latin (Gurmukhi block for the Punjabi name), Work Sans limited to 400–600.
+  Only Bebas Neue and Work Sans are preloaded.
+- **Logo:** outlined SVG files in `/public/assets`, served as cached images (not inlined).
+- **Metadata:** per-page title and description, canonical URL on every page, Open Graph and Twitter cards
+  (`/og-image.jpg`, 1200×630), `robots.txt`, `sitemap.xml` (all pages, categories, products, guides).
+- **Structured data:** Store (LocalBusiness) with address, hours, phones; BreadcrumbList on inner pages; FAQPage on home.
+  No Product/Offer schema: Google restricts rich results for weapons, and prices are not published.
+- **Headers:** long cache for `/images`, security headers (nosniff, referrer policy, permissions policy) in `vercel.json`.
+- Lighthouse (local, no compression): SEO 100, Accessibility 100, Best Practices 100, Desktop Performance 97.
+
+After launch: verify the domain in Google Search Console, submit `https://www.singhgunhousechd.com/sitemap.xml`,
+and connect the Google Business Profile website link to the homepage.

@@ -4,7 +4,7 @@ import { PageHero } from "@/components/page";
 import EnquiryForm from "@/components/EnquiryForm";
 import Storefront from "@/components/Storefront";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = { alternates: { canonical: "/visit/" },
   title: "Visit Us",
   description: "Visit Singh Gun House at SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh. Open Monday to Saturday, 10 AM to 6:30 PM.",
 };

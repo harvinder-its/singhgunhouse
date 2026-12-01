@@ -23,7 +23,7 @@ export default function Footer() {
               </p>
             </div>
             <div>
-              <h4>Visit</h4>
+              <h2 className="foot-h">Visit</h2>
               <p>{site.address.line1}</p>
               <p>{site.address.landmark}</p>
               <p>
@@ -32,7 +32,7 @@ export default function Footer() {
               <p>{site.hours.short}</p>
             </div>
             <div>
-              <h4>Explore</h4>
+              <h2 className="foot-h">Explore</h2>
               {nav.map((n) => (
                 <p key={n.href}>
                   <Link href={n.href}>{n.label}</Link>
@@ -40,7 +40,7 @@ export default function Footer() {
               ))}
             </div>
             <div>
-              <h4>Contact</h4>
+              <h2 className="foot-h">Contact</h2>
               <p>
                 <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a>
               </p>

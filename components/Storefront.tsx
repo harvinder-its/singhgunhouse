@@ -63,7 +63,7 @@ export default function Storefront({ className }: { className?: string }) {
       <line x1="441.5" y1="292" x2="481.0" y2="292" style={{ strokeWidth: .8 }} opacity=".5" />
       <rect x="30" y="304" width="460" height="58" style={{ strokeWidth: 1.6 }} />
       <rect x="78" y="314" width="364" height="38" style={{ strokeWidth: 1 }} />
-      <text x="260" y="341" fill="currentColor" stroke="none" style={{ fontFamily: "var(--font-garamond), Georgia, serif", fontWeight: 700, fontSize: 22, letterSpacing: 4, textAnchor: "middle" }}>SINGH GUN HOUSE</text>
+      <text x="260" y="341" fill="currentColor" stroke="none" style={{ fontFamily: "var(--font-bebas), Impact, sans-serif", fontWeight: 700, fontSize: 22, letterSpacing: 4, textAnchor: "middle" }}>SINGH GUN HOUSE</text>
       <line x1="30" y1="372" x2="490" y2="372" style={{ strokeWidth: 1 }} />
       <rect x="30" y="362" width="14" height="198" style={{ strokeWidth: 1.4 }} />
       <rect x="140" y="362" width="14" height="198" style={{ strokeWidth: 1.4 }} />
@@ -80,7 +80,7 @@ export default function Storefront({ className }: { className?: string }) {
       <line x1="445" y1="400" x2="445" y2="560" style={{ strokeWidth: .8 }} opacity=".45" />
       <rect x="232" y="430" width="56" height="130" style={{ strokeWidth: 1.2 }} />
       <line x1="260" y1="430" x2="260" y2="560" style={{ strokeWidth: .8 }} />
-      <text x="260" y="390" fill="currentColor" stroke="none" style={{ fontFamily: "var(--font-garamond), Georgia, serif", fontWeight: 600, fontSize: 10, letterSpacing: 3, textAnchor: "middle" }} opacity=".85">S.C.O. 38-39</text>
+      <text x="260" y="390" fill="currentColor" stroke="none" style={{ fontFamily: "var(--font-bebas), Impact, sans-serif", fontWeight: 600, fontSize: 10, letterSpacing: 3, textAnchor: "middle" }} opacity=".85">S.C.O. 38-39</text>
       <line x1="0" y1="560" x2="520" y2="560" style={{ strokeWidth: 1.6 }} />
       <line x1="0" y1="576" x2="520" y2="576" style={{ strokeWidth: .8 }} opacity=".5" />
       <line x1="10" y1="560" x2="2" y2="576" style={{ strokeWidth: .6 }} opacity=".4" />

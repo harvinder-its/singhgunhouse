@@ -5,7 +5,7 @@ import { CtaBand, LicenceNotice, PageHero } from "@/components/page";
 import ProductCard from "@/components/ProductCard";
 import { Arrow, Photo, SectionHead, TextLink } from "@/components/ui";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = { alternates: { canonical: "/the-gunroom/" },
   title: "The Gunroom",
   description:
     "Pistols, revolvers, rifles, shotguns, air guns, ammunition and accessories at Singh Gun House, Chandigarh. Sold in person, only to valid licence holders.",

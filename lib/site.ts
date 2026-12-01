@@ -3,6 +3,7 @@
 
 export const site = {
   name: "Singh Gun House",
+  url: "https://www.singhgunhousechd.com",
   namePa: "ਸਿੰਘ ਗੰਨ ਹਾਊਸ",
   founded: 1975,
   address: {
@@ -63,7 +64,7 @@ export type Category = {
 
 export const categories: Category[] = [
   {
-    n: "i.", name: "Pistols & Revolvers", slug: "pistols-revolvers", image: "/images/ai-revolver.jpg",
+    n: "i.", name: "Pistols & Revolvers", slug: "pistols-revolvers", image: "/images/pistols-revolvers-collection.webp",
     text: "For licence holders, with full documentation.",
     intro: "Handguns for holders of a valid arms licence that covers the bore. Every sale is entered on your licence in store.",
     licence: "Arms licence required",
@@ -74,7 +75,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "ii.", name: "Rifles", slug: "rifles", image: "/images/ai-rifle.jpg",
+    n: "ii.", name: "Rifles", slug: "rifles", image: "/images/bolt-action-sporting-rifle.webp",
     text: "Sporting and target rifles in common bores.",
     intro: "Sporting and target rifles for licence holders, with guidance on bore, action and upkeep.",
     licence: "Arms licence required",
@@ -85,7 +86,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "iii.", name: "Shotguns", slug: "shotguns", image: "/images/ai-shotgun.jpg",
+    n: "iii.", name: "Shotguns", slug: "shotguns", image: "/images/double-barrel-shotgun-12-bore.webp",
     text: "Single and double barrel, for sport shooting.",
     intro: "Single and double barrel shotguns for licence holders, including the classic 12 bore.",
     licence: "Arms licence required",
@@ -96,7 +97,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "iv.", name: "Air Guns & CO2", slug: "air-guns", image: "/images/cat-airguns.jpg",
+    n: "iv.", name: "Air Guns & CO2", slug: "air-guns", image: "/images/venom-x-pcp-air-pistol-in-case.webp",
     text: "Air rifles and pistols for target practice and sport.",
     intro: "Air rifles and air pistols for target practice and sport shooting. We confirm the licence requirement for every model.",
     licence: "Licence requirement confirmed per model",
@@ -107,7 +108,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "v.", name: "Ammunition & Accessories", slug: "ammunition-accessories", image: "/images/ai-kit.jpg",
+    n: "v.", name: "Ammunition & Accessories", slug: "ammunition-accessories", image: "/images/gun-cleaning-kit-accessories.webp",
     text: "Cartridges for licence holders, cases and cleaning kits.",
     intro: "Ammunition for licence holders, plus cases, cleaning kits and care products for every firearm.",
     licence: "Ammunition: arms licence required. Accessories: no licence needed",
@@ -118,7 +119,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "vi.", name: "Antique & Collectable", slug: "antique-collectable", image: "/images/ai-antique.jpg",
+    n: "vi.", name: "Antique & Collectable", slug: "antique-collectable", image: "/images/antique-flintlock-pistol-collectable.webp",
     text: "Guidance for collectors and families with heirloom pieces.",
     intro: "Advice for collectors and for families holding inherited firearms, from valuation to lawful transfer.",
     licence: "Depends on the piece and its licence status",
@@ -153,37 +154,37 @@ export const products: Product[] = [
     specs: [["Calibre", ".177 (4.5 mm)"], ["Power", "PCP, regulated"], ["Magazine", "8 shots"], ["Licence", "Confirmed per model"]],
     description: "A made-in-India pre-charged pneumatic air pistol in a 1911-style frame, supplied in a fitted hard case. Built for target shooting and sport. In stock at our Sector 17 store; ask us for current specifications and price.",
     included: ["Venom X air pistol", "Fitted hard case", "Accessories as supplied by the maker"],
-    image: "/images/venom-x.jpg",
-    gallery: ["/images/venom-x-detail.jpg", "/images/venom-x-case.jpg"],
-    video: "/images/venom-x.mp4",
+    image: "/images/venom-x-pcp-air-pistol.webp",
+    gallery: ["/images/venom-x-pcp-air-pistol-detail.webp", "/images/venom-x-pcp-air-pistol-case-open.webp"],
+    video: "/images/venom-x-pcp-air-pistol.mp4",
     inStock: true,
   },
   {
-    slug: "double-barrel-shotgun", image: "/images/ai-shotgun.jpg", representative: true, category: "shotguns", kind: "Shotgun", name: "Double Barrel Shotgun",
+    slug: "double-barrel-shotgun", image: "/images/double-barrel-shotgun-12-bore.webp", representative: true, category: "shotguns", kind: "Shotgun", name: "Double Barrel Shotgun",
     specs: [["Bore", "12 Bore"], ["Action", "Side by side, break action"], ["Licence", "Required"]],
     description: "A classic side by side 12 bore, balanced and dependable for sport shooting. We help you check fit and weight in store.",
     included: ["Shotgun", "Maker's documentation", "Cleaning and care advice"],
   },
   {
-    slug: "bolt-action-sporting-rifle", image: "/images/ai-rifle.jpg", representative: true, category: "rifles", kind: "Rifle", name: "Bolt Action Sporting Rifle",
+    slug: "bolt-action-sporting-rifle", image: "/images/bolt-action-sporting-rifle.webp", representative: true, category: "rifles", kind: "Rifle", name: "Bolt Action Sporting Rifle",
     specs: [["Bore", ".315 Bore"], ["Action", "Bolt action"], ["Licence", "Required"]],
     description: "A straightforward bolt action rifle in a common Indian bore, easy to maintain and well suited to a first rifle.",
     included: ["Rifle", "Maker's documentation", "Cleaning and care advice"],
   },
   {
-    slug: "six-shot-revolver", image: "/images/ai-revolver.jpg", representative: true, category: "pistols-revolvers", kind: "Revolver", name: "Six Shot Revolver",
+    slug: "six-shot-revolver", image: "/images/pistols-revolvers-collection.webp", representative: true, category: "pistols-revolvers", kind: "Revolver", name: "Six Shot Revolver",
     specs: [["Bore", ".32 Bore"], ["Action", "Double action"], ["Licence", "Required"]],
     description: "A compact double action revolver in .32 bore, for licence holders whose licence covers a handgun of this bore.",
     included: ["Revolver", "Maker's documentation", "Cleaning and care advice"],
   },
   {
-    slug: "break-barrel-air-rifle", image: "/images/ai-airrifle.jpg", representative: true, category: "air-guns", kind: "Air Rifle", name: "Break Barrel Air Rifle",
+    slug: "break-barrel-air-rifle", image: "/images/break-barrel-air-rifle.webp", representative: true, category: "air-guns", kind: "Air Rifle", name: "Break Barrel Air Rifle",
     specs: [["Calibre", ".177 (4.5 mm)"], ["Use", "Target and sport"], ["Licence", "Confirmed per model"]],
     description: "A simple break barrel air rifle for target practice. We confirm whether this model needs a licence before you buy.",
     included: ["Air rifle", "Maker's documentation", "Safe use advice"],
   },
   {
-    slug: "gun-care-cleaning-kit", image: "/images/ai-kit.jpg", representative: true, category: "ammunition-accessories", kind: "Accessories", name: "Gun Care & Cleaning Kit",
+    slug: "gun-care-cleaning-kit", image: "/images/gun-cleaning-kit-accessories.webp", representative: true, category: "ammunition-accessories", kind: "Accessories", name: "Gun Care & Cleaning Kit",
     specs: [["Fits", "Most common bores"], ["Includes", "Rods, brushes, oil, case"], ["Licence", "Not required"]],
     description: "Everything needed for routine cleaning, in a fitted case. We help you choose the right brushes for your bore.",
     included: ["Cleaning rods", "Bore brushes", "Gun oil", "Carry case"],

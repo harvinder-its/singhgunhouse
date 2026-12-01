@@ -4,7 +4,7 @@ import { CtaBand, PageHero } from "@/components/page";
 import EnquiryForm from "@/components/EnquiryForm";
 import { Photo } from "@/components/ui";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = { alternates: { canonical: "/services/" },
   title: "Services",
   description: "Firearm servicing, cleaning, repairs, valuation and safe custody at Singh Gun House, Sector 17, Chandigarh.",
 };

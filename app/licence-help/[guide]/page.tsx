@@ -14,7 +14,7 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const g = guideBySlug((await params).guide);
-  return g ? { title: `${g.title}: Licence Guide`, description: `${g.text} ${g.who}` } : {};
+  return g ? { title: `${g.title}: Arms Licence Guide`, description: `${g.text} ${g.who}`, alternates: { canonical: `/licence-help/${g.slug}/` } } : {};
 }
 
 export default async function GuidePage({ params }: Params) {

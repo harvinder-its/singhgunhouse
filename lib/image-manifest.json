@@ -1,0 +1,111 @@
+{
+ "singh-gun-house-gunroom-interior": {
+  "w": 2560,
+  "h": 1446,
+  "widths": [
+   960,
+   1440,
+   1920,
+   2560
+  ]
+ },
+ "singh-gun-house-sector-17-store-cabinets": {
+  "w": 1200,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "pistols-revolvers-collection": {
+  "w": 1200,
+  "h": 904,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "bolt-action-sporting-rifle": {
+  "w": 1200,
+  "h": 904,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "double-barrel-shotgun-12-bore": {
+  "w": 1200,
+  "h": 904,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "break-barrel-air-rifle": {
+  "w": 1200,
+  "h": 904,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "gun-cleaning-kit-accessories": {
+  "w": 1200,
+  "h": 904,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "antique-flintlock-pistol-collectable": {
+  "w": 1200,
+  "h": 904,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "venom-x-pcp-air-pistol": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "venom-x-pcp-air-pistol-in-case": {
+  "w": 1100,
+  "h": 825,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "venom-x-pcp-air-pistol-detail": {
+  "w": 1200,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "venom-x-pcp-air-pistol-case-open": {
+  "w": 1200,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ }
+}

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Terms of Use", description: "Terms for using the Singh Gun House website." };
+export const metadata: Metadata = { alternates: { canonical: "/terms-of-use/" }, title: "Terms of Use", description: "Terms for using the Singh Gun House website." };
 
 export default function Terms() {
   return (

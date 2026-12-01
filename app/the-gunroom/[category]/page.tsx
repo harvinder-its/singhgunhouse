@@ -15,7 +15,7 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const c = categoryBySlug((await params).category);
-  return c ? { title: `${c.name}`, description: c.intro } : {};
+  return c ? { title: `${c.name} in Chandigarh`, description: c.intro, alternates: { canonical: `/the-gunroom/${c.slug}/` } } : {};
 }
 
 export default async function CategoryPage({ params }: Params) {

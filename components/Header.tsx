@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import ThemeToggle from "./ThemeToggle";
+import { Img } from "./ui";
 import { categories, guides, nav, productBySlug, services, site } from "@/lib/site";
 
 type MegaCol = { label: string; links: { label: string; href: string; note?: string }[] };
@@ -24,8 +25,7 @@ const MEGA: Record<string, { cols: MegaCol[]; feature: React.ReactNode; all: str
     ],
     feature: venom ? (
       <Link className="mf-card" href={`/the-gunroom/product/${venom.slug}/`}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={venom.image} alt="" loading="lazy" />
+        <Img src={venom.image!} alt="" sizes="320px" />
         <span className="mf-tag">In store now</span>
         <span className="mf-title">{venom.name}</span>
         <span className="mf-link">

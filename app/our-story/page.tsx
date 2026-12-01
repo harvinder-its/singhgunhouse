@@ -4,7 +4,7 @@ import { CtaBand, PageHero } from "@/components/page";
 import { Photo } from "@/components/ui";
 import Storefront from "@/components/Storefront";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = { alternates: { canonical: "/our-story/" },
   title: "Our Story",
   description: "Since 1975 at SCO 38-39, Sector 17-A, Chandigarh. The story of Singh Gun House, a family-run licensed arms dealer.",
 };
