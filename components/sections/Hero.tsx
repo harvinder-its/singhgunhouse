@@ -1,45 +1,88 @@
 import Link from "next/link";
 import { categories, site } from "@/lib/site";
 import { Photo } from "../ui";
+import Logo from "../Logo";
 
 const tiles = ["pistols-revolvers", "rifles", "shotguns", "air-guns"];
 
 export default function Hero() {
   return (
-    <section className="hero2">
-      <div className="wrap">
-        <div className="hero-banner">
-          <Photo dark src="/images/store-cabinets-wide.jpg" alt="Wooden gun cabinets at Singh Gun House, Sector 17" caption="" className="hero-bg" />
-          <div className="hero-shade" aria-hidden="true" />
-          <div className="hero-content">
-            <span className="label">Licensed Arms &amp; Ammunition Dealer · Since {site.founded}</span>
+    <>
+      <section className="hero3">
+        {/* Store cabinets, softened and graded so the type leads */}
+        <img className="hero3-bg" src="/images/hero-bg.jpg" alt="" aria-hidden="true" fetchPriority="high" />
+        <div className="hero3-shade" aria-hidden="true" />
+        <div className="wrap hero3-grid">
+          <div className="hero3-copy">
+            <span className="label">Licensed Arms &amp; Ammunition Dealer</span>
             <h1>
-              A trusted name in Sector&nbsp;17, <em>for fifty years.</em>
+              A trusted name
+              <br />
+              in Sector&nbsp;17
+              <em>since {site.founded}.</em>
             </h1>
-            <p className="lede">Genuine products, honest advice and everything done by the book. Sales in store only, to valid licence holders.</p>
+            <p className="lede">
+              Over fifty years of genuine products, honest advice and everything done by the book. Sales in store only, to valid
+              licence holders.
+            </p>
             <div className="actions">
-              <Link className="btn btn-brass" href="/visit/">
+              <Link className="btn btn-brass" href="/the-gunroom/">
+                Explore the Gunroom
+              </Link>
+              <Link className="btn btn-line" href="/visit/">
                 Plan Your Visit
               </Link>
-              <a className="btn btn-line" href={`tel:${site.phone.tel}`}>
-                Call {site.phone.display}
-              </a>
             </div>
           </div>
+          <aside className="hero3-seal" aria-label="About the store">
+            <Logo variant="dark" iconOnly className="seal-icon" />
+            <b>50+</b>
+            <span className="seal-years">Years in Sector 17</span>
+            <span className="seal-rule" aria-hidden="true" />
+            <span className="seal-addr">
+              {site.address.line1}
+              <br />
+              {site.address.landmark}, {site.address.city}
+            </span>
+          </aside>
         </div>
-        <div className="tiles">
+        <div className="wrap hero3-facts">
+          <div>
+            <b>Est. {site.founded}</b>
+            <span>Family run since day one</span>
+          </div>
+          <div>
+            <b>Licensed dealer</b>
+            <span>Arms Act, 1959 · Arms Rules, 2016</span>
+          </div>
+          <div>
+            <b>{site.hours.short.replace("Mon to Sat, ", "Mon to Sat · ")}</b>
+            <span>
+              <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section className="tiles-sec">
+        <div className="wrap tiles">
           {tiles.map((slug) => {
             const c = categories.find((x) => x.slug === slug)!;
             return (
               <Link className="tile" href={`/the-gunroom/${c.slug}/`} key={slug}>
                 <Photo dark src={c.image} alt="" caption="Category photograph" />
                 <span className="tile-shade" aria-hidden="true" />
-                <span className="tile-label">{c.name}</span>
+                <span className="tile-label">
+                  {c.name}
+                  <span className="tile-arrow" aria-hidden="true">
+                    &rarr;
+                  </span>
+                </span>
               </Link>
             );
           })}
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }

@@ -12,7 +12,7 @@ export default function Logo({ variant = "light", iconOnly = false, className }:
   const gap = dark ? "#0D1729" : "var(--bg, #F5F0E6)";
   return (
     <svg
-      viewBox={iconOnly ? "0 0 579 140" : "0 0 579 140"}
+      viewBox={iconOnly ? "0 0 120 140" : "0 0 579 140"}
       role="img"
       aria-label="Singh Gun House, Chandigarh, established 1975"
       className={className}

@@ -1,5 +1,4 @@
 import Hero from "@/components/sections/Hero";
-import TrustStrip from "@/components/sections/TrustStrip";
 import Featured from "@/components/sections/Featured";
 import Services from "@/components/sections/Services";
 import Heritage from "@/components/sections/Heritage";
@@ -18,7 +17,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <TrustStrip />
       <Featured />
       <Services />
       <Heritage />
