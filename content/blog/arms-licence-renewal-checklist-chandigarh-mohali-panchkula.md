@@ -4,8 +4,8 @@ seoTitle: "Arms Licence Renewal: Tricity Checklist"
 description: "A simple renewal checklist for Tricity licence holders: when to apply, what to keep ready and where to go in Chandigarh, Mohali (SAS Nagar) and Panchkula."
 date: 2026-12-01T08:30
 category: Licence Updates
-image: /images/bolt-action-sporting-rifle.webp
-imageAlt: "Licensed bolt-action sporting rifle"
+image: /images/bolt-action-rifles-gun-rack-chandigarh.webp
+imageAlt: "Licensed bolt-action rifles in the gun rack at Singh Gun House, Chandigarh"
 takeaways:
 - An arms licence is valid for five years under the Arms Act as amended in 2019.
 - Apply for renewal at least 60 days before expiry (Rule 24, Arms Rules, 2016).

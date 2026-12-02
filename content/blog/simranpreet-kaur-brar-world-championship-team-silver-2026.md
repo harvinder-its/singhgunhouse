@@ -4,8 +4,8 @@ seoTitle: "Simranpreet Kaur Brar Wins World Team Silver"
 description: "Faridkot's Simranpreet Kaur Brar helped India win women's 25m standard pistol team silver at the ISSF World Championship in Doha, November 2026."
 date: 2026-12-01T11:00
 category: Shooting Sports
-image: /images/pistols-revolvers-collection.webp
-imageAlt: "Target pistols displayed in a gunroom cabinet"
+image: /images/pistol-display-counter-singh-gun-house.webp
+imageAlt: "Pistol on the display counter at Singh Gun House"
 takeaways:
 - Faridkot's Simranpreet Kaur Brar won team silver in women's 25m standard pistol at the ISSF World Championship, Doha, on 8 November 2026.
 - The Indian team of Niveditha Nair, Manvi Jain and Simranpreet scored 1682-33x.

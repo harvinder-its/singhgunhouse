@@ -4,8 +4,8 @@ seoTitle: "Mohali Phase 6 Shooting Range: 2026 Roundup"
 description: "From the 61st Punjab State Shooting Championship to a national-level rifle event, Mohali's Phase 6 range has been busy in 2026. Here is a roundup for Tricity shooters."
 date: 2026-12-01T10:00
 category: Shooting Sports
-image: /images/break-barrel-air-rifle.webp
-imageAlt: "Air rifle of the kind used in 10m target shooting events"
+image: /images/pcp-air-rifle-air-pistol-chandigarh.webp
+imageAlt: "PCP air rifle and air pistol of the kind used in target shooting"
 takeaways:
 - The Shooting Range at Phase 6, SAS Nagar (Mohali) is the Tricity's main competitive shooting venue.
 - It hosted the 61st Punjab State Shooting Championship and was scheduled to host the XXXV All India G. V. Mavlankar rifle championship (12 to 22 September 2026).

@@ -14,7 +14,16 @@ OUT = "public/images"
 # seo file name: (source file, crop box as fractions or None, widths, extra grade)
 JOBS = {
     "singh-gun-house-gunroom-interior": ("hero.jpg", None, [960, 1440, 1920, 2560], None),
-    "singh-gun-house-sector-17-store-cabinets": ("store-frame.jpg", (0, 0, 1850 / 2160, 1850 / 3840), [480, 800, 1200], "store"),
+    # Real store photographs (client shoot, Dec 2026), colour graded for a warm, low-key premium look (see grade.py in the photo workspace)
+    "singh-gun-house-sector-17-store-cabinets": ("real-gun-cabinets.jpg", None, [480, 800, 1200, 1600], None),
+    "singh-gun-house-storefront-sector-17-chandigarh": ("real-storefront.jpg", None, [480, 800, 1200, 1600], None),
+    "bolt-action-rifles-gun-rack-chandigarh": ("real-rifles-rack.jpg", None, [480, 800, 1200], None),
+    "double-barrel-shotguns-gun-rack-chandigarh": ("real-shotguns-rack.jpg", None, [480, 800, 1200], None),
+    "pistol-display-counter-singh-gun-house": ("real-pistol-counter.jpg", None, [480, 800, 1200], None),
+    "pcp-air-rifle-air-pistol-chandigarh": ("real-air-guns-table.jpg", None, [480, 800, 1200, 1600], None),
+    "ammunition-cartridges-singh-gun-house": ("real-ammunition.jpg", None, [480, 800, 1200], None),
+    "venom-x-pcp-air-pistol-case-logo": ("real-venom-case.jpg", None, [480, 800, 1200], None),
+    "venom-x-pcp-air-pistol-box": ("real-venom-box.jpg", None, [480, 800, 1200], None),
     "pistols-revolvers-collection": ("revolver.jpg", None, [480, 800, 1200], None),
     "bolt-action-sporting-rifle": ("rifle.jpg", None, [480, 800, 1200], None),
     "double-barrel-shotgun-12-bore": ("shotgun.jpg", None, [480, 800, 1200], None),

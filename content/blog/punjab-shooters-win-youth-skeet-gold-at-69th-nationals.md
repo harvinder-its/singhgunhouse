@@ -4,8 +4,8 @@ seoTitle: "Punjab Wins Youth Skeet Gold at 69th Nationals"
 description: "Punjab's Zorawar Singh Bedi and Parmeet Kaur took youth skeet gold at the 69th National Shooting Championship in New Delhi, with more Punjab medals in skeet."
 date: 2026-12-01T12:00
 category: Shooting Sports
-image: /images/double-barrel-shotgun-12-bore.webp
-imageAlt: "Double barrel sporting shotgun of the kind used in skeet and trap"
+image: /images/double-barrel-shotguns-gun-rack-chandigarh.webp
+imageAlt: "Double barrel sporting shotguns in the rack at Singh Gun House"
 takeaways:
 - Punjab won both youth skeet golds at the 69th National Shooting Championship on 18 November 2026.
 - Zorawar Singh Bedi won youth men's skeet with 119/125; Parmeet Kaur won youth women's skeet with 110.

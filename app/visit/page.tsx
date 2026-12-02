@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import { site, visitTips, whatsappLink } from "@/lib/site";
+import { Photo } from "@/components/ui";
 import { PageHero } from "@/components/page";
 import EnquiryForm from "@/components/EnquiryForm";
-import Storefront from "@/components/Storefront";
 
 export const metadata: Metadata = pageMeta({
   title: "Visit Our Gun Shop in Sector 17, Chandigarh",
@@ -52,7 +52,7 @@ export default function VisitPage() {
         intro="The same address since 1975. Drop in to talk, browse, or bring a firearm for servicing."
         aside={
           <figure className="facade facade-sm">
-            <Storefront />
+            <Photo src="/images/singh-gun-house-storefront-sector-17-chandigarh.webp" alt="Singh Gun House storefront at SCO 38-39, Sector 17-A, Chandigarh" caption="" className="facade-photo" sizes="(max-width: 980px) 100vw, 40vw" priority />
           </figure>
         }
       >

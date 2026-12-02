@@ -65,7 +65,7 @@ export type Category = {
 
 export const categories: Category[] = [
   {
-    n: "i.", name: "Pistols & Revolvers", slug: "pistols-revolvers", image: "/images/pistols-revolvers-collection.webp",
+    n: "i.", name: "Pistols & Revolvers", slug: "pistols-revolvers", image: "/images/pistol-display-counter-singh-gun-house.webp",
     text: "For licence holders, with full documentation.",
     intro: "Handguns for holders of a valid arms licence that covers the bore. Every sale is entered on your licence in store.",
     licence: "Arms licence required",
@@ -76,7 +76,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "ii.", name: "Rifles", slug: "rifles", image: "/images/bolt-action-sporting-rifle.webp",
+    n: "ii.", name: "Rifles", slug: "rifles", image: "/images/bolt-action-rifles-gun-rack-chandigarh.webp",
     text: "Sporting and target rifles in common bores.",
     intro: "Sporting and target rifles for licence holders, with guidance on bore, action and upkeep.",
     licence: "Arms licence required",
@@ -87,7 +87,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "iii.", name: "Shotguns", slug: "shotguns", image: "/images/double-barrel-shotgun-12-bore.webp",
+    n: "iii.", name: "Shotguns", slug: "shotguns", image: "/images/double-barrel-shotguns-gun-rack-chandigarh.webp",
     text: "Single and double barrel, for sport shooting.",
     intro: "Single and double barrel shotguns for licence holders, including the classic 12 bore.",
     licence: "Arms licence required",
@@ -98,7 +98,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "iv.", name: "Air Guns & CO2", slug: "air-guns", image: "/images/venom-x-pcp-air-pistol-in-case.webp",
+    n: "iv.", name: "Air Guns & CO2", slug: "air-guns", image: "/images/pcp-air-rifle-air-pistol-chandigarh.webp",
     text: "Air rifles and pistols for target practice and sport.",
     intro: "Air rifles and air pistols for target practice and sport shooting. We confirm the licence requirement for every model.",
     licence: "Licence requirement confirmed per model",
@@ -109,7 +109,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    n: "v.", name: "Ammunition & Accessories", slug: "ammunition-accessories", image: "/images/gun-cleaning-kit-accessories.webp",
+    n: "v.", name: "Ammunition & Accessories", slug: "ammunition-accessories", image: "/images/ammunition-cartridges-singh-gun-house.webp",
     text: "Cartridges for licence holders, cases and cleaning kits.",
     intro: "Ammunition for licence holders, plus cases, cleaning kits and care products for every firearm.",
     licence: "Ammunition: arms licence required. Accessories: no licence needed",
@@ -156,7 +156,7 @@ export const products: Product[] = [
     description: "A made-in-India pre-charged pneumatic air pistol in a 1911-style frame, supplied in a fitted hard case. Built for target shooting and sport. In stock at our Sector 17 store; ask us for current specifications and price.",
     included: ["Venom X air pistol", "Fitted hard case", "Accessories as supplied by the maker"],
     image: "/images/venom-x-pcp-air-pistol.webp",
-    gallery: ["/images/venom-x-pcp-air-pistol-detail.webp", "/images/venom-x-pcp-air-pistol-case-open.webp"],
+    gallery: ["/images/venom-x-pcp-air-pistol-case-logo.webp", "/images/venom-x-pcp-air-pistol-detail.webp", "/images/venom-x-pcp-air-pistol-case-open.webp", "/images/venom-x-pcp-air-pistol-box.webp"],
     video: "/images/venom-x-pcp-air-pistol.mp4",
     inStock: true,
   },

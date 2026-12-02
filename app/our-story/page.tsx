@@ -4,7 +4,6 @@ import { pageMeta, withPlace } from "@/lib/seo";
 import { principles, site, timeline } from "@/lib/site";
 import { CtaBand, PageHero } from "@/components/page";
 import { Photo } from "@/components/ui";
-import Storefront from "@/components/Storefront";
 
 export const metadata: Metadata = pageMeta({
   title: "Our Story: A Family Gun House Since 1975",
@@ -28,7 +27,7 @@ export default function OurStory() {
         intro="Five decades at the same address in Sector 17. A family business built on trust, honest advice and doing everything by the book."
         aside={
           <figure className="facade facade-sm">
-            <Storefront />
+            <Photo src="/images/singh-gun-house-storefront-sector-17-chandigarh.webp" alt="Singh Gun House storefront at SCO 38-39, Sector 17-A, Chandigarh" caption="" className="facade-photo" sizes="(max-width: 980px) 100vw, 40vw" priority />
           </figure>
         }
       />

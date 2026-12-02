@@ -10,8 +10,83 @@
   ]
  },
  "singh-gun-house-sector-17-store-cabinets": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "singh-gun-house-storefront-sector-17-chandigarh": {
+  "w": 1600,
+  "h": 1341,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "bolt-action-rifles-gun-rack-chandigarh": {
   "w": 1200,
-  "h": 1200,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "double-barrel-shotguns-gun-rack-chandigarh": {
+  "w": 1200,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "pistol-display-counter-singh-gun-house": {
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "pcp-air-rifle-air-pistol-chandigarh": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "ammunition-cartridges-singh-gun-house": {
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "venom-x-pcp-air-pistol-case-logo": {
+  "w": 1200,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "venom-x-pcp-air-pistol-box": {
+  "w": 1200,
+  "h": 800,
   "widths": [
    480,
    800,
