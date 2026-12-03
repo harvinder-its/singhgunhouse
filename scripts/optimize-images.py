@@ -24,6 +24,8 @@ JOBS = {
     "ammunition-cartridges-singh-gun-house": ("real-ammunition.jpg", None, [480, 800, 1200], None),
     "venom-x-pcp-air-pistol-case-logo": ("real-venom-case.jpg", None, [480, 800, 1200], None),
     "venom-x-pcp-air-pistol-box": ("real-venom-box.jpg", None, [480, 800, 1200], None),
+    "sporting-rifles-bolt-actions-singh-gun-house": ("real-rifles-rack-2.jpg", None, [480, 800, 1200], None),
+    "side-by-side-shotguns-rack-chandigarh": ("real-shotguns-rack-2.jpg", None, [480, 800, 1200], None),
     "pistols-revolvers-collection": ("revolver.jpg", None, [480, 800, 1200], None),
     "bolt-action-sporting-rifle": ("rifle.jpg", None, [480, 800, 1200], None),
     "double-barrel-shotgun-12-bore": ("shotgun.jpg", None, [480, 800, 1200], None),

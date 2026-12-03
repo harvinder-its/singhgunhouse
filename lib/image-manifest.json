@@ -93,6 +93,24 @@
    1200
   ]
  },
+ "sporting-rifles-bolt-actions-singh-gun-house": {
+  "w": 1200,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "side-by-side-shotguns-rack-chandigarh": {
+  "w": 1200,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
  "pistols-revolvers-collection": {
   "w": 1200,
   "h": 904,

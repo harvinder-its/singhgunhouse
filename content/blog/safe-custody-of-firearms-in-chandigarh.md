@@ -4,8 +4,8 @@ seoTitle: "Safe Custody of Firearms in Chandigarh"
 description: "Travelling, moving home or handling an inherited firearm in Chandigarh or Mohali? Here is when depositing a licensed firearm in safe custody makes sense."
 date: 2026-12-01T07:30
 category: Care & Safety
-image: /images/singh-gun-house-sector-17-store-cabinets.webp
-imageAlt: "Locked gun cabinets inside Singh Gun House, Sector 17"
+image: /images/side-by-side-shotguns-rack-chandigarh.webp
+imageAlt: "Side-by-side shotguns kept in a rack at Singh Gun House, Chandigarh"
 takeaways:
 - Safe custody means depositing a licensed firearm with a licensed dealer, with a recorded receipt, until you collect it.
 - 'Common reasons: long travel, moving home, an official deposit order, a lapsed licence or an inherited firearm.'
