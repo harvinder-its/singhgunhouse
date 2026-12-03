@@ -37,6 +37,8 @@ export type Post = {
   readMins: number;
   /** 2-4 one-line answers shown at the top ("In short"), for readers and answer engines. */
   takeaways: string[];
+  /** H2 headings of the article, with anchor ids, for the table of contents. */
+  toc: { id: string; text: string }[];
   /** Question and answer pairs shown at the end and marked up as FAQPage. */
   faq: { q: string; a: string }[];
 };
@@ -44,6 +46,27 @@ export type Post = {
 const DIR = path.join(process.cwd(), "content/blog");
 export const PER_PAGE = 12;
 export const categories = ["Store News", "Shooting Sports", "Guides", "Licence Updates", "Care & Safety"] as const;
+
+const slugify = (t: string) =>
+  t
+    .toLowerCase()
+    .replace(/&[a-z#0-9]+;/g, "")
+    .replace(/<[^>]+>/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+/** Give every H2 an id and collect them for the table of contents. */
+function withToc(html: string) {
+  const toc: { id: string; text: string }[] = [];
+  const out = html.replace(/<h2>(.*?)<\/h2>/g, (_m, inner: string) => {
+    const text = inner.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#39;/g, "'");
+    let id = slugify(text) || `section-${toc.length + 1}`;
+    if (toc.some((t) => t.id === id)) id += `-${toc.length + 1}`;
+    toc.push({ id, text });
+    return `<h2 id="${id}">${inner}</h2>`;
+  });
+  return { html: out, toc };
+}
 
 let cache: Post[] | null = null;
 export function allPosts(): Post[] {
@@ -68,8 +91,8 @@ export function allPosts(): Post[] {
         category: String(data.category ?? "Store News"),
         image: data.image ? String(data.image) : undefined,
         imageAlt: data.imageAlt ? String(data.imageAlt) : undefined,
-        author: String(data.author ?? "Singh Gun House"),
-        html: marked.parse(content, { async: false }) as string,
+        author: String(data.author ?? "team"),
+        ...withToc(marked.parse(content, { async: false }) as string),
         readMins: Math.max(1, Math.ceil(content.split(/\s+/).length / 220)),
         takeaways: Array.isArray(data.takeaways) ? data.takeaways.map(String) : [],
         faq: Array.isArray(data.faq) ? data.faq.map((f: { q: unknown; a: unknown }) => ({ q: String(f.q), a: String(f.a) })) : [],

@@ -984,3 +984,29 @@ img.seal-icon{width:64px;height:75px}
 .post-faq{max-width:720px;margin:56px auto 0}
 .post-faq h2{font-size:34px;margin-bottom:16px}
 .facade-photo{aspect-ratio:4/3}
+/* blog: byline, table of contents, author box */
+.post-byline a{color:inherit;font-weight:600;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
+.post-toc{max-width:720px;margin:0 auto 40px;border:1px solid var(--rule);background:var(--card)}
+.post-toc summary{cursor:pointer;list-style:none;padding:16px 22px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--heading);display:flex;justify-content:space-between}
+.post-toc summary::-webkit-details-marker{display:none}
+.post-toc summary::after{content:"+";font-size:18px;line-height:1;color:var(--brass)}
+.post-toc details[open] summary::after{content:"\2212"}
+.post-toc ol{margin:0;padding:0 22px 18px 44px;counter-reset:none;font-size:15.5px;line-height:1.5}
+.post-toc li{margin:8px 0;color:var(--soft)}
+.post-toc a{color:var(--text);text-decoration:none;border-bottom:1px solid transparent}
+.post-toc a:hover{color:var(--heading);border-bottom-color:var(--brass)}
+.post-body h2,.post-faq h2{scroll-margin-top:110px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.post-author{max-width:720px;margin:56px auto 0;display:flex;gap:20px;padding:26px 28px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.post-author .pa-mark{flex:none;width:56px;height:56px;border-radius:50%;background:var(--navy-bg);display:flex;align-items:center;justify-content:center}
+.post-author .pa-mark img{width:30px;height:auto}
+.post-author .pa-name{margin:6px 0 2px;font-family:var(--display);font-size:24px;letter-spacing:.03em}
+.post-author .pa-name a{color:var(--heading);text-decoration:none}
+.post-author .pa-role{margin:0 0 10px;font-size:13px;color:var(--brass-dark,#7A5C2E);font-weight:600}
+[data-theme="dark"] .post-author .pa-role{color:var(--brass-light)}
+.post-author .pa-bio{margin:0;font-size:15px;line-height:1.65;color:var(--text-2)}
+@media (max-width:640px){.post-author{flex-direction:column;gap:12px;padding:22px 0}}
+.post-toc a{font-family:var(--sans);font-size:15.5px;text-transform:none;letter-spacing:0;font-weight:400}
+.post-toc summary{width:100%;box-sizing:border-box}
+.post-toc summary::after{margin-left:auto}.post-toc summary{display:flex!important}

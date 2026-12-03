@@ -8,6 +8,7 @@ import { PageHero } from "@/components/page";
 import { PostCard } from "@/components/Blog";
 import { Img } from "@/components/ui";
 import { faqJson, graph, STORE_ID } from "@/lib/schema";
+import { authorFor } from "@/lib/authors";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -37,6 +38,12 @@ export default async function PostPage({ params }: Params) {
   const more = allPosts()
     .filter((x) => x.slug !== p.slug)
     .slice(0, 3);
+  const author = authorFor(p.author);
+  const authorJson =
+    author.type === "Person"
+      ? { "@type": "Person", name: author.name, jobTitle: author.role, url: `${site.url}${author.url}`, worksFor: { "@id": STORE_ID } }
+      : { "@type": "Organization", "@id": STORE_ID, name: site.name, url: `${site.url}${author.url}` };
+  const toc = [...p.toc, ...(p.faq.length ? [{ id: "common-questions", text: "Common questions" }] : [])];
   const article = {
     "@type": "BlogPosting",
     "@id": `${site.url}/blog/${p.slug}/#article`,
@@ -48,7 +55,8 @@ export default async function PostPage({ params }: Params) {
     dateModified: p.updated ?? p.date,
     mainEntityOfPage: `${site.url}/blog/${p.slug}/`,
     ...(p.image ? { image: `${site.url}${imageFile(p.image)}` } : {}),
-    author: { "@type": "Organization", name: p.author, url: site.url },
+    author: authorJson,
+    wordCount: p.html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length,
     publisher: { "@id": STORE_ID },
     isPartOf: { "@id": `${site.url}/blog/#blog` },
     ...(p.takeaways.length ? { abstract: p.takeaways.join(" ") } : {}),
@@ -59,8 +67,12 @@ export default async function PostPage({ params }: Params) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageHero crumbs={[{ label: "News & Guides", href: "/blog/" }, { label: p.title }]} label={p.category} title={p.title} intro={p.description}>
-        <p className="updated">
-          <time dateTime={p.date}>{fmtDate(p.date)}</time> &nbsp;·&nbsp; {p.readMins} min read
+        <p className="updated post-byline">
+          By{" "}
+          <Link href={author.url} rel="author">
+            {author.name}
+          </Link>
+          &nbsp;·&nbsp; <time dateTime={p.date}>{fmtDate(p.date)}</time> &nbsp;·&nbsp; {p.readMins} min read
           {p.updated && p.updated !== p.date && <> &nbsp;·&nbsp; Updated {fmtDate(p.updated)}</>}
         </p>
       </PageHero>
@@ -82,10 +94,24 @@ export default async function PostPage({ params }: Params) {
               </ul>
             </aside>
           )}
+          {toc.length >= 3 && (
+            <nav className="post-toc" aria-label="Table of contents">
+              <details open>
+                <summary>On this page</summary>
+                <ol>
+                  {toc.map((t) => (
+                    <li key={t.id}>
+                      <a href={`#${t.id}`}>{t.text}</a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            </nav>
+          )}
           <article className="prose post-body" dangerouslySetInnerHTML={{ __html: p.html }} />
           {p.faq.length > 0 && (
             <div className="post-faq faq">
-              <h2>Common questions</h2>
+              <h2 id="common-questions">Common questions</h2>
               {p.faq.map((f, i) => (
                 <details key={f.q} open={i === 0}>
                   <summary>{f.q}</summary>
@@ -94,6 +120,21 @@ export default async function PostPage({ params }: Params) {
               ))}
             </div>
           )}
+          <aside className="post-author" aria-label="About the author">
+            <span className="pa-mark" aria-hidden="true">
+              <img src="/assets/logo-icon-dark.svg" alt="" width={44} height={52} />
+            </span>
+            <div>
+              <span className="label">About the author</span>
+              <p className="pa-name">
+                <Link href={author.url} rel="author">
+                  {author.name}
+                </Link>
+              </p>
+              <p className="pa-role">{author.role}</p>
+              <p className="pa-bio">{author.bio}</p>
+            </div>
+          </aside>
           <p className="post-note">
             General information only, not legal advice. Arms licences are issued solely by the licensing authority. For anything specific to
             your licence, please <Link href="/visit/">visit the store</Link> or call <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a>.
