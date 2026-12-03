@@ -34,7 +34,7 @@ export default function OurStory() {
 
       <section>
         <div className="wrap split">
-          <Photo caption="Archive photograph, the first shop" className="tall" />
+          <Photo src="/images/bolt-action-rifles-gun-rack-chandigarh.webp" alt="Sporting rifles in the rack at Singh Gun House, Sector 17, Chandigarh" caption="" className="tall" sizes="(max-width: 980px) 100vw, 45vw" />
           <div className="prose">
             <span className="label">How It Began</span>
             <h2>A small counter in a new city.</h2>
@@ -79,10 +79,10 @@ export default function OurStory() {
           </div>
           <div className="portraits">
             <figure>
-              <Photo caption="Portrait" />
+              <Photo src="/images/singh-gun-house-sector-17-store-cabinets.webp" alt="Gun cabinets inside Singh Gun House, Sector 17, Chandigarh" caption="" sizes="(max-width: 980px) 100vw, 30vw" />
               <figcaption>
-                <b>{site.owner}</b>
-                <span>Singh Gun House</span>
+                <b>The gunroom today</b>
+                <span>SCO 38-39, Sector 17-A</span>
               </figcaption>
             </figure>
           </div>
