@@ -25,7 +25,7 @@ export default function ServicesPage() {
           </>
         }
         intro="From routine cleaning to heirloom valuation, handled by people who have looked after Chandigarh's firearms for fifty years."
-        aside={<Photo caption="Workshop photograph" className="ph-photo" />}
+        aside={<Photo src="/images/sporting-rifles-bolt-actions-singh-gun-house.webp" alt="Sporting rifles in the rack at Singh Gun House, Sector 17, Chandigarh" caption="" className="ph-photo" sizes="(max-width: 980px) 100vw, 40vw" />}
       />
 
       <section className="pt-0">

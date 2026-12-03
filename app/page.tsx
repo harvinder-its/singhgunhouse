@@ -23,7 +23,7 @@ export default function Home() {
       <Services />
       <Heritage />
       <Collections />
-      <Brands />
+      {/* <Brands /> hidden until the client sends real brand logos */}
       <LicenceHelp />
       <BuyingSteps />
       <FamilyLetter />

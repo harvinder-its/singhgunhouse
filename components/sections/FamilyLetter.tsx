@@ -5,7 +5,7 @@ export default function FamilyLetter() {
   return (
     <section className="letter">
       <div className="wrap letter-grid">
-        <Photo caption={`Portrait, ${site.owner}`} />
+        <Photo src="/images/double-barrel-shotguns-gun-rack-chandigarh.webp" alt="Double barrel shotguns in the rack at Singh Gun House, Chandigarh" caption="" sizes="(max-width: 980px) 100vw, 40vw" />
         <div className="letter-text">
           <span className="label">A Letter from the Family</span>
           <p className="salute">Dear friends,</p>
