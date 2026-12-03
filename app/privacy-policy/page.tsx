@@ -23,6 +23,18 @@ export default function Privacy() {
         This website shows a Google Map and links to WhatsApp. These services may set their own cookies or collect usage data
         under their own privacy policies.
       </p>
+      <h2>Analytics</h2>
+      <p>
+        We use Google Tag Manager and Google Analytics to understand how visitors use this website, for example which pages are
+        read and how often the call or directions buttons are used. These tools use cookies and collect anonymous usage data such
+        as pages visited, device type and approximate location. We do not use this data to identify you. You can block these
+        cookies in your browser settings or with Google&apos;s opt-out add-on.
+      </p>
+      <h2>Enquiry form</h2>
+      <p>
+        When you send an enquiry, the details you enter are delivered to our email through Web3Forms, a form delivery service,
+        and used only to reply to you.
+      </p>
       <h2>Your choices</h2>
       <p>
         To ask what we hold about you, or to have your messages deleted, call us on {site.phone.display} or visit the store.

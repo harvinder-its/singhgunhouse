@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { enquiryTopics, site } from "@/lib/site";
+import { track } from "./Analytics";
 
 /**
  * Enquiries are emailed to the store through Web3Forms (static site, no server of our own).
@@ -42,6 +43,7 @@ export default function EnquiryForm({
     ];
 
     if (!KEY) {
+      track("enquiry_submit", { topic, page_path: location.pathname, method: "mailto" });
       window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(`Website enquiry: ${topic}`)}&body=${encodeURIComponent(lines.join("\n"))}`;
       setState("sent");
       return;
@@ -67,6 +69,7 @@ export default function EnquiryForm({
       });
       const json = await res.json().catch(() => ({}));
       if (res.ok && json.success !== false) {
+        track("enquiry_submit", { topic, page_path: location.pathname });
         setState("sent");
         form.reset();
       } else setState("error");
