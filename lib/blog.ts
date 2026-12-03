@@ -91,7 +91,7 @@ export function allPosts(): Post[] {
         category: String(data.category ?? "Store News"),
         image: data.image ? String(data.image) : undefined,
         imageAlt: data.imageAlt ? String(data.imageAlt) : undefined,
-        author: String(data.author ?? "team"),
+        author: data.author ? String(data.author) : "basudev",
         ...withToc(marked.parse(content, { async: false }) as string),
         readMins: Math.max(1, Math.ceil(content.split(/\s+/).length / 220)),
         takeaways: Array.isArray(data.takeaways) ? data.takeaways.map(String) : [],

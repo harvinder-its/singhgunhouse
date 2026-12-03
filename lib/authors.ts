@@ -12,6 +12,14 @@ export type Author = {
 };
 
 export const authors: Record<string, Author> = {
+  basudev: {
+    key: "basudev",
+    name: "Basudev Singh",
+    type: "Person",
+    role: "Singh Gun House, Sector 17, Chandigarh",
+    bio: "Basudev Singh writes the Singh Gun House journal: shooting sports news from Punjab and the Tricity, licence updates and practical care guides for licence holders. Singh Gun House has been a family-run licensed arms dealer at SCO 38-39, Sector 17-A, Chandigarh since 1975. News posts link to their original sources; guides are general information, not legal advice.",
+    url: "/our-story/",
+  },
   team: {
     key: "team",
     name: "Singh Gun House Team",
@@ -22,4 +30,5 @@ export const authors: Record<string, Author> = {
   },
 };
 
-export const authorFor = (key?: string) => authors[key ?? "team"] ?? authors.team;
+export const DEFAULT_AUTHOR = "basudev";
+export const authorFor = (key?: string) => authors[key ?? DEFAULT_AUTHOR] ?? authors[DEFAULT_AUTHOR];

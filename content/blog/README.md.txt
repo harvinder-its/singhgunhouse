@@ -11,6 +11,7 @@ category: Store News        # Store News | Guides | Licence Updates | Care & Saf
 image: /images/your-image-name.webp   # optional; add the original to src-images and run scripts/optimize-images.py
 imageAlt: "Describe the image"
 draft: false                # true keeps it unpublished
+author: basudev             # key from lib/authors.ts (default: basudev)
 ---
 
 3. Commit and push to main. Vercel rebuilds; the post appears on /blog/, in the footer, sitemap and RSS.
