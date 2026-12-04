@@ -9,7 +9,7 @@ import { Arrow, SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
   title: "Arms Licence Help in Chandigarh & the Tricity",
-  description: "Plain-language arms licence guides for Chandigarh, Mohali and Panchkula: new licence, renewal, transfer, bore endorsement and a documents checklist.",
+  description: "Arms licence guides for Chandigarh, Mohali and Panchkula: new licence, renewal, status check, Punjab and Haryana process, air gun rules and documents.",
   path: "/licence-help/",
 });
 

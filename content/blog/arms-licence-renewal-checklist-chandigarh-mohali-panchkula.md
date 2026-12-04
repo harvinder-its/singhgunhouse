@@ -51,4 +51,4 @@ Procedures and counters change from time to time, so check the official district
 
 ## How we can help
 
-We can look at your paperwork with you, explain the steps and keep your firearm in [safe custody](/services/) while things are sorted out. Licences are issued and renewed only by the licensing authority. For the full process, see our [renewal guide](/licence-help/renewal/).
+We can look at your paperwork with you, explain the steps and keep your firearm in [safe custody](/services/) while things are sorted out. Licences are issued and renewed only by the licensing authority. For the full process, see our [renewal guide](/licence-help/renewal/). Already applied? Here is [how to check your licence status](/licence-help/check-licence-status/), plus guides for the [Punjab](/licence-help/punjab-arms-licence/) and [Haryana and Panchkula](/licence-help/haryana-panchkula-arms-licence/) processes.

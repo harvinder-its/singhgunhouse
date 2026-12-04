@@ -14,7 +14,7 @@ faq:
 - q: How do I start sport shooting in Chandigarh or Mohali?
   a: Choose a discipline (usually 10m air rifle or air pistol), join a club or academy affiliated with the district or state rifle association, and train with a qualified coach on club equipment before buying your own.
 - q: Do I need an arms licence for an air rifle or air pistol?
-  a: It depends on the model and its specifications under the Arms Rules. Some air guns can be bought without a licence and some cannot. Singh Gun House confirms the requirement for each model before any sale.
+  a: Not for air guns up to 20 joules of muzzle energy and .177 (4.5 mm) bore, which covers standard 10m match equipment. Above either limit an arms licence is needed. Singh Gun House confirms the requirement for each model before any sale.
 - q: Where can I compete in the Tricity?
   a: The Shooting Range at Phase 6, Mohali hosts district, state and national championships. Your club registers you through the state association.
 ---
@@ -41,7 +41,7 @@ Most academies let beginners use club equipment for the first few months. Use th
 
 ## 4. Choose equipment with advice
 
-When you are ready to buy, the right choice depends on your discipline, your level and the rules that apply to the model. Some air guns can be bought without an arms licence and some cannot, depending on their specifications. We confirm the requirement for each model before any sale.
+When you are ready to buy, the right choice depends on your discipline, your level and the rules that apply to the model. Some air guns can be bought without an arms licence and some cannot, depending on their specifications. We confirm the requirement for each model before any sale; our [air gun licence guide](/licence-help/air-gun-licence-rules/) explains the 20 joule and .177 bore limits.
 
 ## 5. Register to compete
 

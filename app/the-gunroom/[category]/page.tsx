@@ -83,7 +83,15 @@ export default async function CategoryPage({ params }: Params) {
               <li key={g}>{g}</li>
             ))}
             <li>
-              Unsure about your licence? <TextLink href="/licence-help/">Read our licence guides</TextLink>
+              {c.slug === "air-guns" ? (
+                <>
+                  Not sure if a model needs a licence? <TextLink href="/licence-help/air-gun-licence-rules/">Read our air gun licence guide</TextLink>
+                </>
+              ) : (
+                <>
+                  Unsure about your licence? <TextLink href="/licence-help/">Read our licence guides</TextLink>
+                </>
+              )}
             </li>
           </ol>
         </div>

@@ -46,13 +46,13 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, "max-image-preview": "large" },
   twitter: { card: "summary_large_image", images: ["/og-image.jpg"] },
   title: {
-    default: "Licensed Arms Dealer in Chandigarh Since 1975 | Singh Gun House",
+    default: "Singh Gun House Chandigarh | Licensed Arms Dealer Since 1975",
     template: "%s | Singh Gun House",
   },
   description:
     "Licensed gun shop in Sector 17, Chandigarh since 1975, serving Mohali and Panchkula. Firearms, air guns, servicing and licence guidance. In-store sales only.",
   openGraph: {
-    title: "Licensed Arms Dealer in Chandigarh Since 1975 | Singh Gun House",
+    title: "Singh Gun House Chandigarh | Licensed Arms Dealer Since 1975",
     description: "Licensed gun shop in Sector 17, Chandigarh since 1975, serving Mohali and Panchkula. Firearms, air guns, servicing and licence guidance. In-store sales only.",
     locale: "en_IN",
     type: "website",

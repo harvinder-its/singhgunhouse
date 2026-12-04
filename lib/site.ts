@@ -103,7 +103,7 @@ export const categories: Category[] = [
     intro: "Air rifles and air pistols for target practice and sport shooting. We confirm the licence requirement for every model.",
     licence: "Licence requirement confirmed per model",
     guide: [
-      "Whether a licence is needed depends on the model and its specifications under the Arms Rules.",
+      "Air guns up to 20 joules and .177 bore need no arms licence; above either limit, a licence is required.",
       "Break barrel air rifles are simple and reliable for beginners.",
       "Pellets, targets and safe storage advice are available in store.",
     ],
@@ -238,13 +238,20 @@ export type Guide = {
   title: string;
   text: string;
   who: string;
+  /** Optional richer content for search: page title, meta description, lead paragraph, sections, FAQs, official links. */
+  seoTitle?: string;
+  description?: string;
+  lead?: string;
+  sections?: { h: string; p: string[] }[];
+  faqs?: { q: string; a: string }[];
+  links?: { label: string; href: string; note: string }[];
   steps: string[];
   documents: string[];
   help: string;
 };
 
 // Plain-language guidance. Licensing authority requirements can change: review before publishing.
-export const guidesUpdated = "30 November 2026";
+export const guidesUpdated = "4 December 2026";
 export const licensingOffice =
   "In Chandigarh, applications are handled by the Arms Licensing branch at the office of the Deputy Commissioner, Sector 17.";
 
@@ -256,7 +263,8 @@ export const guides: Guide[] = [
     who: "Adults applying for their first arms licence, for self protection, sport or crop protection.",
     steps: [
       "Decide the type of firearm you need and the reason for it. The reason must be genuine and is assessed by the authority.",
-      "Fill in the application form for a new arms licence, as prescribed under the Arms Rules, 2016.",
+      "Check you are eligible. A licence cannot be granted to anyone under 21 years of age.",
+      "Fill in Form A-1, the application for a new arms licence under the Arms Rules, 2016. Many authorities now take it online on the NDAL-ALIS portal.",
       "Submit it with your documents to the licensing authority. " + "In Chandigarh, this is the Arms Licensing branch at the Deputy Commissioner's office.",
       "Police verification of your antecedents and address is carried out by the authority.",
       "The authority decides the application. If granted, your licence carries a Unique Identification Number (UIN).",
@@ -295,6 +303,173 @@ export const guides: Guide[] = [
     help: "Bring your licence to the store and we will help you check the dates and the documents you will need.",
   },
   {
+    slug: "check-licence-status",
+    title: "Checking your licence application status",
+    seoTitle: "How to Check Arms Licence Status Online",
+    description: "Check your arms licence application status online on NDAL-ALIS, Punjab eSewa or Saral Haryana. A plain guide for Chandigarh, Mohali and Panchkula.",
+    text: "Track a new, renewal or endorsement application online.",
+    who: "Anyone in Chandigarh, Mohali or Panchkula who has applied for a new arms licence, a renewal or another licence service and wants to know where it stands.",
+    lead: "You can check the status of an arms licence application online. Most applications are now filed on the national NDAL-ALIS portal of the Ministry of Home Affairs, where the status can be tracked with your application number. In Haryana, including Panchkula, arms licence services run on the Saral Haryana portal, which has its own tracking page. Keep your application or registration number ready before you start.",
+    steps: [
+      "Find your application or registration number. It is on the acknowledgement you received when you applied.",
+      "Open the portal you applied on: NDAL-ALIS for most applications, or Saral Haryana if you applied in Haryana.",
+      "Sign in with the account you used to apply, or use the portal's status or tracking option.",
+      "Read the current stage. Typical stages are submitted, under police verification, under process with the licensing authority, and decided.",
+      "If the application has not moved for a long time, contact the licensing authority's arms branch with your application number.",
+      "Once the licence is granted, check that the Unique Identification Number (UIN) and your details are correct.",
+    ],
+    sections: [
+      {
+        h: "Which portal shows my status?",
+        p: [
+          "NDAL-ALIS (National Database of Arms Licences, Arms Licence Issuance System) is the Ministry of Home Affairs portal for individual arms licence services: new licences, renewals, endorsement of firearms and other changes. Applications made on it can be tracked on it.",
+          "In Punjab, arms licence services are also offered through the state's eSewa system and Sewa Kendras. In Haryana, the arms licence services were moved to the Saral Haryana portal, and Saral has its own tracking feature. In Chandigarh, applications are handled by the Arms Licensing branch at the Deputy Commissioner's office in Sector 17.",
+        ],
+      },
+      {
+        h: "Why does verification take time?",
+        p: [
+          "Every application goes through police verification of your antecedents and address before the licensing authority decides it. The authority may also call you for a personal appearance. The time this takes varies by district and by the number of applications pending.",
+        ],
+      },
+      {
+        h: "Is there a way to check an existing licence?",
+        p: [
+          "Every licence issued or renewed after the national database was introduced carries a Unique Identification Number (UIN). If your old licence has no UIN, ask the licensing authority how to get it entered on NDAL, as it is needed for most services now.",
+        ],
+      },
+    ],
+    documents: [
+      "Application or registration number",
+      "Login details for the portal you applied on",
+      "Copy of the acknowledgement slip",
+      "Your licence number or UIN, for services on an existing licence",
+    ],
+    faqs: [
+      { q: "Can I check my arms licence status online?", a: "Yes. Applications made on the NDAL-ALIS portal can be tracked there with your application number. Applications made on Saral Haryana can be tracked on Saral's tracking page." },
+      { q: "What is a UIN on an arms licence?", a: "The Unique Identification Number is the number given to a licence on the National Database of Arms Licences. It is used for renewals, endorsements and other licence services." },
+      { q: "Can Singh Gun House check my status for me?", a: "No. Only you and the licensing authority can see your application. We can explain what a stage means and what usually comes next." },
+    ],
+    links: [
+      { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "Apply, renew and track individual arms licence services." },
+      { label: "Saral Haryana", href: "https://saralharyana.gov.in/", note: "Arms licence services for Haryana, including Panchkula." },
+    ],
+    help: "Bring your acknowledgement slip to the store and we will explain where your application is and what usually comes next. We cannot see or influence your application.",
+  },
+  {
+    slug: "punjab-arms-licence",
+    title: "Arms licence in Punjab",
+    seoTitle: "Arms Licence in Punjab: Process, Documents, Age",
+    description: "How to apply for an arms licence in Punjab, including Mohali: who decides it, the minimum age, documents, fees and the online services.",
+    text: "Process, age, documents and fees for Mohali and the rest of Punjab.",
+    who: "Residents of Punjab, including Mohali (SAS Nagar), Kharar, Zirakpur and Kurali, applying for a new arms licence or a service on an existing one.",
+    lead: "An arms licence in Punjab is granted under the Arms Act, 1959 and the Arms Rules, 2016, the same central law that applies across India. The application goes to the licensing authority for your district, usually the District Magistrate (Deputy Commissioner), or the Commissioner of Police in a commissionerate city. Punjab offers arms licence services online and through Sewa Kendras, and every licence is entered on the national database with a UIN.",
+    steps: [
+      "Decide the type of firearm and your reason for it. Form II, III and IV are the licence forms for individuals; the authority assesses the reason you give.",
+      "Apply to the licensing authority for your district, online or through a Sewa Kendra. Mohali residents apply in SAS Nagar district.",
+      "Upload or submit your documents and pay the fee shown at the time of applying.",
+      "Police verification of your antecedents and address is carried out.",
+      "The licensing authority decides the application. If granted, the licence is issued with a UIN on the national database.",
+      "Buy your firearm from a licensed dealer within the bore and type your licence allows, and have it entered on the licence.",
+    ],
+    sections: [
+      {
+        h: "Minimum age",
+        p: [
+          "Under Section 9 of the Arms Act, a licence cannot be granted to a person who has not completed 21 years of age. Younger shooters can train and compete under the supervision of a licence holder or a recognised club, as the Act allows.",
+        ],
+      },
+      {
+        h: "Fees",
+        p: [
+          "Licence fees are set by Schedule IV of the Arms Rules, 2016 and differ by licence form and service. The exact fee is shown on the portal or at the Sewa Kendra when you apply, so check it there rather than relying on a figure from an old website.",
+        ],
+      },
+      {
+        h: "Services on an existing licence",
+        p: [
+          "Punjab has brought many arms licence services online, including renewal, addition or deletion of a weapon, change of address, permission to sell or transfer, and cancellation. If your address has changed, apply for the change of address first, as other services depend on it.",
+        ],
+      },
+    ],
+    documents: [
+      "Completed application form (Form A-1 for a new licence)",
+      "Proof of identity",
+      "Proof of address in the district",
+      "Proof of age",
+      "Recent passport size photographs",
+      "Documents supporting your reason for the licence",
+      "Any other document the licensing authority asks for",
+    ],
+    faqs: [
+      { q: "What is the minimum age for an arms licence in Punjab?", a: "21 years. The Arms Act does not allow a licence to be granted to anyone under 21." },
+      { q: "Where do Mohali residents apply?", a: "To the licensing authority of SAS Nagar (Mohali) district, online or through a Sewa Kendra." },
+      { q: "What is the fee for a gun licence in Punjab?", a: "Fees are set by Schedule IV of the Arms Rules, 2016 and depend on the licence form and service. The current amount is shown when you apply." },
+      { q: "How long is the licence valid?", a: "Five years from the date it is granted or renewed, under the Arms Act as amended in 2019." },
+    ],
+    links: [
+      { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "National portal for individual arms licence services." },
+      { label: "Punjab Government services", href: "https://punjab.gov.in/", note: "State services and application forms, including arms licence services." },
+    ],
+    help: "Mohali and Punjab licence holders are welcome at our Sector 17 store. We check what your licence allows before any purchase and explain the paperwork for each service.",
+  },
+  {
+    slug: "haryana-panchkula-arms-licence",
+    title: "Arms licence in Haryana and Panchkula",
+    seoTitle: "Arms Licence in Haryana & Panchkula: Saral Portal Guide",
+    description: "Applying for an arms licence in Panchkula or elsewhere in Haryana: the Saral portal, Parivar Pehchan Patra, training, documents and tracking.",
+    text: "The Saral portal, training and documents for Panchkula residents.",
+    who: "Residents of Panchkula and the rest of Haryana applying for a new arms licence, a renewal or another licence service.",
+    lead: "In Haryana, arms licence services are applied for online on the Saral Haryana portal. The services are linked with the Parivar Pehchan Patra (family ID), and the state requires applicants for a new licence to complete arms training. Panchkula has a police commissionerate, so the licensing authority there is the Commissioner of Police. Applications can be tracked on Saral.",
+    steps: [
+      "Register on the Saral Haryana portal and keep your Parivar Pehchan Patra (PPP) details ready.",
+      "Choose the arms licence service you need: a new licence, renewal, addition of a weapon or another service.",
+      "Complete the arms training the state requires for a new licence, through the training option offered for it.",
+      "Fill in the form, upload documents and pay the fee online.",
+      "Police verification is carried out and the licensing authority decides the application.",
+      "Track the application on Saral. Once the licence is granted, buy only within the bore and type it allows.",
+    ],
+    sections: [
+      {
+        h: "Who decides the application?",
+        p: [
+          "In Haryana districts with a police commissionerate, such as Panchkula, the Commissioner of Police is the licensing authority. In other districts it is the District Magistrate. The central Arms Act and Arms Rules apply in every case.",
+        ],
+      },
+      {
+        h: "Training",
+        p: [
+          "Haryana requires applicants for a new arms licence to complete training in the safe handling of firearms. The training can be booked online, and the certificate forms part of the application.",
+        ],
+      },
+      {
+        h: "Buying in Chandigarh with a Haryana licence",
+        p: [
+          "A licence holder from Panchkula can buy from a licensed dealer in Chandigarh, provided the licence is valid for the area and covers the firearm and bore. We check this on the licence before any sale.",
+        ],
+      },
+    ],
+    documents: [
+      "Parivar Pehchan Patra (family ID) details",
+      "Proof of identity and address",
+      "Proof of age",
+      "Recent photographs",
+      "Arms training certificate, for a new licence",
+      "Any other document the licensing authority asks for",
+    ],
+    faqs: [
+      { q: "How do I apply for an arms licence in Panchkula?", a: "Online on the Saral Haryana portal. Panchkula's licensing authority is the Commissioner of Police." },
+      { q: "Is training compulsory for a Haryana arms licence?", a: "Yes. Haryana requires applicants for a new licence to complete arms training, which is booked online." },
+      { q: "How do I check my Haryana arms licence status?", a: "Use the tracking feature on the Saral Haryana portal with your application details." },
+      { q: "What is the fee for a gun licence in Haryana?", a: "Fees follow Schedule IV of the Arms Rules, 2016, and the amount is shown on Saral when you pay. Training has a separate fee." },
+    ],
+    links: [
+      { label: "Saral Haryana", href: "https://saralharyana.gov.in/", note: "Apply for and track Haryana arms licence services." },
+      { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "National database where every licence gets its UIN." },
+    ],
+    help: "Panchkula licence holders visit us regularly; Sector 17 is a short drive away. Bring your licence and we will confirm what it covers before you choose.",
+  },
+  {
     slug: "transfer",
     title: "Transferring a licence",
     text: "Inheritance and transfer between family members.",
@@ -328,6 +503,54 @@ export const guides: Guide[] = [
     help: "We confirm what your licence currently allows and explain the next step before you buy.",
   },
   {
+    slug: "air-gun-licence-rules",
+    title: "Air gun licence rules in India",
+    seoTitle: "Is an Air Gun Legal in India? Licence Rules Explained",
+    description: "Do you need a licence for an air gun in India? The Arms Rules 2016 limit of 20 joules and .177 bore, who may sell air guns, and what to bring.",
+    text: "When an air rifle or air pistol needs a licence, and when it does not.",
+    who: "Anyone in Chandigarh, Mohali or Panchkula buying an air rifle or air pistol for target practice or sport shooting.",
+    lead: "Air guns are legal in India, but they are regulated by the Arms Rules, 2016. Two numbers decide everything: the muzzle energy and the bore. An air gun with muzzle energy up to 20 joules (15 ft. lbs.) and a bore up to .177 inch (4.5 mm) can be bought from an authorised dealer without an arms licence. Above either limit, it is sold only to a valid arms licence holder.",
+    steps: [
+      "Check the air gun's bore and its rated muzzle energy, from the maker's specification.",
+      "If it is .177 (4.5 mm) or smaller and up to 20 joules, no arms licence is needed. Bring identity and address proof.",
+      "If it is above 20 joules or larger than .177 bore, a valid arms licence covering it is needed.",
+      "Buy only from an authorised arms dealer or a licensed air weapon dealer, who must issue an invoice.",
+      "Keep the invoice with the air gun, and store and carry it responsibly.",
+    ],
+    sections: [
+      {
+        h: "What the Arms Rules say",
+        p: [
+          "Rule 84 of the Arms Rules, 2016 says air weapons of any power may be sold only through an authorised arms and ammunition dealer or a licensed air weapon dealer. Air weapons up to 20 joules and .177 bore are sold against identity and residence proof, with an invoice. More powerful or larger-bore air weapons are sold only to a valid arms licence holder.",
+        ],
+      },
+      {
+        h: "PCP air rifles and pistols",
+        p: [
+          "Pre-charged pneumatic (PCP) air guns can be more powerful than spring or CO2 models. Many sport models in .177 are within the 20 joule limit, but some are not, so check the energy rating of the exact model. We confirm this for every model before you buy.",
+        ],
+      },
+      {
+        h: "Accessories and care",
+        p: [
+          "Pellets, targets, CO2 cylinders, PCP pumps and cleaning kits do not need a licence. An air gun still needs regular care: clean the barrel, check the seals and store it unloaded, away from children.",
+        ],
+      },
+    ],
+    documents: [
+      "Identity proof",
+      "Residence proof",
+      "Valid arms licence, for air guns above 20 joules or .177 bore",
+    ],
+    faqs: [
+      { q: "Is an air gun legal in India?", a: "Yes. Air guns up to 20 joules and .177 bore can be bought from an authorised dealer without a licence. More powerful or larger-bore air guns need an arms licence." },
+      { q: "Do I need a licence for a .22 air rifle?", a: "Yes. A bore larger than .177 (4.5 mm) brings the air rifle under licence, whatever its energy." },
+      { q: "Can I buy an air gun online?", a: "Air guns may be sold only through an authorised arms dealer or a licensed air weapon dealer, who must take identity and residence proof and issue an invoice. We sell in store only." },
+      { q: "Can you help with air gun care?", a: "Yes. We advise on cleaning, seals and storage, and on what servicing a model needs. Call before you bring it in." },
+    ],
+    help: "We stock air rifles and air pistols for target practice and sport, and confirm the licence position of every model before you buy. Pellets and targets are available in store.",
+  },
+  {
     slug: "documents-checklist",
     title: "Documents checklist",
     text: "A quick list to keep ready before you visit.",
@@ -350,6 +573,8 @@ export const licenceFaqs = [
   { q: "How long is an arms licence valid?", a: "Under the Arms Act as amended in 2019, a licence is valid for five years from the date it is granted or renewed." },
   { q: "How many firearms can one person hold?", a: "An individual may hold a maximum of two firearms, including those received by inheritance." },
   { q: "When should I apply for renewal?", a: "At least 60 days before the licence expires, as required by Rule 24 of the Arms Rules, 2016." },
+  { q: "What is the minimum age for an arms licence?", a: "21 years. Under Section 9 of the Arms Act, a licence cannot be granted to anyone who has not completed 21 years of age." },
+  { q: "How can I check my licence application status?", a: "On the portal you applied on: NDAL-ALIS for most applications, or Saral Haryana for Haryana and Panchkula. See our status guide." },
   { q: "Do you issue licences?", a: "No. Licences are issued only by the licensing authority. We explain the process and help you prepare." },
 ];
 

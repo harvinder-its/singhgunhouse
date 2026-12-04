@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
 import { categories, guides, guidesUpdated, products, site } from "@/lib/site";
 import { allPosts, pageCount } from "@/lib/blog";
+import { personAuthors } from "@/lib/authors";
 import { imageFile } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 /** Date of the last content change to the core pages. Update when page copy changes. */
-const SITE_UPDATED = new Date("2026-12-01T12:00:00Z");
+const SITE_UPDATED = new Date("2026-12-04T12:00:00Z");
 const GUIDES_UPDATED = new Date(`${guidesUpdated} 12:00 UTC`);
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -32,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...guides.map((g) => page(`/licence-help/${g.slug}/`, 0.7, "monthly", { lastModified: GUIDES_UPDATED })),
     page("/blog/", 0.8, "daily", { lastModified: newest }),
     ...Array.from({ length: pageCount() - 1 }, (_, i) => page(`/blog/page/${i + 2}/`, 0.3, "weekly", { lastModified: newest })),
+    ...personAuthors().map((a) => page(a.url, 0.4, "weekly", { lastModified: newest })),
     ...posts.map((p) => page(`/blog/${p.slug}/`, 0.6, "monthly", { lastModified: new Date(`${p.updated ?? p.date}T12:00:00Z`), images: abs(p.image) })),
     page("/compliance/", 0.3, "yearly"),
     page("/privacy-policy/", 0.2, "yearly"),

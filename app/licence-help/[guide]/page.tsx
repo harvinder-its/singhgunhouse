@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { JsonLd, graph, webPage } from "@/lib/schema";
+import { JsonLd, faqJson, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import { guideBySlug, guides, guidesUpdated, site } from "@/lib/site";
 import { PageHero } from "@/components/page";
@@ -16,7 +17,12 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const g = guideBySlug((await params).guide);
-  return g ? pageMeta({ title: `${g.title}: Arms Licence Guide`, description: `${g.text} ${g.who} Guidance from Singh Gun House, Chandigarh.`, path: `/licence-help/${g.slug}/` }) : {};
+  if (!g) return {};
+  return pageMeta({
+    title: g.seoTitle ?? `${g.title}: Arms Licence Guide`,
+    description: g.description ?? `${g.text} ${g.who} Guidance from Singh Gun House, Chandigarh.`,
+    path: `/licence-help/${g.slug}/`,
+  });
 }
 
 export default async function GuidePage({ params }: Params) {
@@ -27,7 +33,8 @@ export default async function GuidePage({ params }: Params) {
   return (
     <>
       <JsonLd data={graph(
-        webPage({ path: `/licence-help/${g.slug}/`, name: g.title, description: g.text }),
+        webPage({ path: `/licence-help/${g.slug}/`, name: g.seoTitle ?? g.title, description: g.description ?? g.text }),
+        ...(g.faqs?.length ? [faqJson(g.faqs)] : []),
         {
           "@type": "HowTo",
           name: g.title,
@@ -50,6 +57,7 @@ export default async function GuidePage({ params }: Params) {
       <section className="pt-0">
         <div className="wrap guide-grid">
           <article className="prose guide-body">
+            {g.lead && <p className="guide-lead">{g.lead}</p>}
             <h2>Who this is for</h2>
             <p>{g.who}</p>
 
@@ -68,6 +76,49 @@ export default async function GuidePage({ params }: Params) {
             </ul>
             <p className="note-sm">
               Requirements can change and the licensing authority may ask for more. Please confirm with them before you apply.
+            </p>
+
+            {g.sections?.map((sec) => (
+              <Fragment key={sec.h}>
+                <h2>{sec.h}</h2>
+                {sec.p.map((t) => (
+                  <p key={t}>{t}</p>
+                ))}
+              </Fragment>
+            ))}
+
+            {g.links?.length ? (
+              <>
+                <h2>Official portals</h2>
+                <ul className="official-links">
+                  {g.links.map((l) => (
+                    <li key={l.href}>
+                      <a href={l.href} target="_blank" rel="noopener noreferrer">
+                        {l.label}
+                      </a>
+                      <span>{l.note}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="note-sm">These are government websites. We are not connected to them and cannot act on any application.</p>
+              </>
+            ) : null}
+
+            {g.faqs?.length ? (
+              <div className="faq guide-faq">
+                <h2>Common questions</h2>
+                {g.faqs.map((f, i) => (
+                  <details key={f.q} open={i === 0}>
+                    <summary>{f.q}</summary>
+                    <p>{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            ) : null}
+
+            <p>
+              Related: <Link href="/licence-help/">all licence guides</Link>, <Link href="/the-gunroom/">the Gunroom</Link> and{" "}
+              <Link href="/visit/">visiting our Sector 17 store</Link>.
             </p>
           </article>
 

@@ -1010,3 +1010,19 @@ html{scroll-behavior:smooth}
 .post-toc a{font-family:var(--sans);font-size:15.5px;text-transform:none;letter-spacing:0;font-weight:400}
 .post-toc summary{width:100%;box-sizing:border-box}
 .post-toc summary::after{margin-left:auto}.post-toc summary{display:flex!important}
+
+/* Licence guide: lead, official links, FAQ */
+.guide-lead{font-size:19px;line-height:1.65;color:var(--text);margin-bottom:28px}
+.official-links{list-style:none;padding:0;margin:0 0 12px}
+.official-links li{display:flex;flex-direction:column;gap:2px;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.1)}
+.official-links a{font-weight:600}
+.official-links span{font-size:15px;color:var(--text-2)}
+.guide-faq{border-top:0;margin-top:56px}
+.guide-faq h2{margin-bottom:12px!important}
+.guide-faq h2+details{border-top:1px solid var(--rule-strong)}
+.guide-body .official-links+.note-sm,.guide-body .faq+p{margin-top:16px}
+.hero3 h1.has-kicker{margin-top:0}
+.hero3 h1 .label{font-family:var(--sans);line-height:1.5;margin-bottom:22px}
+.author-bio{max-width:760px;margin-bottom:48px}
+.author-list-h{font-size:34px;margin-bottom:24px}
+.guide-body > p + p{margin-top:14px}

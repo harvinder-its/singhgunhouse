@@ -3,6 +3,7 @@ title: "Mohali's Phase 6 Range: The Tricity's Home of Competitive Shooting in 20
 seoTitle: "Mohali Phase 6 Shooting Range: 2026 Roundup"
 description: "From the 61st Punjab State Shooting Championship to a national-level rifle event, Mohali's Phase 6 range has been busy in 2026. Here is a roundup for Tricity shooters."
 date: 2026-12-01T10:00
+updated: 2026-12-04
 category: Shooting Sports
 image: /images/pcp-air-rifle-air-pistol-chandigarh.webp
 imageAlt: "PCP air rifle and air pistol of the kind used in target shooting"
@@ -13,6 +14,10 @@ takeaways:
 faq:
 - q: Where is the main shooting range in Mohali?
   a: The Shooting Range at Phase 6, SAS Nagar, Mohali (160055). It hosts the Punjab State Shooting Championship and national-level events.
+- q: Can beginners practise at the Phase 6 range?
+  a: Practice is usually arranged through a club, academy or rifle association that uses the range. Contact the range or a local club for current timings and membership.
+- q: Do I need a licence to shoot 10m air rifle at the range?
+  a: Not for air guns up to 20 joules and .177 bore, which covers standard 10m match air rifles and pistols. Firearm events need a licence or supervised club use, as the Arms Act allows.
 - q: Which championships were held at Mohali's Phase 6 range in 2026?
   a: The 61st Punjab State Shooting Championship, and the XXXV All India G. V. Mavlankar Shooting Championship in rifle events, scheduled for 12 to 22 September 2026.
 ---
@@ -29,6 +34,18 @@ Events like these bring shooters, coaches and families to Mohali from across the
 ## A range with history
 
 Phase 6 has long hosted the Punjab State Championship, and the state has repeatedly backed shooting as a sport. In 2024 the championship there drew a record 1,700 participants, and the state announced plans for 10m ranges in government schools.
+
+## Where it is and how to get there
+
+The range is in Phase 6, SAS Nagar (Mohali), PIN 160055. From central Chandigarh it is a short drive west into Mohali, and it is easy to reach from Kharar, Zirakpur and Panchkula. Parking is available around the complex on event days, but arrive early when a championship is on.
+
+## Practising at Phase 6
+
+Day-to-day practice is usually arranged through a club, academy or rifle association that uses the range, rather than on a walk-in basis. Timings and fees change through the year and around competitions, so contact the range or a local club before you go. Bring your own equipment only once a coach has helped you choose a discipline.
+
+## Licences and equipment
+
+Standard 10m match air rifles and air pistols are .177 calibre and within the 20 joule limit, so they do not need an arms licence. Our [air gun licence guide](/licence-help/air-gun-licence-rules/) explains the rules. For 25m and 50m firearm events, shooters need a licence or supervised club use; Mohali residents can read our guide to the [arms licence in Punjab](/licence-help/punjab-arms-licence/).
 
 ## What it means for Tricity shooters
 

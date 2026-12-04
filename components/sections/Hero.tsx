@@ -26,8 +26,8 @@ export default function Hero() {
         <div className="hero3-shade" aria-hidden="true" />
         <div className="wrap hero3-grid">
           <div className="hero3-copy">
-            <span className="label">Licensed Arms &amp; Ammunition Dealer</span>
-            <h1>
+            <h1 className="has-kicker">
+              <span className="label">Singh Gun House, Chandigarh &middot; Licensed Arms Dealer</span>
               A trusted name
               <br />
               in Sector&nbsp;17

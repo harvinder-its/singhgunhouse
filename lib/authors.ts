@@ -9,6 +9,7 @@ export type Author = {
   role: string;
   bio: string;
   url: string; // page about the author on this site
+  slug?: string; // author page at /blog/author/<slug>/ (people only)
 };
 
 export const authors: Record<string, Author> = {
@@ -18,7 +19,8 @@ export const authors: Record<string, Author> = {
     type: "Person",
     role: "Singh Gun House, Sector 17, Chandigarh",
     bio: "Basudev Singh writes the Singh Gun House journal: shooting sports news from Punjab and the Tricity, licence updates and practical care guides for licence holders. Singh Gun House has been a family-run licensed arms dealer at SCO 38-39, Sector 17-A, Chandigarh since 1975. News posts link to their original sources; guides are general information, not legal advice.",
-    url: "/our-story/",
+    url: "/blog/author/basudev-singh/",
+    slug: "basudev-singh",
   },
   team: {
     key: "team",
@@ -32,3 +34,5 @@ export const authors: Record<string, Author> = {
 
 export const DEFAULT_AUTHOR = "basudev";
 export const authorFor = (key?: string) => authors[key ?? DEFAULT_AUTHOR] ?? authors[DEFAULT_AUTHOR];
+export const personAuthors = () => Object.values(authors).filter((a) => a.type === "Person" && a.slug);
+export const authorBySlug = (slug: string) => personAuthors().find((a) => a.slug === slug);
