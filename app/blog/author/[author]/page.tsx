@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const a = authorBySlug((await params).author);
   if (!a) return {};
   return pageMeta({
-    title: `${a.name}, Author at Singh Gun House`,
+    title: `${a.name}: Articles, News & Licence Guides`,
     description: `Articles by ${a.name}: shooting sports news from Punjab and the Tricity, licence updates and care guides from Singh Gun House, Sector 17, Chandigarh.`,
     path: a.url,
   });
