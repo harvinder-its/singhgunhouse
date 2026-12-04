@@ -25,8 +25,8 @@ const AI_BOTS = [
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: AI_BOTS, allow: "/", disallow: ["/blog/page/"] },
-      { userAgent: "*", allow: "/", disallow: ["/blog/page/"] },
+      { userAgent: AI_BOTS, allow: "/" },
+      { userAgent: "*", allow: "/" },
     ],
     sitemap: `${site.url}/sitemap.xml`,
     host: site.url,
