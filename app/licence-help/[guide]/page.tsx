@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { JsonLd, faqJson, graph, webPage } from "@/lib/schema";
+import { JsonLd, STORE_ID, faqJson, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import Link from "next/link";
 import { Fragment } from "react";
@@ -40,6 +40,7 @@ export default async function GuidePage({ params }: Params) {
           name: g.title,
           description: `${g.text} ${g.who}`,
           inLanguage: "en-IN",
+          author: { "@id": STORE_ID },
           supply: g.documents.map((d) => ({ "@type": "HowToSupply", name: d })),
           step: g.steps.map((t, i) => ({ "@type": "HowToStep", position: i + 1, text: t })),
           dateModified: new Date(`${guidesUpdated} 12:00 UTC`).toISOString().slice(0, 10),
@@ -51,24 +52,24 @@ export default async function GuidePage({ params }: Params) {
         title={g.title}
         intro={g.text}
       >
-        <p className="updated">Last updated {guidesUpdated}</p>
+        <p className="updated">By the Singh Gun House team, Sector 17, Chandigarh · Last updated {guidesUpdated}</p>
       </PageHero>
 
       <section className="pt-0">
         <div className="wrap guide-grid">
           <article className="prose guide-body">
             {g.lead && <p className="guide-lead">{g.lead}</p>}
-            <h2>Who this is for</h2>
+            <h2>Who is this guide for?</h2>
             <p>{g.who}</p>
 
-            <h2>Step by step</h2>
+            <h2>{g.stepsHeading ?? "What are the steps?"}</h2>
             <ol className="numbered">
               {g.steps.map((s) => (
                 <li key={s}>{s}</li>
               ))}
             </ol>
 
-            <h2>Documents needed</h2>
+            <h2>Which documents do you need?</h2>
             <ul className="checklist">
               {g.documents.map((d) => (
                 <li key={d}>{d}</li>
@@ -77,6 +78,30 @@ export default async function GuidePage({ params }: Params) {
             <p className="note-sm">
               Requirements can change and the licensing authority may ask for more. Please confirm with them before you apply.
             </p>
+
+            {g.table ? (
+              <>
+                <h2>{g.table.title}</h2>
+                <div className="table-wrap">
+                  <table className="guide-table">
+                    <thead>
+                      <tr>
+                        {g.table.head.map((h) => (
+                          <th key={h} scope="col">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {g.table.rows.map((r) => (
+                        <tr key={r[0]}>
+                          {r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </>
+            ) : null}
 
             {g.sections?.map((sec) => (
               <Fragment key={sec.h}>
@@ -89,7 +114,7 @@ export default async function GuidePage({ params }: Params) {
 
             {g.links?.length ? (
               <>
-                <h2>Official portals</h2>
+                <h2>Which official portals should you use?</h2>
                 <ul className="official-links">
                   {g.links.map((l) => (
                     <li key={l.href}>

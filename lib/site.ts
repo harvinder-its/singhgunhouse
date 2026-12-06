@@ -298,6 +298,8 @@ export type Guide = {
   faqs?: { q: string; a: string }[];
   links?: { label: string; href: string; note: string }[];
   reading?: { label: string; href: string }[];
+  stepsHeading?: string;
+  table?: { title: string; head: string[]; rows: string[][] };
   steps: string[];
   documents: string[];
   help: string;
@@ -332,6 +334,23 @@ export const guides: Guide[] = [
       "Supporting documents for your stated need, where applicable",
       "Any other document the authority asks for",
     ],
+    stepsHeading: "How do you apply for a new arms licence?",
+    table: {
+      title: "Where to apply in the Tricity",
+      head: ["You live in", "Licensing authority", "How to apply"],
+      rows: [
+        ["Chandigarh", "Deputy Commissioner (Arms Licensing branch), Sector 17", "At the DC office; online services on NDAL-ALIS"],
+        ["Mohali (SAS Nagar)", "District Magistrate (Deputy Commissioner), SAS Nagar", "Online or through a Sewa Kendra"],
+        ["Panchkula", "Commissioner of Police, Panchkula", "Online on Saral Haryana"],
+      ],
+    },
+    faqs: [
+      { q: "What is the minimum age for an arms licence?", a: "21 years. Under Section 9 of the Arms Act, a licence cannot be granted to anyone under 21." },
+      { q: "How many firearms can one person hold?", a: "A maximum of two firearms, under the Arms Act as amended in 2019." },
+      { q: "How long is a new arms licence valid?", a: "Five years from the date it is granted." },
+      { q: "Where do Chandigarh residents apply?", a: "To the Deputy Commissioner's Arms Licensing branch in Sector 17. Mohali residents apply in SAS Nagar and Panchkula residents on Saral Haryana." },
+      { q: "Can Singh Gun House get me a licence?", a: "No. Only the licensing authority grants licences. We explain the process and sell only to valid licence holders." },
+    ],
     help: "We can explain the form, the documents and what to expect at each stage. We do not submit applications or influence decisions.",
   },
   {
@@ -354,6 +373,14 @@ export const guides: Guide[] = [
       "The firearm, if the authority asks for inspection",
     ],
     reading: [{ label: "Arms licence renewal checklist", href: "/blog/arms-licence-renewal-checklist-chandigarh-mohali-panchkula/" }, { label: "How to check your licence status", href: "/licence-help/check-licence-status/" }],
+    stepsHeading: "How do you renew an arms licence?",
+    faqs: [
+      { q: "How long is an arms licence valid?", a: "Five years from the date it is granted or renewed, under the Arms Act as amended in 2019." },
+      { q: "When should I apply to renew my licence?", a: "Before it expires. Apply early, because police verification and processing can take time." },
+      { q: "Can I renew my arms licence online?", a: "Many licensing authorities accept renewals on the NDAL-ALIS portal. In Haryana, renewals are applied for on Saral Haryana." },
+      { q: "Can I keep my firearm if the licence has expired?", a: "No. Renew in time, or deposit the firearm at the nearest police station or with a licensed dealer until the licence is renewed." },
+      { q: "Where do Chandigarh residents renew?", a: "At the Arms Licensing branch of the Deputy Commissioner's office in Sector 17, Chandigarh." },
+    ],
     help: "Bring your licence to the store and we will help you check the dates and the documents you will need.",
   },
   {
@@ -403,11 +430,23 @@ export const guides: Guide[] = [
       { q: "Can I check my arms licence status online?", a: "Yes. Applications made on the NDAL-ALIS portal can be tracked there with your application number. Applications made on Saral Haryana can be tracked on Saral's tracking page." },
       { q: "What is a UIN on an arms licence?", a: "The Unique Identification Number is the number given to a licence on the National Database of Arms Licences. It is used for renewals, endorsements and other licence services." },
       { q: "Can Singh Gun House check my status for me?", a: "No. Only you and the licensing authority can see your application. We can explain what a stage means and what usually comes next." },
+      { q: "How long does police verification take?", a: "There is no fixed time. It depends on the district and the number of applications pending." },
+      { q: "What can I do if my application is rejected?", a: "Ask the licensing authority for the reasons. Under Section 18 of the Arms Act, you can appeal against the decision." },
     ],
     links: [
       { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "Apply, renew and track individual arms licence services." },
       { label: "Saral Haryana", href: "https://saralharyana.gov.in/", note: "Arms licence services for Haryana, including Panchkula." },
     ],
+    stepsHeading: "How do you check your licence status online?",
+    table: {
+      title: "Where to check your status in the Tricity",
+      head: ["Where you applied", "Where to check", "What you need"],
+      rows: [
+        ["Chandigarh", "NDAL-ALIS for online applications, or the Arms Licensing branch, DC office, Sector 17", "Application number"],
+        ["Mohali and the rest of Punjab", "NDAL-ALIS, or the Sewa Kendra where you applied", "Application number"],
+        ["Panchkula and the rest of Haryana", "Saral Haryana tracking page", "Saral application ID"],
+      ],
+    },
     help: "Bring your acknowledgement slip to the store and we will explain where your application is and what usually comes next. We cannot see or influence your application.",
   },
   {
@@ -428,19 +467,19 @@ export const guides: Guide[] = [
     ],
     sections: [
       {
-        h: "Minimum age",
+        h: "What is the minimum age for an arms licence in Punjab?",
         p: [
           "Under Section 9 of the Arms Act, a licence cannot be granted to a person who has not completed 21 years of age. Younger shooters can train and compete under the supervision of a licence holder or a recognised club, as the Act allows.",
         ],
       },
       {
-        h: "Fees",
+        h: "What is the fee for an arms licence in Punjab?",
         p: [
           "Licence fees are set by Schedule IV of the Arms Rules, 2016 and differ by licence form and service. The exact fee is shown on the portal or at the Sewa Kendra when you apply, so check it there rather than relying on a figure from an old website.",
         ],
       },
       {
-        h: "Services on an existing licence",
+        h: "Which services can you apply for on an existing licence?",
         p: [
           "Punjab has brought many arms licence services online, including renewal, addition or deletion of a weapon, change of address, permission to sell or transfer, and cancellation. If your address has changed, apply for the change of address first, as other services depend on it.",
         ],
@@ -460,12 +499,14 @@ export const guides: Guide[] = [
       { q: "Where do Mohali residents apply?", a: "To the licensing authority of SAS Nagar (Mohali) district, online or through a Sewa Kendra." },
       { q: "What is the fee for a gun licence in Punjab?", a: "Fees are set by Schedule IV of the Arms Rules, 2016 and depend on the licence form and service. The current amount is shown when you apply." },
       { q: "How long is the licence valid?", a: "Five years from the date it is granted or renewed, under the Arms Act as amended in 2019." },
+      { q: "Can I apply for a Punjab arms licence online?", a: "Yes. Punjab offers arms licence services online and through Sewa Kendras." },
     ],
     links: [
       { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "National portal for individual arms licence services." },
       { label: "Punjab Government services", href: "https://punjab.gov.in/", note: "State services and application forms, including arms licence services." },
     ],
     reading: [{ label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Arms licence renewal checklist", href: "/blog/arms-licence-renewal-checklist-chandigarh-mohali-panchkula/" }],
+    stepsHeading: "How do you apply for an arms licence in Punjab?",
     help: "Mohali and Punjab licence holders are welcome at our Sector 17 store. We check what your licence allows before any purchase and explain the paperwork for each service.",
   },
   {
@@ -492,13 +533,13 @@ export const guides: Guide[] = [
         ],
       },
       {
-        h: "Training",
+        h: "Is arms training required in Haryana?",
         p: [
           "Haryana requires applicants for a new arms licence to complete training in the safe handling of firearms. The training can be booked online, and the certificate forms part of the application.",
         ],
       },
       {
-        h: "Buying in Chandigarh with a Haryana licence",
+        h: "Can a Panchkula licence holder buy in Chandigarh?",
         p: [
           "A licence holder from Panchkula can buy from a licensed dealer in Chandigarh, provided the licence is valid for the area and covers the firearm and bore. We check this on the licence before any sale.",
         ],
@@ -517,11 +558,13 @@ export const guides: Guide[] = [
       { q: "Is training compulsory for a Haryana arms licence?", a: "Yes. Haryana requires applicants for a new licence to complete arms training, which is booked online." },
       { q: "How do I check my Haryana arms licence status?", a: "Use the tracking feature on the Saral Haryana portal with your application details." },
       { q: "What is the fee for a gun licence in Haryana?", a: "Fees follow Schedule IV of the Arms Rules, 2016, and the amount is shown on Saral when you pay. Training has a separate fee." },
+      { q: "Which documents are needed in Haryana?", a: "Family ID (Parivar Pehchan Patra) details, identity and address proof, age proof, photographs and the arms training certificate for a new licence." },
     ],
     links: [
       { label: "Saral Haryana", href: "https://saralharyana.gov.in/", note: "Apply for and track Haryana arms licence services." },
       { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "National database where every licence gets its UIN." },
     ],
+    stepsHeading: "How do you apply for an arms licence in Haryana?",
     help: "Panchkula licence holders visit us regularly; Sector 17 is a short drive away. Bring your licence and we will confirm what it covers before you choose.",
   },
   {
@@ -548,6 +591,7 @@ export const guides: Guide[] = [
       { q: "Can a family member keep the firearm?", a: "A legal heir can apply to the licensing authority to hold it on their own licence. The authority decides each case." },
       { q: "Can Singh Gun House hold the firearm meanwhile?", a: "We are a licensed dealer, so ask us about safe custody while the paperwork is processed." },
     ],
+    stepsHeading: "How is a licence or firearm transferred?",
     help: "We can value the firearm, explain the process and, where needed, keep it in safe custody during the transfer.",
   },
   {
@@ -566,6 +610,7 @@ export const guides: Guide[] = [
       { q: "Can I buy a firearm before the endorsement is done?", a: "No. We can sell only within the type and bore already entered on your licence." },
       { q: "Is there a limit on how many firearms I can hold?", a: "Yes. Under the Arms Act, as amended in 2019, an individual may hold a maximum of two firearms." },
     ],
+    stepsHeading: "How do you add a bore to your licence?",
     help: "We confirm what your licence currently allows and explain the next step before you buy.",
   },
   {
@@ -585,19 +630,19 @@ export const guides: Guide[] = [
     ],
     sections: [
       {
-        h: "What the Arms Rules say",
+        h: "What do the Arms Rules say about air guns?",
         p: [
           "Rule 84 of the Arms Rules, 2016 says air weapons of any power may be sold only through an authorised arms and ammunition dealer or a licensed air weapon dealer. Air weapons up to 20 joules and .177 bore are sold against identity and residence proof, with an invoice. More powerful or larger-bore air weapons are sold only to a valid arms licence holder.",
         ],
       },
       {
-        h: "PCP air rifles and pistols",
+        h: "Do PCP air guns need a licence?",
         p: [
           "Pre-charged pneumatic (PCP) air guns can be more powerful than spring or CO2 models. Many sport models in .177 are within the 20 joule limit, but some are not, so check the energy rating of the exact model. We confirm this for every model before you buy.",
         ],
       },
       {
-        h: "Accessories and care",
+        h: "Do air gun accessories need a licence?",
         p: [
           "Pellets, targets, CO2 cylinders, PCP pumps and cleaning kits do not need a licence. An air gun still needs regular care: clean the barrel, check the seals and store it unloaded, away from children.",
         ],
@@ -613,8 +658,19 @@ export const guides: Guide[] = [
       { q: "Do I need a licence for a .22 air rifle?", a: "Yes. A bore larger than .177 (4.5 mm) brings the air rifle under licence, whatever its energy." },
       { q: "Can I buy an air gun online?", a: "Air guns may be sold only through an authorised arms dealer or a licensed air weapon dealer, who must take identity and residence proof and issue an invoice. We sell in store only." },
       { q: "Do you service air guns?", a: "Yes. We service and repair air rifles and air pistols, including PCP models, at our Sector 17 store in Chandigarh." },
+      { q: "Can I buy a 10m match air rifle without a licence?", a: "Yes. Standard 10m match air rifles and air pistols are .177 bore and within 20 joules, so no arms licence is needed." },
     ],
     reading: [{ label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Getting started in sport shooting", href: "/blog/getting-started-in-sport-shooting-in-the-tricity/" }, { label: "Air rifles and air pistols in store", href: "/the-gunroom/air-guns/" }, { label: "Air gun servicing in Chandigarh", href: "/services/air-gun-servicing/" }],
+    stepsHeading: "How do you check if an air gun needs a licence?",
+    table: {
+      title: "Does your air gun need a licence?",
+      head: ["Air gun", "Licence needed?", "Who can buy"],
+      rows: [
+        [".177 (4.5 mm) bore, up to 20 joules", "No", "A buyer with identity and residence proof, from an authorised dealer"],
+        [".177 bore, above 20 joules", "Yes", "Valid arms licence holders only"],
+        ["Larger than .177 bore (for example .22), any power", "Yes", "Valid arms licence holders only"],
+      ],
+    },
     help: "We stock air rifles and air pistols for target practice and sport, and confirm the licence position of every model before you buy. Pellets and targets are available in store, and we service and repair air guns.",
   },
   {
@@ -633,6 +689,7 @@ export const guides: Guide[] = [
       { q: "Should I bring originals or copies?", a: "Bring the originals and a set of self-attested copies. The licensing authority decides which it keeps." },
       { q: "Are the documents the same in Chandigarh, Punjab and Haryana?", a: "The core documents are similar everywhere, but each authority can ask for more. Haryana also links applications to the Parivar Pehchan Patra." },
     ],
+    stepsHeading: "How should you prepare your documents?",
     help: "If you are unsure what to bring, call us before your visit.",
   },
 ];
