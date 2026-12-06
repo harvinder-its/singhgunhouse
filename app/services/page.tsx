@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { JsonLd, graph, serviceNodes, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import { serviceSteps, services } from "@/lib/site";
@@ -73,6 +74,10 @@ export default function ServicesPage() {
             <p className="intro">
               Share the firearm and the work you have in mind. We will reply on WhatsApp with timings. Please bring a copy of your
               valid licence when you drop it off.
+            </p>
+            <p className="more-note">
+              Between services, see <Link href="/blog/caring-for-a-firearm-after-the-range/">caring for a firearm after the range</Link> and{" "}
+              <Link href="/blog/winter-care-for-firearms-chandigarh/">winter care for firearms</Link>.
             </p>
           </div>
           <EnquiryForm dark={false} title="Book a service" intro="We reply by phone or email during store hours." defaultTopic="Servicing or repairs" />

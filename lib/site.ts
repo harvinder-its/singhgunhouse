@@ -61,6 +61,9 @@ export type Category = {
   licence: string;
   guide: string[];
   image?: string;
+  seoTitle?: string;
+  faqs?: { q: string; a: string }[];
+  reading?: { label: string; href: string }[];
 };
 
 export const categories: Category[] = [
@@ -69,6 +72,13 @@ export const categories: Category[] = [
     text: "For licence holders, with full documentation.",
     intro: "Handguns for holders of a valid arms licence that covers the bore. Every sale is entered on your licence in store.",
     licence: "Arms licence required",
+    seoTitle: "Pistols & Revolvers in Chandigarh for Licence Holders",
+    faqs: [
+      { q: "Can I buy a pistol or revolver without a licence?", a: "No. You need a valid arms licence that covers a handgun and the bore of the piece. The sale is entered on your licence in store." },
+      { q: "How many firearms can one person hold?", a: "Under the Arms Act, as amended in 2019, an individual may hold a maximum of two firearms in total." },
+      { q: "Do you sell handguns online?", a: "No. Every sale is completed in person at our Sector 17 store, after we check your original licence and photo ID." },
+    ],
+    reading: [{ label: "Applying for a new arms licence", href: "/licence-help/new-licence/" }, { label: "Arms licence in Punjab", href: "/licence-help/punjab-arms-licence/" }, { label: "Arms licence in Haryana and Panchkula", href: "/licence-help/haryana-panchkula-arms-licence/" }, { label: "Adding a bore to your licence", href: "/licence-help/bore-endorsement/" }, { label: "Winter care for firearms", href: "/blog/winter-care-for-firearms-chandigarh/" }],
     guide: [
       "Check that your licence covers a handgun and the bore you are considering.",
       "Under the Arms Act, an individual may hold a maximum of two firearms in total.",
@@ -80,6 +90,13 @@ export const categories: Category[] = [
     text: "Sporting and target rifles in common bores.",
     intro: "Sporting and target rifles for licence holders, with guidance on bore, action and upkeep.",
     licence: "Arms licence required",
+    seoTitle: "Rifles in Chandigarh: Bolt Action & Sporting",
+    faqs: [
+      { q: "What licence do I need to buy a rifle?", a: "A valid arms licence that covers a rifle of that bore. If your licence does not, ask the licensing authority about a bore endorsement first." },
+      { q: "What makes a good first rifle?", a: "A bolt action rifle in a common bore is simple to maintain and a common first choice. We help you compare actions and weight in store." },
+      { q: "Do you advise on rifle care?", a: "Yes. We explain cleaning, storage and servicing with every rifle we sell." },
+    ],
+    reading: [{ label: "Applying for a new arms licence", href: "/licence-help/new-licence/" }, { label: "Arms licence in Punjab", href: "/licence-help/punjab-arms-licence/" }, { label: "Arms licence in Haryana and Panchkula", href: "/licence-help/haryana-panchkula-arms-licence/" }, { label: "Adding a bore to your licence", href: "/licence-help/bore-endorsement/" }, { label: "Winter care for firearms", href: "/blog/winter-care-for-firearms-chandigarh/" }],
     guide: [
       "Confirm the bore permitted on your licence before you visit.",
       "Bolt action rifles are simple to maintain and a common first choice.",
@@ -91,6 +108,13 @@ export const categories: Category[] = [
     text: "Single and double barrel, for sport shooting.",
     intro: "Single and double barrel shotguns for licence holders, including the classic 12 bore.",
     licence: "Arms licence required",
+    seoTitle: "Shotguns in Chandigarh: Double & Single Barrel",
+    faqs: [
+      { q: "Which shotgun bore is the usual choice?", a: "12 bore is the classic choice for sport shooting such as trap and skeet. We help you check fit and weight before you decide." },
+      { q: "Single or double barrel?", a: "A single barrel is lighter and simpler. A double barrel gives a second shot and better balance for many shooters." },
+      { q: "Can I buy shotgun cartridges with my licence?", a: "Yes, within the quantity your licence permits. Bring the original licence for every purchase." },
+    ],
+    reading: [{ label: "Applying for a new arms licence", href: "/licence-help/new-licence/" }, { label: "Arms licence in Punjab", href: "/licence-help/punjab-arms-licence/" }, { label: "Arms licence in Haryana and Panchkula", href: "/licence-help/haryana-panchkula-arms-licence/" }, { label: "Adding a bore to your licence", href: "/licence-help/bore-endorsement/" }, { label: "Winter care for firearms", href: "/blog/winter-care-for-firearms-chandigarh/" }],
     guide: [
       "Single barrel guns are lighter; double barrels offer a second shot and balance.",
       "Fit matters. We help you check stock length and weight in store.",
@@ -102,6 +126,13 @@ export const categories: Category[] = [
     text: "Air rifles and pistols for target practice and sport.",
     intro: "Air rifles and air pistols for target practice and sport shooting. We confirm the licence requirement for every model.",
     licence: "Licence requirement confirmed per model",
+    seoTitle: "Air Rifles & Air Pistols in Chandigarh",
+    faqs: [
+      { q: "Do I need a licence for an air rifle?", a: "Not for air guns up to 20 joules of muzzle energy and .177 (4.5 mm) bore. Above either limit, an arms licence is required." },
+      { q: "Which air gun is used for 10m shooting?", a: "10m air rifle and air pistol events use .177 match air guns. A coach or club can help you choose before you buy." },
+      { q: "Do you stock pellets and targets?", a: "Yes. Pellets and targets are available in store, along with advice on safe storage." },
+    ],
+    reading: [{ label: "Air gun licence rules in India", href: "/licence-help/air-gun-licence-rules/" }, { label: "Mohali's Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Getting started in sport shooting in the Tricity", href: "/blog/getting-started-in-sport-shooting-in-the-tricity/" }],
     guide: [
       "Air guns up to 20 joules and .177 bore need no arms licence; above either limit, a licence is required.",
       "Break barrel air rifles are simple and reliable for beginners.",
@@ -113,6 +144,13 @@ export const categories: Category[] = [
     text: "Cartridges for licence holders, cases and cleaning kits.",
     intro: "Ammunition for licence holders, plus cases, cleaning kits and care products for every firearm.",
     licence: "Ammunition: arms licence required. Accessories: no licence needed",
+    seoTitle: "Ammunition, Cartridges & Gun Care in Chandigarh",
+    faqs: [
+      { q: "Can I buy ammunition without my licence?", a: "No. Ammunition is sold only against a valid licence, for the bore it covers and within the quantity it permits." },
+      { q: "Do accessories need a licence?", a: "No. Cleaning kits, cases and care products can be bought without an arms licence." },
+      { q: "What should a basic cleaning kit include?", a: "Rods, bore brushes that match your bore, gun oil and patches. We help you pick the right brushes." },
+    ],
+    reading: [{ label: "Caring for a firearm after the range", href: "/blog/caring-for-a-firearm-after-the-range/" }, { label: "Winter care for firearms", href: "/blog/winter-care-for-firearms-chandigarh/" }, { label: "Safe custody of firearms in Chandigarh", href: "/blog/safe-custody-of-firearms-in-chandigarh/" }],
     guide: [
       "Ammunition is sold only against a valid licence and within the quantity it permits.",
       "Bring your licence for every ammunition purchase.",
@@ -124,6 +162,13 @@ export const categories: Category[] = [
     text: "Guidance for collectors and families with heirloom pieces.",
     intro: "Advice for collectors and for families holding inherited firearms, from valuation to lawful transfer.",
     licence: "Depends on the piece and its licence status",
+    seoTitle: "Antique & Heirloom Firearms: Valuation & Transfer",
+    faqs: [
+      { q: "What should I do with an inherited firearm?", a: "It must be held on a valid licence or deposited as the law requires. Read our transfer guide, then speak to the licensing authority." },
+      { q: "Do you value antique pieces?", a: "Yes. We offer honest valuation of antique and heirloom firearms at our store." },
+      { q: "Can an inherited licence be transferred?", a: "Transfer within the family is possible in some cases, subject to the licensing authority. Our transfer guide explains the usual steps." },
+    ],
+    reading: [{ label: "Transferring a licence", href: "/licence-help/transfer/" }, { label: "Documents checklist", href: "/licence-help/documents-checklist/" }, { label: "Safe custody of firearms in Chandigarh", href: "/blog/safe-custody-of-firearms-in-chandigarh/" }],
     guide: [
       "An inherited firearm must be held on a valid licence or deposited as the law requires.",
       "We offer honest valuation of antique and heirloom pieces.",
@@ -245,6 +290,7 @@ export type Guide = {
   sections?: { h: string; p: string[] }[];
   faqs?: { q: string; a: string }[];
   links?: { label: string; href: string; note: string }[];
+  reading?: { label: string; href: string }[];
   steps: string[];
   documents: string[];
   help: string;
@@ -300,6 +346,7 @@ export const guides: Guide[] = [
       "Recent photographs",
       "The firearm, if the authority asks for inspection",
     ],
+    reading: [{ label: "Arms licence renewal checklist", href: "/blog/arms-licence-renewal-checklist-chandigarh-mohali-panchkula/" }, { label: "How to check your licence status", href: "/licence-help/check-licence-status/" }],
     help: "Bring your licence to the store and we will help you check the dates and the documents you will need.",
   },
   {
@@ -411,6 +458,7 @@ export const guides: Guide[] = [
       { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "National portal for individual arms licence services." },
       { label: "Punjab Government services", href: "https://punjab.gov.in/", note: "State services and application forms, including arms licence services." },
     ],
+    reading: [{ label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Arms licence renewal checklist", href: "/blog/arms-licence-renewal-checklist-chandigarh-mohali-panchkula/" }],
     help: "Mohali and Punjab licence holders are welcome at our Sector 17 store. We check what your licence allows before any purchase and explain the paperwork for each service.",
   },
   {
@@ -487,6 +535,12 @@ export const guides: Guide[] = [
       "Affidavits or consent from other legal heirs, where required",
       "Identity and address proof of the applicant",
     ],
+    reading: [{ label: "Safe custody of firearms in Chandigarh", href: "/blog/safe-custody-of-firearms-in-chandigarh/" }, { label: "Antique and heirloom pieces", href: "/the-gunroom/antique-collectable/" }],
+    faqs: [
+      { q: "What happens to a firearm when the licence holder dies?", a: "The firearm should be deposited at the nearest police station or with a licensed dealer, as Section 21 of the Arms Act allows, while the family applies to the licensing authority." },
+      { q: "Can a family member keep the firearm?", a: "A legal heir can apply to the licensing authority to hold it on their own licence. The authority decides each case." },
+      { q: "Can Singh Gun House hold the firearm meanwhile?", a: "We are a licensed dealer, so ask us about safe custody while the paperwork is processed." },
+    ],
     help: "We can value the firearm, explain the process and, where needed, keep it in safe custody during the transfer.",
   },
   {
@@ -500,6 +554,11 @@ export const guides: Guide[] = [
       "Once endorsed, purchase the firearm and have it entered on your licence at the time of sale.",
     ],
     documents: ["Application to the licensing authority", "Original arms licence", "Identity and address proof"],
+    faqs: [
+      { q: "What is a bore endorsement?", a: "Your licence lists the type and bore of the firearms you may hold. To buy a firearm of a different bore, the licensing authority has to add it to your licence first." },
+      { q: "Can I buy a firearm before the endorsement is done?", a: "No. We can sell only within the type and bore already entered on your licence." },
+      { q: "Is there a limit on how many firearms I can hold?", a: "Yes. Under the Arms Act, as amended in 2019, an individual may hold a maximum of two firearms." },
+    ],
     help: "We confirm what your licence currently allows and explain the next step before you buy.",
   },
   {
@@ -548,6 +607,7 @@ export const guides: Guide[] = [
       { q: "Can I buy an air gun online?", a: "Air guns may be sold only through an authorised arms dealer or a licensed air weapon dealer, who must take identity and residence proof and issue an invoice. We sell in store only." },
       { q: "Can you help with air gun care?", a: "Yes. We advise on cleaning, seals and storage, and on what servicing a model needs. Call before you bring it in." },
     ],
+    reading: [{ label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Getting started in sport shooting", href: "/blog/getting-started-in-sport-shooting-in-the-tricity/" }, { label: "Air rifles and air pistols in store", href: "/the-gunroom/air-guns/" }],
     help: "We stock air rifles and air pistols for target practice and sport, and confirm the licence position of every model before you buy. Pellets and targets are available in store.",
   },
   {
@@ -562,6 +622,10 @@ export const guides: Guide[] = [
       "For licence applications: keep identity, address and age proof and photographs ready.",
     ],
     documents: ["Original arms licence", "Photo ID", "Proof of address", "Recent photographs"],
+    faqs: [
+      { q: "Should I bring originals or copies?", a: "Bring the originals and a set of self-attested copies. The licensing authority decides which it keeps." },
+      { q: "Are the documents the same in Chandigarh, Punjab and Haryana?", a: "The core documents are similar everywhere, but each authority can ask for more. Haryana also links applications to the Parivar Pehchan Patra." },
+    ],
     help: "If you are unsure what to bring, call us before your visit.",
   },
 ];

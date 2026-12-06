@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { JsonLd, graph, webPage } from "@/lib/schema";
+import { JsonLd, faqJson, graph, webPage } from "@/lib/schema";
+import Link from "next/link";
 import { imageFile, pageMeta, withPlace } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { categories, categoryBySlug, products, site } from "@/lib/site";
@@ -17,7 +18,7 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const c = categoryBySlug((await params).category);
-  return c ? pageMeta({ title: `${c.name} in Chandigarh`, description: withPlace(c.intro), path: `/the-gunroom/${c.slug}/`, image: c.image ? imageFile(c.image) : undefined, imageAlt: c.name }) : {};
+  return c ? pageMeta({ title: c.seoTitle ?? `${c.name} in Chandigarh`, description: withPlace(c.intro), path: `/the-gunroom/${c.slug}/`, image: c.image ? imageFile(c.image) : undefined, imageAlt: c.name }) : {};
 }
 
 export default async function CategoryPage({ params }: Params) {
@@ -40,6 +41,7 @@ export default async function CategoryPage({ params }: Params) {
             },
           },
         }),
+        ...(c.faqs?.length ? [faqJson(c.faqs)] : []),
       )} />
       <PageHero
         crumbs={[{ label: "The Gunroom", href: "/the-gunroom/" }, { label: c.name }]}
@@ -96,6 +98,37 @@ export default async function CategoryPage({ params }: Params) {
           </ol>
         </div>
       </section>
+
+      {(c.faqs?.length || c.reading?.length) ? (
+        <section className="paper-2">
+          <div className="wrap lic-grid">
+            <div>
+              <span className="label">Questions</span>
+              <h2>Common questions.</h2>
+              {c.reading?.length ? (
+                <div className="cat-reading">
+                  <p className="label">Further reading</p>
+                  <ul>
+                    {c.reading.map((r) => (
+                      <li key={r.href}>
+                        <Link href={r.href}>{r.label}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+            </div>
+            <div className="faq">
+              {c.faqs?.map((f, i) => (
+                <details key={f.q} open={i === 0}>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className="licence">
         <div className="wrap form-wrap">

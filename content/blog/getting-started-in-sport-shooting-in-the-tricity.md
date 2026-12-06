@@ -33,7 +33,7 @@ Look for a club or academy affiliated with the district or state rifle associati
 - A qualified coach who can correct technique early
 - A route into district, state and national competitions
 
-The Phase 6 range in Mohali is the main competitive venue in the Tricity, and several private academies in Chandigarh and Mohali offer air rifle and air pistol coaching.
+The [Phase 6 range in Mohali](/blog/mohali-phase-6-shooting-range-tricity-hub-2026/) is the main competitive venue in the Tricity, and several private academies in Chandigarh and Mohali offer air rifle and air pistol coaching.
 
 ## 3. Train before you buy
 
@@ -50,3 +50,5 @@ Competitive shooters register with the national federation through their state a
 ## Visit us in Sector 17
 
 If you or your child is starting out, call in at our store in Sector 17, Chandigarh. We are happy to talk through equipment, care and the next steps, with no pressure to buy.
+
+For inspiration, Punjab shooters keep winning at the top level: read about [Simranpreet Kaur Brar's world championship team silver](/blog/simranpreet-kaur-brar-world-championship-team-silver-2026/), [Amanpreet Singh's 50m pistol team gold](/blog/amanpreet-singh-50m-pistol-team-gold-world-championship-2026/) and [Punjab's youth skeet gold at the 69th Nationals](/blog/punjab-shooters-win-youth-skeet-gold-at-69th-nationals/).

@@ -1,6 +1,5 @@
 "use client";
 
-import Script from "next/script";
 import { useEffect } from "react";
 
 // Google Tag Manager container (GA4 and other tags are configured inside GTM)
@@ -39,12 +38,36 @@ export default function Analytics() {
       else if (href.startsWith("mailto:")) track("email_click", base);
     };
     document.addEventListener("click", onClick, { capture: true });
-    return () => document.removeEventListener("click", onClick, { capture: true });
+
+    // Load GTM on the first interaction, or 4 seconds after load, so it stays off the critical path.
+    const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
+    let done = false;
+    let timer: number | undefined;
+    const load = () => {
+      if (done) return;
+      done = true;
+      events.forEach((ev) => window.removeEventListener(ev, load));
+      window.clearTimeout(timer);
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+      document.head.appendChild(s);
+    };
+    events.forEach((ev) => window.addEventListener(ev, load, { once: true, passive: true }));
+    const start = () => {
+      timer = window.setTimeout(load, 4000);
+    };
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+
+    return () => {
+      document.removeEventListener("click", onClick, { capture: true });
+      events.forEach((ev) => window.removeEventListener(ev, load));
+      window.clearTimeout(timer);
+    };
   }, []);
 
-  return (
-    <Script id="gtm" strategy="lazyOnload">
-      {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
-    </Script>
-  );
+  return null;
 }

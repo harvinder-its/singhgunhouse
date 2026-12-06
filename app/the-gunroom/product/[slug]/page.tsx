@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { graph, JsonLd, webPage } from "@/lib/schema";
 import { imageFile, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = productBySlug((await params).slug);
   return p
     ? pageMeta({
-        title: p.name,
+        title: `${p.name} in Chandigarh`,
         description: p.description,
         path: `/the-gunroom/product/${p.slug}/`,
         image: p.image ? imageFile(p.image) : undefined,
@@ -106,6 +107,37 @@ export default async function ProductPage({ params }: Params) {
               <li key={i}>{i}</li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section>
+        <div className="wrap lic-grid">
+          <div>
+            <span className="label">Before You Buy</span>
+            <h2>Licence and care.</h2>
+          </div>
+          <div className="prose">
+            <p>
+              <strong>Licence:</strong> {licence}. {cat?.guide[0]}
+            </p>
+            <p>
+              Bring your original arms licence and a matching photo ID to our store at {site.address.line1}, {site.address.city}. We
+              check what your licence allows, let you handle the piece, and explain cleaning and safe storage before you take it
+              home. There is no online checkout.
+            </p>
+            {cat?.reading?.length ? (
+              <p>
+                Read more:{" "}
+                {cat.reading.slice(0, 3).map((r, i) => (
+                  <span key={r.href}>
+                    {i > 0 && ", "}
+                    <Link href={r.href}>{r.label}</Link>
+                  </span>
+                ))}
+                .
+              </p>
+            ) : null}
+          </div>
         </div>
       </section>
 

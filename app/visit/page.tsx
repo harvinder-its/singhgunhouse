@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { JsonLd, graph, webPage } from "@/lib/schema";
 import { pageMeta, withPlace } from "@/lib/seo";
 import { site, visitTips, whatsappLink } from "@/lib/site";
@@ -105,6 +106,9 @@ export default function VisitPage() {
               <p>For servicing or custody, the firearm and a copy of your licence.</p>
             </div>
           </div>
+          <p className="more-note">
+            First time here? Read our guide to <Link href="/blog/planning-your-visit-to-our-sector-17-store/">planning your visit to the Sector 17 store</Link>.
+          </p>
         </div>
       </section>
 

@@ -35,9 +35,14 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function PostPage({ params }: Params) {
   const p = postBySlug((await params).slug);
   if (!p) notFound();
+  // Related posts: same category first, then closest in date, so older posts keep earning links.
+  const t0 = new Date(p.date).getTime();
   const more = allPosts()
     .filter((x) => x.slug !== p.slug)
-    .slice(0, 3);
+    .map((x) => ({ x, score: (x.category === p.category ? 0 : 1e13) + Math.abs(new Date(x.date).getTime() - t0) }))
+    .sort((a, b) => a.score - b.score)
+    .slice(0, 3)
+    .map(({ x }) => x);
   const author = authorFor(p.author);
   const authorJson =
     author.type === "Person"

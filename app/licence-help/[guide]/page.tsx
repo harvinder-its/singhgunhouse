@@ -104,6 +104,19 @@ export default async function GuidePage({ params }: Params) {
               </>
             ) : null}
 
+            {g.reading?.length ? (
+              <>
+                <h2>Further reading</h2>
+                <ul className="official-links">
+                  {g.reading.map((r) => (
+                    <li key={r.href}>
+                      <Link href={r.href}>{r.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : null}
+
             {g.faqs?.length ? (
               <div className="faq guide-faq">
                 <h2>Common questions</h2>
