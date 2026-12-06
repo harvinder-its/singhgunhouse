@@ -37,8 +37,8 @@ const MEGA: Record<string, { cols: MegaCol[]; feature: React.ReactNode; all: str
   "/services/": {
     all: "All services",
     cols: [
-      { label: "Care & Repair", links: services.slice(0, 2).map((x) => ({ label: x.title, href: "/services/" })) },
-      { label: "Valuation & Custody", links: services.slice(2).map((x) => ({ label: x.title, href: "/services/" })) },
+      { label: "Care & Repair", links: services.slice(0, 3).map((x) => ({ label: x.title, href: "href" in x && x.href ? x.href : "/services/" })) },
+      { label: "Valuation & Custody", links: services.slice(3).map((x) => ({ label: x.title, href: "/services/" })) },
     ],
     feature: (
       <Link className="mf-panel" href="/services/#book">

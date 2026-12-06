@@ -36,8 +36,18 @@ export default function ServicesPage() {
               <article className="svc-row" key={s.title}>
                 <span className="n">{String(i + 1).padStart(2, "0")}</span>
                 <div>
-                  <h2>{s.title}</h2>
-                  <p>{s.text}</p>
+                  <h2>{"href" in s && s.href ? <Link href={s.href}>{s.title}</Link> : s.title}</h2>
+                  <p>
+                    {s.text}
+                    {"href" in s && s.href ? (
+                      <>
+                        {" "}
+                        <Link className="textlink" href={s.href}>
+                          Read more <span aria-hidden="true">&rarr;</span>
+                        </Link>
+                      </>
+                    ) : null}
+                  </p>
                 </div>
                 <ul>
                   {s.points.map((pt) => (

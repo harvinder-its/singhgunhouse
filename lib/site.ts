@@ -131,8 +131,9 @@ export const categories: Category[] = [
       { q: "Do I need a licence for an air rifle?", a: "Not for air guns up to 20 joules of muzzle energy and .177 (4.5 mm) bore. Above either limit, an arms licence is required." },
       { q: "Which air gun is used for 10m shooting?", a: "10m air rifle and air pistol events use .177 match air guns. A coach or club can help you choose before you buy." },
       { q: "Do you stock pellets and targets?", a: "Yes. Pellets and targets are available in store, along with advice on safe storage." },
+      { q: "Do you service and repair air guns?", a: "Yes. We service spring, CO2 and PCP air rifles and air pistols at our Sector 17 store. See our air gun servicing page." },
     ],
-    reading: [{ label: "Air gun licence rules in India", href: "/licence-help/air-gun-licence-rules/" }, { label: "Mohali's Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Getting started in sport shooting in the Tricity", href: "/blog/getting-started-in-sport-shooting-in-the-tricity/" }],
+    reading: [{ label: "Air gun licence rules in India", href: "/licence-help/air-gun-licence-rules/" }, { label: "Air gun servicing in Chandigarh", href: "/services/air-gun-servicing/" }, { label: "Mohali's Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Getting started in sport shooting in the Tricity", href: "/blog/getting-started-in-sport-shooting-in-the-tricity/" }],
     guide: [
       "Air guns up to 20 joules and .177 bore need no arms licence; above either limit, a licence is required.",
       "Break barrel air rifles are simple and reliable for beginners.",
@@ -259,6 +260,12 @@ export const services = [
     title: "Repairs",
     text: "Careful repair and part replacement, carried out as the rules require.",
     points: ["Assessment before any work", "Genuine parts where available", "Work recorded as required"],
+  },
+  {
+    title: "Air Gun Servicing",
+    text: "Servicing and repair of air rifles and air pistols, from spring and CO2 models to PCP.",
+    points: ["Check-up, cleaning and lubrication", "Seal and power checks", "Repairs where parts are available"],
+    href: "/services/air-gun-servicing/",
   },
   {
     title: "Valuation",
@@ -605,10 +612,10 @@ export const guides: Guide[] = [
       { q: "Is an air gun legal in India?", a: "Yes. Air guns up to 20 joules and .177 bore can be bought from an authorised dealer without a licence. More powerful or larger-bore air guns need an arms licence." },
       { q: "Do I need a licence for a .22 air rifle?", a: "Yes. A bore larger than .177 (4.5 mm) brings the air rifle under licence, whatever its energy." },
       { q: "Can I buy an air gun online?", a: "Air guns may be sold only through an authorised arms dealer or a licensed air weapon dealer, who must take identity and residence proof and issue an invoice. We sell in store only." },
-      { q: "Can you help with air gun care?", a: "Yes. We advise on cleaning, seals and storage, and on what servicing a model needs. Call before you bring it in." },
+      { q: "Do you service air guns?", a: "Yes. We service and repair air rifles and air pistols, including PCP models, at our Sector 17 store in Chandigarh." },
     ],
-    reading: [{ label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Getting started in sport shooting", href: "/blog/getting-started-in-sport-shooting-in-the-tricity/" }, { label: "Air rifles and air pistols in store", href: "/the-gunroom/air-guns/" }],
-    help: "We stock air rifles and air pistols for target practice and sport, and confirm the licence position of every model before you buy. Pellets and targets are available in store.",
+    reading: [{ label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Getting started in sport shooting", href: "/blog/getting-started-in-sport-shooting-in-the-tricity/" }, { label: "Air rifles and air pistols in store", href: "/the-gunroom/air-guns/" }, { label: "Air gun servicing in Chandigarh", href: "/services/air-gun-servicing/" }],
+    help: "We stock air rifles and air pistols for target practice and sport, and confirm the licence position of every model before you buy. Pellets and targets are available in store, and we service and repair air guns.",
   },
   {
     slug: "documents-checklist",

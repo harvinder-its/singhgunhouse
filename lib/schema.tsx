@@ -34,6 +34,7 @@ export const serviceNodes = () =>
     name: s.title,
     description: s.text,
     serviceType: s.title,
+    ...("href" in s && s.href ? { url: `${site.url}${s.href}` } : {}),
     provider: { "@id": STORE_ID },
     areaServed: ["Chandigarh", "Mohali", "Panchkula"].map((name) => ({ "@type": "City", name })),
   }));

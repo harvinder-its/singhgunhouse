@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/the-gunroom/", 0.9, "weekly"),
     page("/licence-help/", 0.9, "monthly", { lastModified: GUIDES_UPDATED }),
     page("/services/", 0.8),
+    page("/services/air-gun-servicing/", 0.7),
     page("/visit/", 0.8),
     page("/our-story/", 0.7),
     ...categories.map((c) => page(`/the-gunroom/${c.slug}/`, 0.8, "weekly", { images: abs(c.image) })),

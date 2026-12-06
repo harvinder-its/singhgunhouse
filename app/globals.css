@@ -1031,3 +1031,10 @@ html{scroll-behavior:smooth}
 .cat-reading{margin-top:28px}
 .cat-reading ul{list-style:none;padding:0;margin:10px 0 0}
 .cat-reading li{padding:8px 0;border-bottom:1px solid var(--rule)}
+.svc-item .svc-h{font-size:26px;line-height:1.2;margin:10px 0}
+.guide-body + .svc{margin-top:48px}
+.svc-list-item{padding:22px 0;border-bottom:1px solid var(--rule)}
+.svc-list-item:first-child{border-top:1px solid var(--rule-strong)}
+.svc-list-item h3{font-size:24px;margin:0 0 8px}
+.svc-list-item p{margin:0;color:var(--text-2)}
+.svc-row h2 a{color:inherit;text-decoration:none}

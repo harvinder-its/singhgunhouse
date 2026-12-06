@@ -16,13 +16,13 @@ export default function Services() {
           <div>
             <p>
               Beyond the Gunroom, we look after the firearms you already own. Servicing, repairs, honest valuation and secure
-              custody, handled with the same care for fifty years.
+              custody, handled with the same care for fifty years. We also <Link href="/services/air-gun-servicing/">service air guns</Link>.
             </p>
             <p>Please bring a copy of your valid licence with any firearm you drop off.</p>
           </div>
         </div>
         <div className="icon-row">
-          {services.map((s, i) => {
+          {services.filter((s) => !("href" in s)).map((s, i) => {
             const Icon = icons[i];
             return (
               <Link className="icon-item" href="/services/" key={s.title}>
