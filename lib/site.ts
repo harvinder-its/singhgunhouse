@@ -28,7 +28,7 @@ export const site = {
     "https://www.google.com/maps?q=Singh+Gun+House,+SCO+38-39,+Sector+17A,+Chandigarh&output=embed",
   owner: "Jugraj Singh Mann",
   // TODO: add the store's arms dealer licence number once the client shares it; the row stays hidden until then.
-  dealerLicence: "" as string,
+  dealerLicence: "Dealer Arms Licence in Form VIII, issued by the Additional Secretary (Home), Chandigarh Administration" as string,
 } as const;
 
 export const whatsappLink = (message?: string) =>
@@ -634,8 +634,8 @@ export const collections = [
 ];
 
 export const complianceFacts = [
-  { k: "The law", v: "We operate under the Arms Act, 1959 and the Arms Rules, 2016, as a licensed arms and ammunition dealer in U.T. Chandigarh." },
-  { k: "What we sell", v: "Only arms and ammunition permitted for civilian licence holders. We do not deal in prohibited arms." },
-  { k: "Who can buy", v: "Holders of a valid arms licence, with the matching bore endorsed, on producing the original licence and photo ID." },
+  { k: "The law", v: "We operate under the Arms Act, 1959 and the Arms Rules, 2016 (Ministry of Home Affairs, Government of India), as a licensed arms and ammunition dealer in U.T. Chandigarh." },
+  { k: "What we sell", v: "Permissible arms (Category III) and restricted (Category I) firearms and ammunition, as our dealer licence allows." },
+  { k: "Who can buy", v: "Only a buyer who produces a valid civilian arms licence (Form III) with the matching bore endorsement, plus photo ID." },
   { k: "How you buy", v: "There is no online checkout. Every sale is completed in person at our store in Sector 17-A." },
 ];

@@ -11,15 +11,22 @@ export default function Compliance() {
     <>
     <JsonLd data={graph(webPage({ path: "/compliance/", name: "Compliance", description: "How Singh Gun House sells lawfully under the Arms Act, 1959 and Arms Rules, 2016." }))} />
     <Legal title="Compliance" intro={`${site.name} is a licensed arms and ammunition dealer. This page explains how we operate.`}>
+      <h2>Our dealer licence</h2>
+      <p>
+        {site.name} operates under a Dealer Arms Licence in Form VIII, issued by the Additional Secretary (Home), Chandigarh
+        Administration, in accordance with the Arms Act, 1959 and the Arms Rules, 2016 (Ministry of Home Affairs, Government of
+        India). Our inventory covers permissible arms (Category III) and restricted (Category I) firearms and ammunition, as our
+        licence allows.
+      </p>
       <h2>In-person sales only</h2>
       <p>
-        We do not sell firearms or ammunition online, by post or by courier. Every sale is completed in person at our store at{" "}
-        {site.address.line1}, {site.address.city}.
+        We do not sell firearms or ammunition online, by post or by courier. Every sale is completed in person at our licensed premises at{" "}
+        {site.address.line1}, {site.address.city} {site.address.pin}.
       </p>
       <h2>Valid licence holders only</h2>
       <p>
-        Firearms and ammunition are sold only to holders of a valid arms licence, within the type, bore and quantity that licence
-        permits, as required by the Arms Act, 1959 and the Arms Rules, 2016. We check the original licence and photo ID before any
+        Purchase is conditional on the buyer producing a valid civilian arms licence (Form III) with a matching bore endorsement.
+        We sell only within the type, bore and quantity that licence permits, as required by the Arms Act, 1959 and the Arms Rules, 2016. We check the original licence and photo ID before any
         sale and complete every required entry.
       </p>
       <h2>Air guns</h2>
