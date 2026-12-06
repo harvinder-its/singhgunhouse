@@ -8,7 +8,7 @@ export function GET() {
   const u = site.url;
   const body = `# ${site.name}
 
-> Licensed arms and ammunition dealer at SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh 160017, India. Family run since ${site.founded}. Serves Chandigarh, Mohali and Panchkula (the Tricity).
+> Licensed arms and ammunition dealer at SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh 160017, India. Family run since ${site.founded}. Serves Chandigarh, Mohali and Panchkula (the Tricity). Dealer Arms Licence No. ${site.licence.number} (${site.licence.form}), UIN ${site.licence.uin}, valid up to 31 December 2030, issued by the Chandigarh Administration.
 
 - Sales happen in person at the store only, to holders of a valid arms licence, under the Arms Act, 1959 and Arms Rules, 2016. Nothing is sold online.
 - Hours: Monday to Saturday, 10 AM to 6:30 PM. Closed Sunday.

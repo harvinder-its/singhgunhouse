@@ -90,6 +90,18 @@ const jsonLd = graph(
       "Licensed arms and ammunition dealer in Sector 17, Chandigarh since 1975, serving Chandigarh, Mohali and Panchkula (the Tricity). Firearms, air guns, accessories, servicing, repairs, valuation, safe custody and arms licence guidance. Sales in store only, to valid licence holders.",
     slogan: "Licensed arms dealer in Chandigarh since 1975",
     foundingDate: String(site.founded),
+    identifier: [
+      { "@type": "PropertyValue", propertyID: "Dealer Arms Licence No.", value: site.licence.number },
+      { "@type": "PropertyValue", propertyID: "NDAL UIN", value: site.licence.uin },
+    ],
+    hasCredential: {
+      "@type": "EducationalOccupationalCredential",
+      name: `Dealer Arms Licence (${site.licence.form})`,
+      credentialCategory: "licence",
+      identifier: site.licence.number,
+      expires: site.licence.validUntil,
+      recognizedBy: { "@type": "GovernmentOrganization", name: "Chandigarh Administration (Home Department)" },
+    },
     foundingLocation: { "@type": "Place", name: "Sector 17, Chandigarh" },
     areaServed: ["Chandigarh", "Mohali", "Panchkula"].map((name) => ({ "@type": "City", name })),
     knowsAbout: [

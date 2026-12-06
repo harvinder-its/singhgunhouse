@@ -13,8 +13,8 @@ export default function Compliance() {
     <Legal title="Compliance" intro={`${site.name} is a licensed arms and ammunition dealer. This page explains how we operate.`}>
       <h2>Our dealer licence</h2>
       <p>
-        {site.name} operates under a Dealer Arms Licence in Form VIII, issued by the Additional Secretary (Home), Chandigarh
-        Administration, in accordance with the Arms Act, 1959 and the Arms Rules, 2016 (Ministry of Home Affairs, Government of
+        {site.name} operates under Dealer Arms Licence No. {site.licence.number} ({site.licence.form}), UIN{" "}
+        {site.licence.uin}, valid up to 31 December 2030, issued by the Additional Secretary (Home), Chandigarh Administration, in accordance with the Arms Act, 1959 and the Arms Rules, 2016 (Ministry of Home Affairs, Government of
         India). Our inventory covers permissible arms (Category III) and restricted (Category I) firearms and ammunition, as our
         licence allows.
       </p>

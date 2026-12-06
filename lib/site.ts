@@ -27,8 +27,8 @@ export const site = {
   mapEmbed:
     "https://www.google.com/maps?q=Singh+Gun+House,+SCO+38-39,+Sector+17A,+Chandigarh&output=embed",
   owner: "Jugraj Singh Mann",
-  // TODO: add the store's arms dealer licence number once the client shares it; the row stays hidden until then.
-  dealerLicence: "Dealer Arms Licence in Form VIII, issued by the Additional Secretary (Home), Chandigarh Administration" as string,
+  dealerLicence: "No. 07/CH/2017 (Form VIII), UIN 06211DELR511012019, valid up to 31 December 2030. Issued by the Additional Secretary (Home), Chandigarh Administration." as string,
+  licence: { number: "07/CH/2017", uin: "06211DELR511012019", validUntil: "2030-12-31", form: "Form VIII" },
 } as const;
 
 export const whatsappLink = (message?: string) =>
