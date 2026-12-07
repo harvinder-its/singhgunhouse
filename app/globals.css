@@ -692,8 +692,8 @@ body:has(.reg) .note{display:none}
 .ptile-img{position:relative}
 .badge{position:absolute;top:14px;left:14px;background:var(--navy-bg);color:var(--brass-light);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:6px 10px}
 .g-video{aspect-ratio:1;object-fit:cover;background:#000}
-.product .photo-img{aspect-ratio:3/2}
-.cat .photo-img{aspect-ratio:4/3}
+.product .photo-img{aspect-ratio:3/2;height:auto}
+.cat .photo-img{aspect-ratio:4/3;height:auto}
 .hero-shade{background:linear-gradient(90deg,rgba(13,23,41,.94) 0%,rgba(13,23,41,.78) 42%,rgba(13,23,41,.35) 100%)}
 .ph-brand{background:var(--navy-bg)!important;background-image:none!important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:rgba(217,188,132,.45)}
 .ph-brand::after{display:none}
@@ -1045,3 +1045,4 @@ html{scroll-behavior:smooth}
 .guide-table th,.guide-table td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--rule)}
 .guide-table thead th{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-2);border-bottom:2px solid var(--rule-strong)}
 .guide-table tbody th{font-weight:600}
+@media (max-width:640px){.cat .photo-img{aspect-ratio:16/9}}
