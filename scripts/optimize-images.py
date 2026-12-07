@@ -35,6 +35,9 @@ JOBS = {
     "venom-x-pcp-air-pistol": ("venom-client.jpg", (0, 1020 / 2576, 1, 2209 / 2576), [480, 800, 1000], "light"),
     "venom-x-pcp-air-pistol-in-case": ("venom-client.jpg", (0, 1050 / 2576, 1, 1942 / 2576), [480, 800, 1100], "light"),
     "venom-x-pcp-air-pistol-detail": ("venom-detail-frame.jpg", (0, 1900 / 3840, 1, 3520 / 3840), [480, 800, 1200], "light"),
+    # AI-generated editorial images (Canva, Dec 2026) for journal covers: no people, no brands
+    "clay-target-shattering-skeet-range-punjab": ("ai-clay-target-skeet-range.jpg", None, [480, 800, 1200, 1600], None),
+    "clay-targets-trap-house-skeet-tower-range": ("ai-clay-range-trap-house.jpg", None, [480, 800, 1200, 1600], None),
     "venom-x-pcp-air-pistol-case-open": ("venom-case-frame.jpg", (0, 1300 / 3840, 1, 2920 / 3840), [480, 800, 1200], "light"),
 }
 

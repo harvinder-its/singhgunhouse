@@ -192,6 +192,26 @@
    1200
   ]
  },
+ "clay-target-shattering-skeet-range-punjab": {
+  "w": 1600,
+  "h": 840,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "clay-targets-trap-house-skeet-tower-range": {
+  "w": 1600,
+  "h": 840,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
  "venom-x-pcp-air-pistol-case-open": {
   "w": 1200,
   "h": 900,

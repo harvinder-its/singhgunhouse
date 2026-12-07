@@ -4,8 +4,8 @@ seoTitle: "Skeet vs Trap: Beginner's Guide for Tricity Shooters"
 description: "How skeet and trap differ, what equipment and licence you need, and where to start shotgun sport in Chandigarh, Mohali and Panchkula. A plain guide from Singh Gun House."
 date: 2026-12-07T19:30
 category: Guides
-image: /images/double-barrel-shotguns-gun-rack-chandigarh.webp
-imageAlt: "Double-barrel shotguns in the rack at Singh Gun House, Sector 17, Chandigarh"
+image: /images/clay-targets-trap-house-skeet-tower-range.webp
+imageAlt: "Illustration of a crate of orange clay targets beside a trap house and skeet tower at a shooting range"
 takeaways:
 - In skeet, clay targets cross in front of you from two houses; in trap, they fly away from you out of a trench.
 - Both are shot with a shotgun, usually 12 bore, and a qualification round in each is 125 targets.

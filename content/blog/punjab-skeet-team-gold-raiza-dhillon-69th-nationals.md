@@ -4,8 +4,8 @@ seoTitle: "Punjab Skeet Team Gold, Raiza Dhillon Wins 69th Nationals"
 description: "Punjab won men's and junior men's skeet team gold, two individual medals and a junior title, while Panchkula's Raiza Dhillon won women's skeet gold at the 69th Nationals on 6 December 2026."
 date: 2026-12-07T19:00
 category: Shooting Sports
-image: /images/side-by-side-shotguns-rack-chandigarh.webp
-imageAlt: "Side-by-side shotguns in the rack at Singh Gun House, Sector 17, Chandigarh"
+image: /images/clay-target-shattering-skeet-range-punjab.webp
+imageAlt: "Illustration of an orange clay target shattering over a skeet range at sunset"
 takeaways:
 - Punjab won the men's skeet team gold with 359 at the 69th National Shooting Championship in New Delhi on 6 December 2026.
 - Punjab's Gurjoat Singh won individual silver (35) and Sukhbir Singh Harika bronze (28) in the men's skeet final.
