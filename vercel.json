@@ -49,5 +49,12 @@
       "source": "/googleb43d4022cf656f91.html",
       "destination": "/googleb43d4022cf656f91/"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/blog/punjab-skeet-mixed-team-gold-shoot-off-69th-nationals/",
+      "destination": "/blog/punjab-skeet-mixed-team-gold/",
+      "permanent": true
+    }
   ]
 }

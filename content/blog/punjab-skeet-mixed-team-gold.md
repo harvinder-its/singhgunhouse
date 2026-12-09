@@ -1,6 +1,6 @@
 ---
-title: "Punjab's Gurjoat Siingh and Ganemat Sekhon Win Skeet Mixed Team Gold in a Shoot-Off at the 69th Nationals"
-seoTitle: "Punjab Win Skeet Mixed Team Gold in Shoot-Off, 69th Nationals"
+title: "Punjab's Gurjoat Siingh and Ganemat Sekhon Win Skeet Mixed Gold in a Shoot-Off"
+seoTitle: "Punjab Win Skeet Mixed Team Gold at 69th Nationals"
 description: "Punjab's Gurjoat Siingh and Ganemat Sekhon beat Rajasthan 16-15 in a shoot-off for skeet mixed team gold at the 69th Nationals in New Delhi on 7 December 2026."
 date: 2026-12-09T17:45
 category: Shooting Sports

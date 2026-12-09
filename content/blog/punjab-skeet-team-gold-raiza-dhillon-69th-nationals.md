@@ -3,6 +3,7 @@ title: "Punjab Win Men's Skeet Team Gold and Panchkula's Raiza Dhillon Takes Wom
 seoTitle: "Punjab Skeet Team Gold, Raiza Dhillon Wins 69th Nationals"
 description: "Punjab won men's and junior men's skeet team gold, two individual medals and a junior title, while Panchkula's Raiza Dhillon won women's skeet gold at the 69th Nationals on 6 December 2026."
 date: 2026-12-07T19:00
+updated: 2026-12-09
 category: Shooting Sports
 image: /images/clay-target-shattering-skeet-range-punjab.webp
 imageAlt: "Illustration of an orange clay target shattering over a skeet range at sunset"
@@ -49,6 +50,8 @@ Haryana's Ishaan Singh Libra won the junior men's bronze with 30.
 ## Why it matters for the Tricity
 
 Skeet has become one of Punjab's strongest events, and much of that talent trains close to home. Mohali's Phase 6 range has skeet and double trap layouts. If skeet is new to you, read our guide to [skeet and trap for beginners](/blog/skeet-vs-trap-beginners-guide-tricity/), and see [Mohali's Phase 6 shooting range](/blog/mohali-phase-6-shooting-range-tricity-hub-2026/) for where the Tricity's shooters compete.
+
+A day later, Punjab added one more title: read how [Gurjoat Siingh and Ganemat Sekhon won skeet mixed team gold in a shoot-off](/blog/punjab-skeet-mixed-team-gold/).
 
 The rifle events of the Nationals continue in Pune until 23 December 2026. Our [December 2026 shooting calendar](/blog/december-2026-shooting-calendar-punjab-tricity/) has the full schedule.
 
