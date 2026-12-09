@@ -24,6 +24,12 @@ export const site = {
   email: "singhgunhousesec17@gmail.com",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Singh+Gun+House+Sector+17+Chandigarh",
+  social: [
+    { label: "Facebook", href: "https://www.facebook.com/singhgunhousechd" },
+    { label: "Instagram", href: "https://www.instagram.com/singhgunhousechd/" },
+    { label: "YouTube", href: "https://www.youtube.com/@singhgunhousechd" },
+    { label: "Pinterest", href: "https://www.pinterest.com/singhgunhousechd/" },
+  ],
   mapEmbed:
     "https://www.google.com/maps?q=Singh+Gun+House,+SCO+38-39,+Sector+17A,+Chandigarh&output=embed",
   owner: "Jugraj Singh Mann",

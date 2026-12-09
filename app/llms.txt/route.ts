@@ -26,6 +26,7 @@ export function GET() {
 - Phone: ${site.phone.display}
 - Landline: ${site.landline.display}
 - Email: ${site.email}
+- Official profiles: ${site.social.map((x) => `${x.label} ${x.href}`).join(", ")}
 
 ## Main Pages
 - [Home](${u}/): Overview of Singh Gun House, a licensed arms dealer in Sector 17, Chandigarh, with services, compliance and visiting details.

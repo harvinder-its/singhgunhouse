@@ -74,6 +74,16 @@ export default function Footer() {
                   Directions
                 </a>
               </p>
+              <p className="foot-social">
+                {site.social.map((x, i) => (
+                  <span key={x.href}>
+                    {i > 0 && " · "}
+                    <a href={x.href} target="_blank" rel="noopener me">
+                      {x.label}
+                    </a>
+                  </span>
+                ))}
+              </p>
             </div>
           </div>
           <div className="copy">

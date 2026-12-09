@@ -83,7 +83,7 @@ const jsonLd = graph(
     logo: `${site.url}/assets/logo-icon.png`,
     image: [`${site.url}/og-image.jpg`, `${site.url}/images/singh-gun-house-gunroom-interior-1440.webp`],
     hasMap: site.mapsUrl,
-    sameAs: [site.mapsUrl],
+    sameAs: [site.mapsUrl, ...site.social.map((x) => x.href)],
     email: site.email,
     telephone: "+91-172-2707542",
     description:

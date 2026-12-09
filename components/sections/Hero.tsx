@@ -27,10 +27,10 @@ export default function Hero() {
         <div className="wrap hero3-grid">
           <div className="hero3-copy">
             <h1 className="has-kicker">
-              <span className="label">Singh Gun House, Chandigarh &middot; Licensed Arms Dealer</span>
-              A trusted name
+              <span className="label">Singh Gun House, Chandigarh &middot; Licensed Arms Dealer</span>{" "}
+              A trusted name{" "}
               <br />
-              in Sector&nbsp;17
+              in Sector&nbsp;17{" "}
               <em>since {site.founded}.</em>
             </h1>
             <p className="lede">
