@@ -4,7 +4,7 @@ import { pageMeta, withPlace } from "@/lib/seo";
 import Legal from "@/components/Legal";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = pageMeta({ title: "Compliance", description: "How Singh Gun House, Chandigarh sells firearms and ammunition lawfully under the Arms Act, 1959 and Arms Rules, 2016: in person, to valid licence holders only.", path: "/compliance/" });
+export const metadata: Metadata = pageMeta({ title: "Regulatory Compliance", description: "How Singh Gun House, Chandigarh sells firearms and ammunition lawfully under the Arms Act, 1959 and Arms Rules, 2016: in person, to valid licence holders only.", path: "/compliance/" });
 
 export default function Compliance() {
   return (

@@ -7,7 +7,7 @@ import { imageFile } from "@/lib/seo";
 export const dynamic = "force-static";
 
 /** Date of the last content change to the core pages. Update when page copy changes. */
-const SITE_UPDATED = new Date("2026-12-04T12:00:00Z");
+const SITE_UPDATED = new Date("2026-12-15T12:00:00Z");
 const GUIDES_UPDATED = new Date(`${guidesUpdated} 12:00 UTC`);
 
 export default function sitemap(): MetadataRoute.Sitemap {

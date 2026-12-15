@@ -3,6 +3,7 @@ title: "Safe Custody of Firearms in Chandigarh: When and Why to Deposit"
 seoTitle: "Safe Custody of Firearms in Chandigarh"
 description: "Travelling, moving home or handling an inherited firearm in Chandigarh or Mohali? Here is when depositing a licensed firearm in safe custody makes sense."
 date: 2026-12-01T07:30
+updated: 2026-12-15
 category: Care & Safety
 image: /images/side-by-side-shotguns-rack-chandigarh.webp
 imageAlt: "Side-by-side shotguns kept in a rack at Singh Gun House, Chandigarh"

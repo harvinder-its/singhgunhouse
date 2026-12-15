@@ -42,7 +42,7 @@ export function pageMeta(o: {
   published?: string;
   modified?: string;
 }): Metadata {
-  const full = o.absoluteTitle || (o.title + SUFFIX).length > 66 ? o.title : o.title + SUFFIX;
+  const full = o.absoluteTitle || (o.title + SUFFIX).length > 60 ? o.title : o.title + SUFFIX;
   const description = clampDesc(o.description);
   const images = o.image ? [{ url: o.image, alt: o.imageAlt ?? o.title }] : [OG_DEFAULT];
   return {
