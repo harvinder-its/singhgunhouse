@@ -81,7 +81,7 @@ export default function VisitPage() {
               ))}
             </div>
           </div>
-          <iframe className="map map-tall" title="Singh Gun House on Google Maps" loading="lazy" src={site.mapEmbed} />
+          <iframe className="map map-tall" title="Singh Gun House on Google Maps" loading="lazy" src={site.mapEmbed} referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
         </div>
       </section>
 

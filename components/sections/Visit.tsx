@@ -44,7 +44,7 @@ export default function Visit() {
           <EnquiryForm />
         </div>
         <div className="map-wrap">
-          <iframe className="map" title="Singh Gun House on Google Maps" loading="lazy" src={site.mapEmbed} />
+          <iframe className="map" title="Singh Gun House on Google Maps" loading="lazy" src={site.mapEmbed} referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
         </div>
       </div>
     </section>

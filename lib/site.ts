@@ -23,7 +23,7 @@ export const site = {
   whatsapp: "919316114971",
   email: "singhgunhousesec17@gmail.com",
   mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Singh+Gun+House+Sector+17+Chandigarh",
+    "https://www.google.com/maps?cid=11454026165039389158",
   social: [
     { label: "Facebook", href: "https://www.facebook.com/singhgunhousechd" },
     { label: "Instagram", href: "https://www.instagram.com/singhgunhousechd/" },
@@ -31,7 +31,7 @@ export const site = {
     { label: "Pinterest", href: "https://www.pinterest.com/singhgunhousechd/" },
   ],
   mapEmbed:
-    "https://www.google.com/maps?q=Singh+Gun+House,+SCO+38-39,+Sector+17A,+Chandigarh&output=embed",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1500!2d76.78473!3d30.7434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed74b100e78d%3A0x9ef4e01c6f33d9e6!2sSingh%20Gun%20House!5e0!3m2!1sen!2sin!4v1797321684148!5m2!1sen!2sin",
   owner: "Jugraj Singh Mann",
   dealerLicence: "No. 07/CH/2017 (Form VIII), UIN 06211DELR511012019, valid up to 31 December 2030. Issued by the Additional Secretary (Home), Chandigarh Administration." as string,
   licence: { number: "07/CH/2017", uin: "06211DELR511012019", validUntil: "2030-12-31", form: "Form VIII" },
