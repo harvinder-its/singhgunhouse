@@ -3,7 +3,7 @@ import EnquiryForm from "../EnquiryForm";
 
 export default function Visit() {
   const rows = [
-    { k: "Address", v: <>{`${site.address.line1}, near Taj Hotel, ${site.address.city} ${site.address.pin}`}</> },
+    { k: "Address", v: <>{`${site.address.line1}, near Jagat Theatre, ${site.address.city} ${site.address.pin}`}</> },
     { k: "Hours", v: <>{site.hours.long}<br />{site.hours.closed}</> },
     {
       k: "Phone",

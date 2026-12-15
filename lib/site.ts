@@ -8,13 +8,13 @@ export const site = {
   founded: 1975,
   address: {
     line1: "SCO 38-39, Sector 17-A",
-    landmark: "Near Taj Hotel",
+    landmark: "Near Jagat Theatre",
     city: "Chandigarh",
     pin: "160017",
   },
   hours: {
-    short: "Mon to Sat, 10 AM to 6:30 PM",
-    long: "Monday to Saturday, 10 AM to 6:30 PM",
+    short: "Mon to Sat, 10 AM to 6 PM",
+    long: "Monday to Saturday, 10 AM to 6 PM",
     closed: "Sunday closed",
   },
   phone: { display: "+91 93161 14971", tel: "+919316114971" },
@@ -55,7 +55,7 @@ export const trust = [
   { title: "Est. 1975", text: "Five decades in business" },
   { title: "Licensed", text: "Authorised arms dealer" },
   { title: "Google", text: "Read our reviews", href: site.mapsUrl },
-  { title: "Sector 17-A", text: "Near Taj Hotel, Chandigarh" },
+  { title: "Sector 17-A", text: "Near Jagat Theatre, Chandigarh" },
 ];
 
 export type Category = {
@@ -754,7 +754,7 @@ export const principles = [
 
 export const visitTips = [
   { k: "Parking", v: "Public parking is available in the Sector 17 parking areas nearby." },
-  { k: "Landmark", v: "We are in Sector 17-A, near the Taj Hotel." },
+  { k: "Landmark", v: "We are in Sector 17-A, near Jagat Theatre." },
   { k: "From Mohali & Panchkula", v: "Sector 17 sits at the centre of the Tricity, a short drive from Mohali and Panchkula." },
   { k: "Call ahead", v: "For a licence question or a valuation, call before you visit so we can give you time." },
 ];

@@ -74,7 +74,7 @@ export default function Header() {
       <div className="util">
         <div className="wrap">
           <span className="hide-sm">
-            {site.address.line1}, near Taj Hotel, {site.address.city}
+            {site.address.line1}, near Jagat Theatre, {site.address.city}
           </span>
           <span>
             {site.hours.short} &nbsp;·&nbsp; <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a>

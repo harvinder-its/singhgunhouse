@@ -9,13 +9,13 @@ import EnquiryForm from "@/components/EnquiryForm";
 
 export const metadata: Metadata = pageMeta({
   title: "Visit Our Gun Shop in Sector 17, Chandigarh",
-  description: "Visit Singh Gun House at SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh. Easy to reach from Mohali and Panchkula. Open Monday to Saturday, 10 AM to 6:30 PM.",
+  description: "Visit Singh Gun House at SCO 38-39, Sector 17-A, near Jagat Theatre, Chandigarh. Easy to reach from Mohali and Panchkula. Open Monday to Saturday, 10 AM to 6 PM.",
   path: "/visit/",
 });
 
 export default function VisitPage() {
   const rows = [
-    { k: "Address", v: <>{`${site.address.line1}, near Taj Hotel, ${site.address.city} ${site.address.pin}`}</> },
+    { k: "Address", v: <>{`${site.address.line1}, near Jagat Theatre, ${site.address.city} ${site.address.pin}`}</> },
     { k: "Hours", v: <>{site.hours.long}<br />{site.hours.closed}</> },
     {
       k: "Phone",

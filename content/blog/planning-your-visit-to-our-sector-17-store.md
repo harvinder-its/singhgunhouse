@@ -7,12 +7,12 @@ category: Guides
 image: /images/singh-gun-house-storefront-sector-17-chandigarh.webp
 imageAlt: "Singh Gun House storefront at SCO 38-39, Sector 17-A, Chandigarh"
 takeaways:
-- Singh Gun House is at SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh 160017.
-- Open Monday to Saturday, 10 AM to 6:30 PM; closed Sunday.
+- Singh Gun House is at SCO 38-39, Sector 17-A, near Jagat Theatre, Chandigarh 160017.
+- Open Monday to Saturday, 10 AM to 6 PM; closed Sunday.
 - Bring your original arms licence and a matching photo ID for any purchase.
 faq:
 - q: What are Singh Gun House's opening hours?
-  a: Monday to Saturday, 10 AM to 6:30 PM. Closed on Sundays.
+  a: Monday to Saturday, 10 AM to 6 PM. Closed on Sundays.
 - q: What do I need to buy a firearm at Singh Gun House?
   a: Your original, valid arms licence and a photo ID matching the name on it. All sales happen in person at the store.
 ---
@@ -21,11 +21,11 @@ Every sale at Singh Gun House happens in person, at our store in Sector 17. A li
 
 ## Where we are
 
-You will find us at **SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh 160017**. If you are using a maps app, search for Singh Gun House or use the directions link at the bottom of this page.
+You will find us at **SCO 38-39, Sector 17-A, near Jagat Theatre, Chandigarh 160017**. If you are using a maps app, search for Singh Gun House or use the directions link at the bottom of this page.
 
 ## When we are open
 
-We are open **Monday to Saturday, 10 AM to 6:30 PM**. We are closed on Sundays. If you are travelling from outside the city, it is worth calling ahead on **+91 93161 14971** to check that what you want to see is in stock.
+We are open **Monday to Saturday, 10 AM to 6 PM**. We are closed on Sundays. If you are travelling from outside the city, it is worth calling ahead on **+91 93161 14971** to check that what you want to see is in stock.
 
 ## What to bring
 

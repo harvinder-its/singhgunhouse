@@ -39,4 +39,4 @@ A licensed firearm is your responsibility every day of the year, including the d
 
 Safe custody is a service, not a way around the rules. Licensing decisions, renewals and transfers are made only by the licensing authority. If you are unsure what applies to you, ask them first, and speak to us about the custody side.
 
-Our store at SCO 38-39, Sector 17-A, Chandigarh is open Monday to Saturday, 10 AM to 6:30 PM. See our [services](/services/) or call ahead to arrange a deposit.
+Our store at SCO 38-39, Sector 17-A, Chandigarh is open Monday to Saturday, 10 AM to 6 PM. See our [services](/services/) or call ahead to arrange a deposit.

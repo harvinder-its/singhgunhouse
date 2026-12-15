@@ -20,7 +20,7 @@ export function GET() {
   const u = site.url;
   const parts = [
     `# ${site.name}: full reference`,
-    `${site.name} (${site.namePa}) is a licensed arms and ammunition dealer at ${site.address.line1}, ${site.address.landmark}, ${site.address.city} ${site.address.pin}, India, run by the same family since ${site.founded}. It serves Chandigarh, Mohali and Panchkula. Owner: ${site.owner}. Phone ${site.phone.display}, landline ${site.landline.display}. Open Monday to Saturday, 10 AM to 6:30 PM; closed Sunday. All firearm and ammunition sales happen in person at the store, only to holders of a valid arms licence, under the Arms Act, 1959 and the Arms Rules, 2016. Nothing is sold online. Website: ${u}`,
+    `${site.name} (${site.namePa}) is a licensed arms and ammunition dealer at ${site.address.line1}, ${site.address.landmark}, ${site.address.city} ${site.address.pin}, India, run by the same family since ${site.founded}. It serves Chandigarh, Mohali and Panchkula. Owner: ${site.owner}. Phone ${site.phone.display}, landline ${site.landline.display}. Open Monday to Saturday, 10 AM to 6 PM; closed Sunday. All firearm and ammunition sales happen in person at the store, only to holders of a valid arms licence, under the Arms Act, 1959 and the Arms Rules, 2016. Nothing is sold online. Website: ${u}`,
     `## Services`,
     services.map((s) => `- **${s.title}:** ${s.text} (${s.points.join("; ")})`).join("\n"),
     `## Frequently asked questions`,

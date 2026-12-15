@@ -16,13 +16,13 @@ export function GET() {
 - Dealer Arms Licence No. ${site.licence.number} (${site.licence.form}), UIN ${site.licence.uin}, valid up to 31 December 2030, issued by the Additional Secretary (Home), Chandigarh Administration
 - Law: Arms Act, 1959 and Arms Rules, 2016. Sales in person only, to holders of a valid arms licence with the matching bore. No online sales
 - Area served: Chandigarh, Mohali (SAS Nagar) and Panchkula
-- Hours: Monday to Saturday, 10 AM to 6:30 PM. Closed Sunday
+- Hours: Monday to Saturday, 10 AM to 6 PM. Closed Sunday
 - Services: firearm servicing and cleaning, repairs, air gun servicing (spring, CO2, PCP), valuation, safe custody, licence guidance
 - Licences are issued only by the licensing authority; Singh Gun House gives general guidance, not legal advice
 
 ## Contact
 - Website: ${u}/
-- Address: SCO 38-39, Sector 17-A, near Taj Hotel, Chandigarh 160017, India
+- Address: SCO 38-39, Sector 17-A, near Jagat Theatre, Chandigarh 160017, India
 - Phone: ${site.phone.display}
 - Landline: ${site.landline.display}
 - Email: ${site.email}
