@@ -1051,3 +1051,4 @@ html{scroll-behavior:smooth}
 .post-body thead th{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-2);border-bottom:2px solid var(--rule-strong)}
 .post-body tbody td:first-child{font-weight:600}
 @media (max-width:640px){.post-body table{font-size:14px}}
+.cat-guide>div+div{margin-top:44px}.cat-guide h2{font-size:clamp(28px,3.2vw,40px);line-height:1.05;margin:0 0 16px}

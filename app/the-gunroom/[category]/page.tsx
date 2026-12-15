@@ -99,6 +99,23 @@ export default async function CategoryPage({ params }: Params) {
         </div>
       </section>
 
+      {c.sections?.length ? (
+        <section className="pt-0">
+          <div className="wrap">
+            <article className="prose guide-body cat-guide">
+              {c.sections.map((sec) => (
+                <div key={sec.h}>
+                  <h2>{sec.h}</h2>
+                  {sec.p.map((t) => (
+                    <p key={t.slice(0, 40)}>{t}</p>
+                  ))}
+                </div>
+              ))}
+            </article>
+          </div>
+        </section>
+      ) : null}
+
       {(c.faqs?.length || c.reading?.length) ? (
         <section className="paper-2">
           <div className="wrap lic-grid">
