@@ -511,7 +511,7 @@ export const guides: Guide[] = [
       { label: "NDAL-ALIS (Ministry of Home Affairs)", href: "https://ndal-alis.gov.in/armslicence/", note: "National portal for individual arms licence services." },
       { label: "Punjab Government services", href: "https://punjab.gov.in/", note: "State services and application forms, including arms licence services." },
     ],
-    reading: [{ label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Arms licence renewal checklist", href: "/blog/arms-licence-renewal-checklist-chandigarh-mohali-panchkula/" }],
+    reading: [{ label: "Is a Punjab arms licence valid in Chandigarh?", href: "/blog/punjab-arms-licence-valid-in-chandigarh/" }, { label: "Mohali Phase 6 shooting range", href: "/blog/mohali-phase-6-shooting-range-tricity-hub-2026/" }, { label: "Arms licence renewal checklist", href: "/blog/arms-licence-renewal-checklist-chandigarh-mohali-panchkula/" }],
     stepsHeading: "How do you apply for an arms licence in Punjab?",
     help: "Mohali and Punjab licence holders are welcome at our Sector 17 store. We check what your licence allows before any purchase and explain the paperwork for each service.",
   },
