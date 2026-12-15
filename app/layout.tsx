@@ -125,6 +125,7 @@ const jsonLd = graph(
       postalCode: site.address.pin,
       addressCountry: "IN",
     },
+    geo: { "@type": "GeoCoordinates", latitude: 30.7434, longitude: 76.78473 },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
