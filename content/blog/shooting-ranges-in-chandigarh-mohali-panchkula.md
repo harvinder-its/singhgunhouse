@@ -1,6 +1,6 @@
 ---
-title: "Shooting Ranges in Chandigarh, Mohali and Panchkula: A 2026 Tricity Guide"
-seoTitle: "Shooting Range in Chandigarh, Mohali & Panchkula"
+title: "Shooting Ranges in Chandigarh, Mohali and Panchkula: A 2027 Tricity Guide"
+seoTitle: "Shooting Range in Chandigarh, Mohali & Panchkula (2027)"
 description: "Where to shoot in the Tricity: government ranges in Sector 25, Panjab University and Mohali Phase 6, plus 10m academies in Mohali, Panchkula and Zirakpur."
 date: 2026-12-28T19:30
 category: Shooting Sports
