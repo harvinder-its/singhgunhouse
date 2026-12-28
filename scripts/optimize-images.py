@@ -41,6 +41,7 @@ JOBS = {
     "punjab-arms-licence-area-validity-chandigarh": ("punjab-licence-area-validity.jpg", None, [480, 800, 1200, 1600], None),
     "two-clay-targets-breaking-skeet-mixed-team": ("ai-two-clay-targets-skeet-mixed.jpg", None, [480, 800, 1200, 1600], None),
     "shooting-ranges-chandigarh-mohali-panchkula-map": ("tricity-shooting-ranges.png", None, [480, 800, 1200, 1600], None),
+    "deposit-licensed-weapons-punjab-election-2027": ("election-deposit-steps.png", None, [480, 800, 1200, 1600], None),
     "venom-x-pcp-air-pistol-case-open": ("venom-case-frame.jpg", (0, 1300 / 3840, 1, 2920 / 3840), [480, 800, 1200], "light"),
 }
 

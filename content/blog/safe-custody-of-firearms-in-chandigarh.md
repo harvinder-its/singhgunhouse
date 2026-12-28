@@ -3,7 +3,7 @@ title: "Safe Custody of Firearms in Chandigarh: When and Why to Deposit"
 seoTitle: "Safe Custody of Firearms in Chandigarh"
 description: "Travelling, moving home or handling an inherited firearm in Chandigarh or Mohali? Here is when depositing a licensed firearm in safe custody makes sense."
 date: 2026-12-01T07:30
-updated: 2026-12-15
+updated: 2026-12-28
 category: Care & Safety
 image: /images/side-by-side-shotguns-rack-chandigarh.webp
 imageAlt: "Side-by-side shotguns kept in a rack at Singh Gun House, Chandigarh"
@@ -26,7 +26,7 @@ A licensed firearm is your responsibility every day of the year, including the d
 
 - **Long travel.** If your home will be empty for weeks, a recorded deposit is safer than leaving a firearm in the house.
 - **Moving home.** During a move within the Tricity or out of it, a deposit keeps the firearm out of boxes and vans.
-- **When the authorities direct it.** District authorities sometimes direct licence holders to deposit firearms for a period, for example around elections. Always follow the official order for your area.
+- **When the authorities direct it.** District authorities sometimes direct licence holders to deposit firearms for a period, for example around elections. Always follow the official order for your area. Our [Punjab election 2027 deposit guide](/blog/deposit-licensed-weapons-punjab-election-2027/) explains how it works.
 - **A licence issue.** If a licence has lapsed or is under renewal, ask the licensing authority what to do with the firearm in the meantime. Deposit is often the answer.
 - **An inherited firearm.** When a licence holder passes away, the family should not keep or use the firearm without a licence. Depositing it while the paperwork is sorted out is the responsible step.
 
