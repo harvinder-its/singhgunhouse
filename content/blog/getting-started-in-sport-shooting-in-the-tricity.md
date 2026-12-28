@@ -3,6 +3,7 @@ title: "Getting Started in Sport Shooting in the Tricity: Chandigarh, Mohali and
 seoTitle: "Sport Shooting in Chandigarh & Mohali: Start Here"
 description: "A practical first-steps guide to sport shooting in Chandigarh, Mohali and Panchkula: choosing a discipline, finding a club and coach, and the equipment you need."
 date: 2026-12-01T09:30
+updated: 2026-12-28
 category: Guides
 image: /images/venom-x-pcp-air-pistol-detail.webp
 imageAlt: "Close-up of a target air pistol used in 10m shooting"
@@ -33,7 +34,7 @@ Look for a club or academy affiliated with the district or state rifle associati
 - A qualified coach who can correct technique early
 - A route into district, state and national competitions
 
-The [Phase 6 range in Mohali](/blog/mohali-phase-6-shooting-range-tricity-hub-2026/) is the main competitive venue in the Tricity, and several private academies in Chandigarh and Mohali offer air rifle and air pistol coaching.
+The [Phase 6 range in Mohali](/blog/mohali-phase-6-shooting-range-tricity-hub-2026/) is the main competitive venue in the Tricity, and several private academies in Chandigarh and Mohali offer air rifle and air pistol coaching. Our [guide to shooting ranges in Chandigarh, Mohali and Panchkula](/blog/shooting-ranges-in-chandigarh-mohali-panchkula/) lists them area by area.
 
 ## 3. Train before you buy
 

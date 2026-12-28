@@ -240,5 +240,15 @@
    800,
    1200
   ]
+ },
+ "shooting-ranges-chandigarh-mohali-panchkula-map": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
  }
 }
