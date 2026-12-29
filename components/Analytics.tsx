@@ -3,11 +3,12 @@
 import { useEffect } from "react";
 
 // Google Tag Manager container (GA4 and other tags are configured inside GTM)
-import { GTM_ID } from "@/lib/gtm";
+import { CLARITY_ID, GTM_ID } from "@/lib/gtm";
 
 declare global {
   interface Window {
     dataLayer: Record<string, unknown>[];
+    clarity?: ((...args: unknown[]) => void) & { q?: unknown[][] };
   }
 }
 
@@ -39,7 +40,7 @@ export default function Analytics() {
     };
     document.addEventListener("click", onClick, { capture: true });
 
-    // Load GTM on the first interaction, or 4 seconds after load, so it stays off the critical path.
+    // Load GTM and Clarity on the first interaction, or 4 seconds after load, so it stays off the critical path.
     const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
     let done = false;
     let timer: number | undefined;
@@ -54,6 +55,18 @@ export default function Analytics() {
       s.async = true;
       s.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
       document.head.appendChild(s);
+
+      // Microsoft Clarity, loaded at the same moment as GTM
+      if (!window.clarity) {
+        const c = function (...args: unknown[]) {
+          (c.q = c.q || []).push(args);
+        } as NonNullable<Window["clarity"]>;
+        window.clarity = c;
+        const cs = document.createElement("script");
+        cs.async = true;
+        cs.src = `https://www.clarity.ms/tag/${CLARITY_ID}`;
+        document.head.appendChild(cs);
+      }
     };
     events.forEach((ev) => window.addEventListener(ev, load, { once: true, passive: true }));
     const start = () => {
